@@ -118,3 +118,88 @@ Only {A} speaks: "{FALA CURTA}". {B} and {C} listen silently with mouths closed.
 - [ ] Nenhuma ação física complexa durante a fala?
 - [ ] Duração escolhida (4, 6 ou 8 s) bate com o tamanho da fala?
 - [ ] Vídeo SOMENTE em Low Priority? Imagem de cena em Nano Banana 2.1? (Nano Banana 3 só para personagem/cenário)
+
+## Regra de texto (obrigatória)
+Toda imagem e todo vídeo SAI SEM legenda, sem texto na tela, sem marca d'água e sem letras ou palavras escritas em lugar nenhum do quadro. A fala é só ouvida, nunca escrita. Todo prompt termina com: "No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame. Dialogue is spoken only, never shown as text." Sem exceção: a ficha, o cenário e o plano de vídeo.
+
+## Mudança de ambiente (regra obrigatória — o cenário muda várias vezes na história)
+1. **Mapa de ambientes** na bíblia visual: para cada cena, listar local, interior/exterior, hora, clima/luz e figurino (casaco vestido ou não). Conferir o mapa ANTES de gerar imagens.
+2. **Todo prompt (imagem e vídeo) repete o ambiente completo** (tag do cenário + hora + luz + clima visível pela janela). Nunca depender do clipe anterior.
+3. **Interior ≠ exterior do mesmo lugar** (fachada do restaurante não é o salão). Escrever "EXTERIOR view from the street" ou "INTERIOR" explicitamente; se preciso, ingrediente separado.
+4. **Cada troca de ambiente tem um plano de transição** no roteiro (porta, janela, carro, plano geral), nunca um corte seco entre locais.
+5. **Figurino acompanha o ambiente:** casaco/cachecol só ao ar livre ou na saída/entrada; dentro de casa e do restaurante, sem casaco. Mudou de ambiente, rever figurino e posição dos personagens.
+6. **Continuidade de clima:** neve/chuva/noite visíveis pela janela em todo plano interno da mesma cena.
+7. **Curadoria:** no mosaico, marcar por clipe "ambiente correto?" antes de animar. Rodar `gerar_imagens.py ambientes` (lista cena→cenário) e revisar antes de enviar.
+
+## Receita validada de geração (11/12/2026)
+1. **Imagem da cena** no Nano Banana 2 (`nano_banana_2`, 16:9), com as tags `[Nome]` dos ingredientes. A fala NÃO vai no prompt da imagem (boca levemente aberta).
+2. **Vídeo** a partir dessa imagem: `type:video`, `quality:"relaxed"` (Low Priority), `aspect_ratio:"16:9"`, `duration` 4/6/8, `start_image_id` = media_id da imagem e `voice` = voz do personagem que fala. Sem `voice` o vídeo sai SEM áudio.
+3. **Fala sem aspas** no prompt: `speaks in Brazilian Portuguese, in a male/female voice, the exact spoken words being: ...`. Aspas fazem o modelo gravar legenda na tela.
+4. Fechar com: fala dita uma única vez, sem repetir (o modelo tende a repetir falas curtas em 8 s); sem partículas, poeira ou efeitos; sem legenda nem texto.
+5. Voz = gênero e idade do personagem. Cada versão de idade tem voz própria: Aurora gacrux (2011: despina), Renato alnilam (2011: iapetus), Cláudia kore, Bia leda, Marta vindemiatrix (2011: aoede), Jair zubenelgenubi, Davi orus (2011: fenrir), Osvaldo algieba (1998: schedar; 2011: rasalgethi), Helena sulafat, Hélio umbriel (1998: achird; 2011: sadaltager), Antenor charon.
+6. Texto/vídeo de texto puro (`[Nome]` sem imagem inicial) só aceita 8 s no Low Priority; 4 e 6 s só partindo de imagem.
+7. Se o filtro de pessoa famosa (`PROMINENT_PEOPLE_FILTER`) barrar, refazer o avatar do personagem com traços diferentes, apagar o antigo (DELETE no item do pacote e no job do ingrediente) e reimportar.
+8. Plano sem fala (narrador na edição) sai sem `voice`. Fora de `producao/` nada disso é commitado.
+9. **Anatomia:** nunca gerar mão solta, braço extra ou membro desconectado. Todo prompt de imagem e vídeo inclui: "Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating, detached or disembodied hands, arms or limbs; hands stay still unless the action requires them." Evitar cenas com mãos entrelaçadas ou segurando mãos em primeiro plano; quando o roteiro pedir, deixar uma mão só em quadro. Conferir cada imagem antes de animar.
+
+## Referência 2 — "Amor de Cristal" (análise quadro a quadro em 14/12/2026)
+Vídeo: youtube.com/watch?v=Yj_T6uxN7mU ("Le pagó a una mesera para que finja ser su novia…"), 21:54, 2,48 mi views em 13 dias, canal com 20 mil inscritos. Analisados os 2 primeiros minutos a 1 quadro/s, o resto a 1 quadro a cada 4 s, os cortes detectados por ffmpeg e o áudio transcrito.
+
+**Medido:** 328 planos. Média de **4,0 s**, mediana **3,9 s**, 80% dos planos entre 2 e 6 s e quase nenhum acima de 7 s. **Sem narrador:** é 100% diálogo. Falas de 3–5 s (6–14 palavras), secas e com subtexto.
+
+**Gancho (o que prende):**
+1. A **premissa do título é dita em voz alta no 1º segundo**, sem intro e sem flash-forward: "Te pago lo que ganas en un mes y esta noche dices que eres mi novia."
+2. Aos 5 s, a outra pessoa **recusa com humor**: "Los hombres como usted no necesitan pagar por una novia."
+3. Aos 16 s, um **insert do objeto-prova** (envelope com dinheiro). O letreiro com o título entra sobre esse insert.
+4. Aos 24 s, entra um **terceiro personagem** que aumenta a aposta.
+5. Aos 75 s aparece o **segredo que segura o vídeo inteiro**: "Si le digo mi apellido se acaba todo antes de empezar." É uma pergunta aberta que só se resolve no fim.
+6. Os créditos, no estilo de novela (nome da novela e elenco), ficam sobrepostos aos primeiros planos. O botão animado de "inscreva-se" é sobreposto na edição por volta de 2:00 e na metade do vídeo.
+
+**Cobertura (ordem típica de cada cena):**
+plano GERAL de entrada (os dois de corpo inteiro, 3–5 s) → OTS alternados (nuca ou ombro do ouvinte desfocado ocupando ~1/3 do quadro) → CU solo de **reação** → INSERT de objeto ou mãos (envelope, relógio, aperto de mão) → volta ao GERAL quando alguém entra ou sai.
+- **Corte de reação:** a fala é cortada por 1–2 s do rosto de quem ouve, e o áudio continua por baixo. → **Gerar clipes de REAÇÃO sem fala (4 s) para intercalar na edição.**
+- **Troca de local:** plano aéreo/drone ou fachada (3–4 s) antes do primeiro plano no novo local.
+- **Carro (4 ângulos):** (a) 2-shot do banco de trás, os dois de costas, com o para-brisa e a cidade à frente; (b) perfil do motorista visto do banco do passageiro; (c) perfil do passageiro visto do lado do motorista, com a janela e as luzes atrás; (d) exterior do carro andando à noite como transição. O motorista olha a estrada e só vira o rosto na fala-chave.
+- Lados fixos (regra dos 180°) em toda a cena; lente de retrato com bokeh; luz quente prática (arandelas, velas, painel); câmera fixa ou dolly-in lento; nunca câmera na mão.
+
+## Catálogo de câmera por emoção (padrão do usuário, 14/12/2026 — obrigatório em todo prompt de vídeo)
+Varie enquadramento, lente, ângulo e movimento sutil conforme a emoção do momento. **Nunca repetir o mesmo setup em dois clipes seguidos.** Todo prompt inclui:
+1. **Lente e profundidade:** 50mm or 85mm portrait lens, shallow depth of field, creamy background bokeh, sharp focus on eyes and facial micro-expressions.
+2. **Enquadramento por emoção:**
+   - Reação/emoção intensa → `Close-up shot, 85mm portrait lens, shallow depth of field with creamy bokeh background, sharp focus on eyes, soft natural window lighting.`
+   - Diálogo firme/confronto → `Medium close-up shot from chest up, 50mm lens, eye-level angle, crisp facial details, softly blurred interior background.`
+   - Conexão/quem ouve → `Over-the-shoulder medium shot, 50mm lens, foreground character slightly out of focus, sharp focus on the listening character's face, natural eyeline match.`
+   - Momento compartilhado/tensão à mesa → `Medium two-shot, characters framed together in warm natural light, 50mm lens, balanced cinematic composition, subtle foreground framing.`
+   - Objeto simbólico → `Extreme close-up detail shot, 85mm macro-style focus, shallow depth of field, emphasizing subtle hand movement or symbolic prop.`
+3. **Movimento (sutil, para manter o rosto estável em 8 s):**
+   - Fala de impacto/revelação → `Slow, almost imperceptible dolly-in, steady tripod feel, maintaining sharp facial focus throughout the take.`
+   - Isolamento/tristeza/fim de cena → `Very slow dolly-out, gradually revealing the surrounding room while keeping the subject centered and in focus.`
+   - Diálogo normal → `Locked-off static camera with subtle, organic micro-breathing motion, cinema tripod stability, zero jitter.`
+   - Tensão entre dois → `Subtle, ultra-slow lateral truck movement, gliding smoothly across the scene, maintaining shallow depth of field.`
+   - Mudança de foco → `Static 85mm shot with a smooth, slow rack focus shifting from the foreground character to the background character's reaction.`
+4. **Ângulos de poder (quando a tensão pedir):**
+   - Autoridade/força → `Subtle low-angle medium shot looking slightly upward, 50mm lens.`
+   - Vulnerabilidade/hesitação → `Subtle high-angle close-up looking slightly downward, 85mm lens.`
+
+**Códigos de plano usados nos roteiros** (cada um expande para o texto do catálogo acima):
+`GER` plano geral de entrada · `AER` aéreo/fachada · `OTS` over-the-shoulder · `MCU` peito pra cima 50mm · `CU` close 85mm · `CU+DI` close com dolly-in (revelação) · `MS+DO` médio com dolly-out (isolamento) · `2S` two-shot 50mm · `2S+TR` two-shot com truck lateral · `RACK` foco que passa de um para outro · `ECU` insert macro · `LOW` contra-plongée · `HIGH` plongée · `REA` reação sem fala 4 s (corte de reação) · `CAR-T` 2-shot do banco de trás · `CAR-M` perfil do motorista · `CAR-P` perfil do passageiro · `CAR-EXT` carro andando visto de fora.
+
+## Correções registradas (cada erro corrigido vira regra; conferir antes de gerar)
+| Data | Erro visto | Regra para não repetir |
+|---|---|---|
+| 11/12/2026 | Legenda queimada na tela do vídeo | Fala sem aspas ('the exact spoken words being: ...') e frase de proibição de texto em todo prompt |
+| 11/12/2026 | Partículas, poeira e brilhos flutuando | 'no particles, no dust, no sparkles, no visual effects' em todo prompt |
+| 11/12/2026 | Vídeo sem áudio (ex.: planos 007 e 011) | Passar sempre `voice` quando há fala; conferir o arquivo (faixa de áudio e volume > -38 dB); refazer até 4 vezes; reportar se esgotar |
+| 11/12/2026 | Fala repetida duas vezes | Frase 'cada fala é dita uma única vez, sem repetir, seguida de silêncio' |
+| 11/12/2026 | Voz não combinava com gênero/idade | Voz por personagem E por idade (versões de flashback têm voz própria); homem = voz masculina, mulher = feminina |
+| 11/12/2026 | Mão solta/terceira mão na imagem (#76, plano 003) | Regra de anatomia em todo prompt; em plano de mãos, dizer 'exactly two hands, one person, five fingers each'; conferir imagem antes de animar |
+| 11/12/2026 | Filtro de pessoa famosa barrando o vídeo (Renato) | Refazer o avatar com traços diferentes, apagar o antigo (pacote e job) e reimportar |
+| 11/12/2026 | Texto→vídeo com personagem não aceita 4 s | 4 e 6 s só com imagem inicial; sem imagem, 8 s |
+| 11/12/2026 | Vídeo gerado logo após cada imagem | Ordem certa: TODAS as imagens primeiro, depois os vídeos a partir delas; nomes NNN pela ordem da história |
+| 11/12/2026 | Pessoa extra aparecendo na borda/ao lado em plano de 1 só personagem (imagem de cena ignorava 'No one else in frame'; ex.: planos 049 e 052) | Identificar quem está na cena: plano de 1 personagem leva no prompt da IMAGEM 'completely ALONE in the frame, no other person, not even partial body, shoulder, hair or silhouette at edges; whoever they talk to is off-screen'. Em dúvida, colocar só 1 pessoa. Após gerar, conferir contact sheet das imagens e refazer as com intruso |
+| 11/12/2026 | Mulher aleatória aparece no canto de plano em que um homem fala com o Renato (#658, repetição do erro anterior) | A regra 'ALONE' vale também no prompt do VÍDEO ('ONLY person visible during the entire clip; nobody enters or appears at edges; interlocutor off-screen'), não só na imagem. Conferir o resultado nas duas etapas |
+| 11/12/2026 | Ação sem sentido no vídeo: mulher 'cortando' o copo (plano 098, 'taps a knife against a glass') | Descrever objeto e gesto fisicamente plausíveis e inequívocos: brinde = colher pequena batendo de leve na borda do copo, 'the glass stays whole, nothing is cut or broken'. Evitar facas perto de objetos que não devem ser cortados. Rever planos de inserto de ação antes de gerar |
+| 11/12/2026 | Vídeos curtos (4 s) de plano com fala saem sem áudio mesmo após 4 tentativas (#1309, #1315: planos 115, 127, 205, 251) | Checar áudio de TODO vídeo com fala (faixa + mean > -38 dB). Refazer; a partir da 3ª tentativa usar 6 s e depois 8 s (mais tempo p/ a fala), até 6 tentativas; a sobra corta-se no CapCut |
+| 12/12/2026 | Ambiente trocado: fachada (exterior) gerada como salão (interior); cena de casaco dentro do restaurante gerada na rua | Seção 'Mudança de ambiente': mapa de ambientes por cena, ambiente repetido em todo prompt, interior ≠ exterior, plano de transição a cada troca, figurino por ambiente, conferir cenário na curadoria |
+| 14/12/2026 | Ritmo lento demais frente ao canal de referência (Amor de Cristal: plano médio de 4 s, sem narrador) e câmera repetida | Seguir 'Referência 2' e o 'Catálogo de câmera': título dito no 1º segundo, falas de 6–16 palavras, clipes de REAÇÃO de 4 s para cortar as falas, nunca o mesmo setup duas vezes seguidas, cobertura do carro em 4 ângulos |
+**Procedimento:** quando o usuário corrigir algo, no mesmo turno (1) consertar, (2) acrescentar linha nesta tabela nas 3 cópias da skill, (3) refletir no `build.py` do gerador, se for regra de prompt.
