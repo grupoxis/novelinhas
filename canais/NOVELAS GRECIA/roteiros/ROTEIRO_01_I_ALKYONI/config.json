@@ -1,0 +1,88 @@
+{
+ "project_id": 14,
+ "projeto": "GRECIA 01 - I ALKYONI",
+ "pacote": "GRECIA 01",
+ "arquivo": "ROTEIRO_01_I_ALKYONI",
+ "titulo": "Εκείνη ήταν 21 ετών, εκείνος ένας 71χρονος εκατομμυριούχος — Το μυστικό της νύχτας του γάμου τους...",
+ "idioma": "Greek (modern Greek, ελληνικά) with a natural native accent from Greece",
+ "style": "Photorealistic cinematic 16:9 film still, natural skin texture, like a high-end Greek island drama series, luminous Aegean light.",
+ "vozes": {
+  "Danai": [
+   "aoede",
+   "young adult female"
+  ],
+  "Leonidas": [
+   "sadaltager",
+   "deep older male"
+  ],
+  "Myrto": [
+   "erinome",
+   "cold elegant mature female"
+  ],
+  "Petros": [
+   "enceladus",
+   "young adult male"
+  ],
+  "Babis": [
+   "umbriel",
+   "cheerful raspy middle-aged male"
+  ]
+ },
+ "elenco": {
+  "Danai": "[Danai] (21-year-old adult Greek woman, fresh youthful face, long wavy copper-brown hair worn loose, grey-green eyes, sky-blue linen shirt with long sleeves, high-waist white wide-leg trousers)",
+  "DanaiNyfi": "[DanaiNyfi] (Danai, 21-year-old adult Greek woman, fresh youthful face, long wavy copper-brown hair with a thin gold olive-leaf headband, grey-green eyes, modest floor-length pleated white wedding dress in ancient Greek style with long sleeves and a high neckline)",
+  "DanaiDytria": "[DanaiDytria] (Danai, 21-year-old adult Greek woman, fresh youthful face, copper-brown hair tied back in a wet braid, thick full-body black diving suit with yellow shoulder stripes)",
+  "DanaiStoli": "[DanaiStoli] (Danai, 22-year-old adult Greek woman, fresh youthful face, copper-brown hair in a neat low braid, white short-sleeve merchant navy officer shirt with black shoulder boards, navy trousers)",
+  "Leonidas": "[Leonidas] (71-year-old Greek businessman, bald on top with short white hair on the sides, thick white mustache, no beard, round tortoiseshell glasses, navy double-breasted blazer with gold buttons, cream open-collar shirt, white trousers)",
+  "Myrto": "[Myrto] (58-year-old elegant Greek woman, short silver-blonde bob, crimson-red trouser suit, big amber bead necklace)",
+  "Petros": "[Petros] (29-year-old Greek man, dark curly hair, full dark beard, grey mechanic coverall with rolled sleeves)",
+  "Babis": "[Babis] (60-year-old stocky Greek fisherman, sunburnt round face, grey stubble, old straw hat, yellow-and-white checkered shirt, blue suspenders)"
+ },
+ "figurino": [
+  [
+   "Danai",
+   "DanaiNyfi",
+   1,
+   19
+  ],
+  [
+   "Danai",
+   "DanaiDytria",
+   71,
+   87
+  ],
+  [
+   "Danai",
+   "DanaiStoli",
+   152,
+   162
+  ]
+ ],
+ "locais": {
+  "Saloni": "[Saloni] INTERIOR luxurious grand sitting room of a ship-owner's neoclassical Greek island villa, gleaming white marble floor, crystal chandelier, cream silk armchairs, low marble table, tall arched doors open to a terrace above the sea, no bed",
+  "Synergeio": "[Synergeio] INTERIOR small boat-repair workshop by the harbor, wooden workbench, boat engine parts, hanging ropes and tools, whitewashed stone walls, big open doors to the sea, no signs",
+  "Taratsa": "[Taratsa] EXTERIOR wide terrace of a cliff villa, white balustrade, breakfast table with white cloth, bougainvillea, deep-blue Aegean sea",
+  "Archeio": "[Archeio] INTERIOR old archive room of a shipping company, tall metal shelves with plain folders, rolled nautical charts, a wooden table with a desk lamp, small high window, no lettering",
+  "Limani": "[Limani] EXTERIOR small Greek fishing harbor, colorful wooden boats, yellow nets on the quay, white houses behind, no signs",
+  "Kaiki": "[Kaiki] EXTERIOR deck of a small traditional blue-and-white wooden Greek fishing boat on the open sea, wooden rail, coiled ropes, no land in sight",
+  "Symvoulio": "[Symvoulio] INTERIOR modern boardroom of a shipping company, very long dark table, leather chairs, tall windows over the port, a model ship on a shelf, no lettering",
+  "Nafpigeio": "[Nafpigeio] EXTERIOR Greek island shipyard, huge white bow of a new ferry on the slipway decorated with blue ribbons, cranes, blue sea, no lettering on the ship",
+  "Dimarcheio": "[Dimarcheio] EXTERIOR monumental wide marble staircase of a neoclassical Greek island town hall, columns, palm trees, no signs, no flags",
+  "Gefyra": "[Gefyra] INTERIOR navigation bridge of a modern ferry, wide panoramic windows over the blue sea, control console with blurred unreadable screens",
+  "Katastroma": "EXTERIOR open passenger deck of a modern white ferry in the MORNING, simple wooden benches, white rail, bright blue sea and sky, no lettering",
+  "Vythos": "UNDERWATER, blue clear Aegean sea, a sunken white ferry resting on the sandy seabed, sunbeams from above, small fish, no lettering on the ship",
+  "ExtErmoupoli": "EXTERIOR neoclassical harbor town climbing two hills above a deep-blue bay on a Greek island, MORNING, no signs",
+  "ExtVilla": "EXTERIOR large neoclassical white-and-ochre villa on a cliff above the Aegean sea, MORNING, cypress trees",
+  "ExtGrafeia": "EXTERIOR neoclassical three-story building on a Greek harbor front, AFTERNOON, tall windows, one window with a closed dark curtain, no signs, no flags",
+  "ExtPelagos": "EXTERIOR aerial view of the open deep-blue Aegean sea at MIDDAY, one small blue-and-white wooden fishing boat",
+  "ExtLimani": "EXTERIOR big Greek passenger port with several white ferries at the docks, DAY, no lettering on the ships",
+  "ExtFerry": "EXTERIOR new white modern ferry at the dock of a Greek island town, MORNING, no lettering on the ship",
+  "ExtFerry2": "EXTERIOR new white modern ferry sailing on the bright blue Aegean sea, MORNING, small white wake, islands on the horizon, no lettering on the ship"
+ },
+ "fixi": {
+  "79": " He stands on the open deck by the rail with only the open sea behind him; no cabin, only one boat.",
+  "87": " A big plain towel lies over the shoulders of her black diving suit.",
+  "155": " Babis is STANDING, full body, on the right, facing the camera. Leonidas is SEATED on the wooden bench on the left, seen from behind. Do not swap them."
+ },
+ "ovr": {}
+}

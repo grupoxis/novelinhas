@@ -1,0 +1,4 @@
+STATUS — 15/12/2026
+Roteiro 01 "La noche de bodas": PRONTO (E:\ESP01_NOCHE_DE_BODAS_CORRIGIDO.mp4, thumbs em E:\ESP01_thumbs). Só ficaram roteiro, síntese e publicação.
+Roteiro 02 "La voz del desierto" (Dark Planner projeto 13, pacote 15): roteiro em cenas.txt (fonte) e no TXT; 171 imagens prontas e conferidas; vídeos rodando com ferramentas/gerar_es02.py vid_auto (retoma sozinho).
+Falta no 02: conferir falas (transcricao_videos.json) e imagem, refazer os ruins (OVR em gerar_es02.py), montar com a skill capcut-novela: ESP02_VOZ_DEL_DESIERTO. Depois título, descrição e thumbs.

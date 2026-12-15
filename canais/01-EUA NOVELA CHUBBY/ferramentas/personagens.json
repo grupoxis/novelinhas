@@ -1,0 +1,55 @@
+{
+ "base_url": "http://127.0.0.1:7812",
+ "project_id": 2,
+ "out": "../roteiros/ROTEIRO_01_CHUBBY_CHRISTMAS/referencias",
+ "altura_label": "Height",
+ "chars": [
+  {
+   "tag": "Josie",
+   "label": "JOSIE",
+   "altura": "5'5\"",
+   "desc": "32-year-old American woman who is very obese, about 130 kg (287 lb) at 5'5\", a US plus size 26 to 28 (3X-4X): a very large soft rounded body with a big belly, very wide hips, thick upper arms and thick thighs, a full round face with full cheeks and a soft double chin, warm brown eyes, dark auburn hair in a loose low braid. Clothing sized to her real body: a roomy cranberry-red wool coat worn open over a cream knit sweater that stretches over her belly, dark stretch jeans, tartan scarf, brown ankle boots. Shy warm expression. Realistic, natural, dignified and attractive, never a caricature."
+  },
+  {
+   "tag": "Daniel",
+   "label": "DANIEL",
+   "altura": "6'1\"",
+   "desc": "42-year-old American man, tall, broad shoulders, longer dark brown hair swept back and reaching the collar with grey at the temples, thick full dense beard, piercing blue eyes, charcoal wool overcoat worn open over a navy suit and white shirt with no tie, black leather shoes, tired kind expression."
+  },
+  {
+   "tag": "Walt",
+   "label": "WALT",
+   "altura": "5'10\"",
+   "desc": "60-year-old American man, maitre d' of an elegant restaurant, silver hair neatly combed, black vest over a white shirt, black bow tie, black trousers and polished black shoes, gentle formal expression."
+  },
+  {
+   "tag": "Linda",
+   "label": "LINDA",
+   "altura": "5'7\"",
+   "desc": "38-year-old American woman, Josie's older sister, slim, shoulder-length light brown hair, forest-green wool coat over a white blouse, black trousers, ankle boots, holding nothing in her hands, worried apologetic expression."
+  }
+ ],
+ "flash": [],
+ "locs": [
+  {
+   "tag": "Aldine",
+   "desc": "an elegant small American restaurant dining room on Christmas Eve, eight tables with white tablecloths and candles, tall windows showing heavy snowfall outside, a discreet decorated Christmas tree in the corner, warm amber lighting, empty of people."
+  },
+  {
+   "tag": "ApartamentoJosie",
+   "desc": "a small cozy American apartment living area at dusk, a small table set for four with plates and a centerpiece, warm string lights, a small Christmas tree, a red tin on the counter, snow visible through the window, empty of people."
+  },
+  {
+   "tag": "RuaNeve",
+   "desc": "a big-city American street at night in heavy snowfall, street lamps glowing, snow-covered sidewalks, a few lit shop windows, no people."
+  },
+  {
+   "tag": "CarroDaniel",
+   "desc": "the back seat interior of a dark luxury sedan at night, snow falling outside the windows, soft dashboard glow, empty of people."
+  },
+  {
+   "tag": "CafeManha",
+   "desc": "a simple warm American corner cafe on the morning of December 25th, wooden tables, soft sunlight through frosted windows, a small wreath on the door, empty of people."
+  }
+ ]
+}

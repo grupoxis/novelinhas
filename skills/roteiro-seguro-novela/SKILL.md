@@ -5,6 +5,9 @@ description: Regras para escrever roteiros, falas, narração, títulos e thumbn
 
 # Roteiro seguro para novelinhas no YouTube
 
+> **NUNCA REPETIR HISTÓRIA:** antes de qualquer roteiro de novelinha, ler `../cenas-novelinha/HISTORIAS_JA_USADAS.md` (C:/Users/italo/.claude-conta-2/skills/cenas-novelinha). Nomes, segredo, vilão, desfecho, objetos e frases listados são proibidos em todos os canais.
+
+
 Baseado no estudo "Por que canais de história caem na política de Conteúdo Chocante e Desagradável", adaptado para **novelinhas** (melodrama familiar com morte, doença, traição, dívida, crime e segredos).
 
 ## O problema de fundo

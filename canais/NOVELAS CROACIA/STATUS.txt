@@ -1,0 +1,4 @@
+STATUS — 15/12/2026
+Roteiro 01 "Bračna noć": PRONTO e exportado em E:\1-cro.mp4 (14min49s). Thumbs em E:\HR01_thumbs.
+Imagens, vídeos e estados apagados a pedido do usuário. Ficaram: roteiro, SINTESE.txt e PUBLICACAO.txt.
+Próximo roteiro: ler antes HISTORIAS_JA_USADAS.md (skill cenas-novelinha) e não repetir nada. Modelo de gerador mais novo: NOVELAS ESPANHOL/ferramentas/gerar_es02.py.

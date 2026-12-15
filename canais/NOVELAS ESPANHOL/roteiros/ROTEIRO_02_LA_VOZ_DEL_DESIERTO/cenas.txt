@@ -1,0 +1,183 @@
+# 1 | El papel al revés | Biblioteca | NIGHT, the wedding night, warm lamplight
+SOLO|Abril||Don Nasser, acaba de firmar un papel que está al revés.|Standing beside the big desk, puzzled.
+REA|Nasser|||Seated at the desk, he stops with a fountain pen in his hand, very still, discovered
+OTS|Nasser|Abril|Cierra la puerta, Abril. Y baja la voz, por favor.|He is seated at the desk.
+CUOTS|Abril|Nasser|Nos casamos esta tarde, ¿y ya tengo que guardarle secretos?|
+LOW|Nasser||Uno nada más. Tarik es el único que sabe que no puedo ver.|Seated at the desk, both hands resting on the silver handle of his cane, eyes unfocused.
+CU|Abril||Pero usted me dijo que mi vestido era hermoso.|
+SOLO|Nasser||Todas las novias se ponen algo hermoso. Era una apuesta segura.|Seated at the desk, a hint of dry humor.
+ACAO|Abril|||Standing at the desk, she picks up a plain sheet of paper and turns it around in her hands
+HIGH|Nasser||Tú vives de leer en voz alta. Léeme qué acabo de firmar.|Seated at the desk.
+MCU|Abril||Dice que usted no quiere recibir a su hija. Ni hoy, ni nunca.|She holds a plain sheet of paper, only its blank back visible.
+CU+DI|Nasser||Eso es imposible. Mi hija no me escribe desde hace seis años.|
+OTS|Abril|Nasser|Pues esto es la respuesta a una carta suya. De la semana pasada.|
+REA|Nasser|||His hand tightens around the silver handle of his cane, deeply shaken
+GER34|Tarik|Abril|Perdón. No sabía que la señora leía los papeles del jeque.|He stands in the open doorway, a leather folder under his arm, polite cold smile.
+CU|Abril||Solo le leía un cuento antes de dormir, señor Tarik.|An innocent smile.
+MCU|Tarik||Qué amable. Desde mañana, de los cuentos me encargo yo.|
+ACAO|Abril|||She stands with one hand behind her back hiding a folded sheet of paper, looking toward the door, alert
+# 2 | Once pasos hasta la fuente | PatioPalacio | MORNING, fresh soft sunlight
+AER||||Quiet establishing view of the courtyard, the fountain and the palm trees
+GER34|Samira|Abril|Años sirviendo café en esta casa, y nunca vi una novia tan despierta.|She holds a brass tray with a traditional Arabic coffee pot and tiny cups.
+OTS|Abril|Samira|Samira, ¿quién le lee las cartas a don Nasser?|
+MCU|Samira||El señor Tarik. Cartas, contratos, y hasta el menú, si lo dejan.|
+CU|Abril||¿Y nunca le pareció raro que él no leyera nada?|
+CUOTS|Samira|Abril|En esta casa, señora, lo raro se sirve con mucha azúcar.|A mischievous look.
+REA|Abril|||She tries not to laugh, biting her lip
+ACAO|Nasser|||He walks slowly along the edge of the fountain, touching the tiled rim with the tip of his cane, full body
+2S|Nasser|Abril|Once pasos hasta la fuente, nueve hasta la mesa. Siéntate, Abril.|They are seated at a small low table with coffee and dates.
+OTS|Abril|Nasser|Usted necesitaba una lectora. ¿Para qué me pidió matrimonio?|Seated at the low table.
+SOLO|Nasser||Porque a una empleada la despide Tarik con una llamada. A mi esposa, no.|Seated at the low table.
+CU|Abril||Y yo que pensé que se había enamorado de mi programa.|Playful.
+HIGH|Nasser||Tres años te escuché cada noche. Eras la única voz que no me pedía nada.|Seated, sincere.
+CU+DI|Abril||Usted prometió reabrir Radio Ceiba. Once familias viven de esa estación.|
+OTS|Nasser|Abril|Y la vas a tener. A cambio de un año diciéndome la verdad.|Seated at the low table.
+REA|Abril|||She takes a slow breath and nods, decided
+# 3 | Una carta muy larga | Majlis | AFTERNOON, light filtered through carved screens
+ACAO|Tarik|||He walks into the hall toward the camera carrying a leather folder, self-assured, full body
+TRIO|Tarik|Nasser,Abril|Llegó carta de la fundación, jeque. Se la leo en un minuto.|He stands holding an open letter, its blank back to the camera.
+OTS|Nasser|Tarik|Adelante, Tarik. Hoy mi esposa se queda a escuchar.|Seated on the low cushioned sofa.
+MCU|Tarik||Dice que las tres escuelas van muy bien, y que le mandan saludos.|He holds a letter, its blank back to the camera.
+REA|Abril|||Seated on the low cushioned sofa, she narrows her eyes, watching someone off-screen with suspicion
+CU|Abril||Qué carta tan larga para decir tan poquito, ¿no cree?|
+LOW|Tarik||Es que yo resumo, señora. El jeque se cansa con los detalles.|
+CUOTS|Nasser|Tarik|¿Y de mi hija? ¿Llegó algo de Nur esta semana?|Seated on the low cushioned sofa.
+CU+DI|Tarik||Nada, jeque. Como siempre. En su lugar, yo ya no esperaría.|False pity.
+REA|Nasser|||Seated on the low cushioned sofa, he lowers his head, hurt
+SOLO|Abril||Señor Tarik, ¿me presta el sobre? Colecciono estampillas de todo el mundo.|Seated, innocent look.
+OTS|Tarik|Abril|Lo siento, señora. Aquí los papeles viejos se destruyen cada noche.|
+GER34|Nasser|Abril|¿Qué viste, Abril? Te quedaste callada, y tú nunca te callas.|He is seated on the low cushioned sofa, she sits apart from him.
+CU|Abril||Que leyó una página entera sin mover los ojos.|
+# 4 | El atardecer contado | Dunas | SUNSET, golden and orange light
+AER||||Quiet establishing view of the endless golden dunes at sunset
+ACAO|Nasser,Abril|||They walk side by side with space between them along the crest of a dune, toward the camera, he leans on his cane, full bodies
+2S|Nasser|Abril|Antes venía aquí a ver el atardecer. Ahora vengo a oírlo.|They sit on a woven red rug on the sand, apart from each other.
+OTS|Abril|Nasser|Pues hoy se lo narro yo. Pero cobro por palabra, le aviso.|Seated on a woven red rug on the sand.
+CU|Abril||La arena parece pan recién horneado, y el cielo, mermelada de durazno.|She looks at the horizon, delighted.
+REA|Nasser|||He laughs softly with his eyes closed, face lit by the sunset
+SOLO|Nasser||Nur dibujaba casas en esta arena, con un palito, cuando era niña.|Seated on a woven red rug on the sand, nostalgic.
+CUOTS|Abril|Nasser|¿Y qué pasó entre ustedes dos, don Nasser?|
+HIGH|Nasser||Quiso irse a Madrid a ser arquitecta. Le dije que, si se iba, no volviera.|Ashamed.
+CU|Abril||Y se fue. Y usted se quedó esperando una carta.|
+CU+DI|Nasser||Esa misma noche me arrepentí. Pero Tarik me leyó la respuesta de ella.|
+OTS|Abril|Nasser|¿Y qué decía esa respuesta, don Nasser?|
+MCU|Nasser||Que para ella, su padre era un señor en una foto vieja.|
+CU|Abril||Ninguna hija escribe eso. Eso lo escribe alguien con miedo.|
+REA|Nasser|||He slowly turns his face toward the voice beside him, a spark of hope
+MS+DO|Nasser,Abril|||Two small seated figures on a red rug on top of a huge dune, apart from each other, looking at the horizon, seen from far away
+# 5 | El que vende dátiles | Zoco | MORNING, sunlight through fabric awnings
+AER||||Quiet establishing view of the traditional market lane with its stalls of dates and spices, almost empty
+GER34|Samira|Abril|Si quiere secretos, compre dátiles. El que vende dátiles lo sabe todo.|She holds a small basket of dates beside a market stall.
+OTS|Abril|Samira|Yo solo quiero uno, Samira. ¿Dónde vive Nur?|
+CU|Samira||En Madrid. Cada año le mando una caja de dátiles a su casa.|
+REA|Abril|||She is stunned, lips slightly parted
+CUOTS|Abril|Samira|¿Y ella qué le contesta cuando los recibe?|
+SOLO|Samira||Me da las gracias, y siempre pregunta lo mismo: si su papá sigue enojado.|
+CU|Abril||Samira, él cree que ella no le escribe desde hace seis años.|
+REA|Samira|||She covers her mouth with one hand, shocked
+OTS|Samira|Abril|¡Pero si yo misma le entrego esas cartas al señor Tarik!|
+CU+DI|Abril||Entonces él se las guarda. Y luego inventa lo que dicen.|
+MCU|Samira||Ay, señora. Y yo que le servía siempre el mejor pedazo de cordero.|Comic indignation.
+ACAO|Samira|||Beside a market stall, she takes a small phone out of her handbag and looks at it with determination
+# 6 | Setenta y dos respuestas | EstudioAbril | EVENING, blue dusk outside, warm lamp
+AER@ExtMadrid||||Quiet establishing view of the rooftops of Madrid at dusk
+SOLO@PisoMadrid|Nur||¿Quién habla? Este número solo lo tiene Samira.|She holds a phone to her ear.
+MCU|Abril||Me llamo Abril. Soy la esposa de su papá, y le pido que no cuelgue.|She holds a phone to her ear, seated at the small desk.
+CU@PisoMadrid|Nur||¿La esposa? Mi papá no me invitó ni a su boda.|She holds a phone to her ear, hurt.
+HIGH|Abril||Su papá ni siquiera sabe que usted le escribe.|She holds a phone to her ear.
+REA@PisoMadrid|Nur|||Holding a phone to her ear, she freezes, confused
+LOW@PisoMadrid|Nur||Tengo setenta y dos respuestas suyas. Todas me dicen que no vuelva.|She holds a phone to her ear.
+CU|Abril||Su papá no pudo escribirlas. Nur, él ya no puede ver.|She holds a phone to her ear, gentle.
+CU+DI@PisoMadrid|Nur||¿Cómo que no puede ver? ¿Desde cuándo está así mi papá?|She holds a phone to her ear, worried.
+SOLO|Abril||Desde el año en que usted se fue. Y solo lo sabe Tarik.|She holds a phone to her ear, seated at the small desk.
+REA@PisoMadrid|Nur|||Phone lowered in her hand, tears in her eyes, looking at the architecture drawings on her table
+MCU@PisoMadrid|Nur||Yo le pedí a Tarik las cuentas de las escuelas. Ahí empezó el silencio.|She holds a phone to her ear, realizing something.
+CU|Abril||Entonces no le tiene miedo a usted. Le tiene miedo a sus preguntas.|She holds a phone to her ear.
+SOLO@PisoMadrid|Nur||Dígale a mi papá que todavía dibujo casas en la arena.|She holds a phone to her ear, smiling through tears.
+ACAO|Abril|||Seated at the small desk, she places an old portable cassette recorder in front of her and rests her hand on it, with an idea
+# 7 | Lo que decía el médico | ClinicaRiad | MORNING, bright soft daylight
+AER@ExtClinica||||Quiet establishing view of the modern clinic building among palm trees
+GER34|Nasser|Abril|No entiendo a qué vinimos. Tarik me leyó ese resultado hace años.|He is seated in a light armchair, hands on his cane.
+OTS|Abril|Nasser|Por eso vinimos, don Nasser. Porque se lo leyó Tarik.|
+SOLO|Nasser||Dijo que no había remedio. Que mejor me acostumbrara a la oscuridad.|Seated in a light armchair, hands on his cane.
+ACAO|Abril|||Standing by the window, she takes a plain sheet of paper out of a plain envelope and reads it
+REA|Abril|||She looks up from the paper, stunned, eyes moist
+CUOTS|Nasser|Abril|Abril, estás respirando distinto. ¿Qué dice ese papel?|
+CU|Abril||Dice cataratas, don Nasser. Dice que se opera en una mañana.|Moved, a trembling smile.
+CU+DI|Nasser||¿Me estás diciendo que yo podía haber visto todos estos años?|
+OTS|Abril|Nasser|Le estoy leyendo lo que está escrito. Palabra por palabra.|
+REA|Nasser|||His eyes fill with tears, he breathes deeply
+LOW|Nasser||Seis años, Abril. Me quitó seis años de luz, y a mi hija.|Seated in a light armchair, dignified anger.
+CU|Abril||La luz la recuperamos el domingo. A su hija la encontré anoche.|Warm smile.
+HIGH|Nasser||¿Hablaste con Nur? ¿Qué te dijo mi hija?|Trembling hope.
+MCU|Abril||Que todavía dibuja casas en la arena.|Moved.
+REA|Nasser|||He laughs and cries silently at the same time, one hand over his heart
+# 8 | Lo que sale al aire | EstudioAbril | NIGHT, one warm lamp, dark palms outside
+GER34|Abril|Nasser|Mañana firma en el consejo. Tarik le va a leer el documento, como siempre.|She stands beside the small desk, he is seated in an armchair.
+OTS|Nasser|Abril|Y yo voy a firmar, como siempre. ¿Qué estás tramando?|Seated in an armchair.
+SOLO|Abril||En la radio hay una regla: todo lo que sale al aire se graba.|She holds an old portable cassette recorder.
+CU|Nasser||Me casé con una locutora, y me salió detective.|Amused.
+CUOTS|Samira|Abril|Yo pongo el aparato debajo de la servilleta. Nadie revisa el café.|Conspiratorial.
+CU+DI|Abril||Don Nasser, si esto falla, Tarik va a decir que yo lo inventé todo.|Worried.
+MCU|Nasser||Solo te he oído mentir una vez. Cuando dijiste que te gustaba mi café.|Seated in an armchair, dry humor.
+REA|Abril|||She laughs quietly, relieved, one hand on her chest
+ACAO|Samira|||She covers an old portable cassette recorder with a folded white cloth on a brass tray
+# 9 | Palabra por palabra | Jaima | NIGHT, warm lantern light
+AER@ExtJaima||||Quiet establishing view of the big tent glowing in the desert at night
+GER34|Tarik|Nasser|Es el permiso para ampliar las escuelas, jeque. Solo falta su firma.|He holds an open document, its blank back to the camera.
+OTS|Nasser|Tarik|Léemelo completo, Tarik. Esta noche tengo tiempo de sobra.|Seated on cushions, hands on his cane.
+SOLO|Tarik||Dice que la fundación construirá dos aulas nuevas para los niños.|He holds an open document, its blank back to the camera, pretending to read.
+REA|Abril|||Seated on cushions, she watches someone off-screen, tense, waiting
+CU|Nasser||¿Eso dice? ¿Palabra por palabra, como lo estás leyendo?|
+CUOTS|Tarik|Nasser|Palabra por palabra, jeque. ¿Cuándo le he leído yo otra cosa?|
+ACAO|Abril|||Standing beside a brass tray, she lifts a white cloth and picks up an old portable cassette recorder
+MCU|Abril||Qué bueno que lo dijo tan claro, porque quedó grabado.|She holds an old portable cassette recorder.
+TRIO|Abril|Tarik,Nasser|Ahora leo yo. Este documento le entrega toda la fundación a Tarik Haddad.|She holds an open document, its blank back to the camera.
+REA|Tarik|||He freezes, color gone from his face
+LOW|Tarik||Esa mujer llegó hace un mes, jeque. Yo llevo veinte años a su lado.|Offended, defensive.
+CU+DI|Nasser||Veinte años a mi lado, y nunca me dijiste que había remedio.|
+OTS|Tarik|Nasser|Yo lo cuidé. Sin mí, usted no encontraba ni la puerta.|Desperate.
+GER34|Nur|Tarik|La puerta la encontré yo, Tarik. Y traje las setenta y dos cartas.|She stands at the open entrance of the tent holding a thick bundle of plain envelopes tied with a ribbon.
+CU|Nasser||Ese paso lo conozco. Así caminaba mi hija cuando llegaba tarde.|He lifts his head, moved, listening.
+REA|Nur|||Her eyes fill with tears, a trembling smile
+OTS|Nur|Nasser|Perdón por la tardanza, papá. Había seis años de tráfico.|
+CUOTS|Nasser|Nur|Perdóname tú a mí, hija. Esa puerta nunca estuvo cerrada.|
+SOLO|Nur||Las cuentas de las escuelas ya las tiene el auditor, Tarik. Todas.|Firm and calm.
+MCU|Nasser||Deja las llaves sobre la mesa. Mañana le explicas todo al auditor.|Serene authority.
+ACAO|Tarik|||He stands alone outside at the entrance of the tent at night, head down, his leather folder hanging from one hand
+# 10 | La cara de la voz | ClinicaRiad | MORNING, very soft diffused daylight, curtains half closed
+ACAO|Nasser|||Seated in a light armchair, a clean soft white bandage covers both his eyes, he waits calmly with his hands on his cane
+GER34|Abril|Nasser|El doctor dice que la quite despacio. Así que no haga trampa.|He is seated in a light armchair, seen only from behind; she stands facing him.
+OTS|Nasser|Abril|Tengo miedo, Abril. ¿Y si afuera no es como tú me lo contaste?|A clean soft white bandage covers both his eyes; seated in a light armchair.
+CU|Abril||Entonces me demanda. Pero le advierto que no tengo dinero.|Nervous humor, moist eyes.
+REA|Nasser|||No bandage: he opens his eyes slowly and blinks in the soft light, amazed, focusing for the first time
+CU+DI|Nasser||Así que esa es la cara de la voz.|No bandage; his eyes are focused and shining, deeply moved.
+REA|Abril|||She smiles with tears running down her cheeks
+CUOTS|Abril|Nasser|¿Y bien? ¿Me parezco a lo que se imaginaba?|
+SOLO|Nasser||No. Te imaginaba más alta, y muchísimo menos despeinada.|No bandage; seated in a light armchair, dry humor, bright focused eyes.
+OTS|Nur|Nasser|Papá, aquí estoy. Ya me salieron canas, no te asustes.|
+CU|Nasser||Eres igual a la niña que dibujaba casas en la arena.|No bandage; bright focused eyes full of tears.
+# 11 | El año de la verdad | Biblioteca | MORNING, golden sunlight through the carved window
+AER@ExtPalacio||||Quiet establishing view of the palace among palm trees at sunrise
+GER34|Nasser|Abril|Hoy se cumple el año, Abril. Y Radio Ceiba ya tiene antena nueva.|He stands beside the desk holding a book, bright focused eyes.
+OTS|Abril|Nasser|Me llamaron las once familias. Gritaban tanto que no entendí nada.|Laughing.
+SOLO|Nasser||Te están esperando. Una estación sin su voz es solo un cuarto con cables.|Standing beside the desk, kind.
+CU|Abril||Qué raro. Yo pensé que hoy iba a estar contenta.|Bittersweet.
+CUOTS|Nasser|Abril|Ahora también leo caras. Y la tuya dice que extrañas tu casa.|
+REA|Abril|||She smiles and wipes a tear with her fingers
+MCU|Abril||Me casé para salvar una radio. Nadie me avisó que iba a extrañar un desierto.|
+ACAO|Nasser|||Standing at the desk, he places an old portable cassette recorder inside a small open wooden box
+CU+DI|Nasser||Llévate la grabadora. Y grábame un atardecer de tu tierra.|
+MS+DO|Nasser|||He stands alone by the carved window, looking out at the palm trees, small in the large library
+# 12 | Al aire | CabinaCeiba | NIGHT, three months later, warm desk lamp
+AER@ExtCeiba||||Quiet establishing view of the little radio station house under the giant ceiba tree at nightfall
+SOLO|Abril||Buenas noches. Esto es Radio Ceiba, y yo leo para quien no puede leer.|Seated at the desk in front of a big studio microphone, headphones on.
+CU|Abril||Tenemos una llamada. Adelante, ¿desde dónde nos escucha?|Headphones on, studio microphone in front of her, not covering her mouth.
+LOW@ExtCeiba|Nasser||Desde su puerta, señorita. Vine a ver ese atardecer, y llegué de noche.|He stands outside the little house holding a phone to his ear, smiling, bright focused eyes.
+REA|Abril|||Headphones on, she freezes and then smiles in disbelief, looking toward the door
+GER34|Nasser|Abril|Crucé medio mundo para conocer la casa de una voz.|He stands in the open doorway of the radio booth, smiling, without cane.
+OTS|Abril|Nasser|Aquí todos los invitados firman el libro. Tenga, don Nasser.|She holds out an open guest book with blank pages.
+ACAO|Nasser|||Standing at the desk, he signs in an open guest book with a pen, with a mischievous smile
+CU|Abril||Don Nasser, lo firmó al revés otra vez.|She looks down, then up, laughing.
+CU+DI|Nasser||Ya veo perfectamente. Lo hice para que me lo tengas que leer.|Tender, mischievous, bright focused eyes.
+2S|Abril|Nasser|Entonces siéntese, que estamos al aire. Y esta historia apenas empieza.|She sits at the desk with a big studio microphone; he sits on the other side of the desk.

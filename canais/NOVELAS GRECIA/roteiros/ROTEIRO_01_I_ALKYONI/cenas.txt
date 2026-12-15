@@ -1,0 +1,174 @@
+# 1 | Ξέρω ποια είσαι | Saloni | NIGHT, the wedding night, warm lamplight, open terrace door, dark sea outside
+SOLO|Leonidas||Ξέρω ποια είσαι, Δανάη. Το ήξερα πριν από τον γάμο.|Seated in an armchair, calm and grave.
+REA|Danai|||She freezes, the color leaving her face, discovered
+OTS|Danai|Leonidas|Δεν καταλαβαίνω. Τι εννοείτε, κύριε Λεωνίδα;|She stands, tense.
+CU+DI|Leonidas||Είσαι η αδελφή του μηχανικού που κατέστρεψα.|Heavy with guilt.
+CU|Danai||Και με παντρευτήκατε ενώ το ξέρατε; Γιατί;|Shocked.
+LOW|Leonidas||Για τον ίδιο λόγο που με παντρεύτηκες κι εσύ. Για την αλήθεια.|Seated in an armchair.
+ACAO|Danai|||She steps back toward the open terrace door, alert, the dark sea behind her, full body
+MCU|Danai||Ήρθα σε αυτό το σπίτι για να σας καταστρέψω.|Dropping the mask, fierce.
+OTS|Leonidas|Danai|Το ξέρω. Γι' αυτό σου έχω γαμήλιο δώρο.|Seated in an armchair, a faint dry smile.
+ACAO|Leonidas|||Seated, he places a small plain wooden box on the low table in front of him
+HIGH|Danai||Αν είναι κόσμημα, μπορείτε να το κρατήσετε.|Proud.
+SOLO|Leonidas||Είναι μία μετοχή. Μόνο μία. Αλλά αυτή αποφασίζει για όλα.|Seated in an armchair.
+CU|Danai||Γιατί να εμπιστευτείτε κάποια που σας μισεί;|Confused.
+CUOTS|Leonidas|Danai|Γιατί όλοι οι άλλοι με αγαπούν για τα λεφτά μου.|
+REA|Danai|||She looks down at something off-screen, her anger mixing with doubt
+MCU|Leonidas||Σε σαράντα μέρες ψηφίζουμε. Ως τότε, βρες ποιος είπε ψέματα.|Seated in an armchair.
+CU|Danai||Κι αν αυτός που είπε ψέματα είστε εσείς;|Challenging.
+LOW|Leonidas||Τότε ψήφισε εναντίον μου. Και θα σου ανοίξω εγώ την πόρτα.|Standing now, dignified.
+ACAO|Danai|||She picks up the small plain wooden box from the low table with one hand, determined
+# 2 | Κάτω από τη θάλασσα | Synergeio | MORNING, sunlight through the open doors
+AER@ExtErmoupoli||||Quiet establishing view of the harbor town climbing the hill above the blue sea
+GER34|Petros|Danai|Παντρεύτηκες τον άνθρωπο που μου πήρε τη δουλειά; Τρελάθηκες;|He stands by a boat engine holding a rag, angry.
+OTS|Danai|Petros|Μπήκα στο σπίτι του, Πέτρο. Δύο χρόνια έψαχνα μια πόρτα.|
+CU|Petros||Το πλοίο βούλιαξε κι έφταιγε ο μηχανικός. Τελείωσε αυτή η ιστορία.|Bitter.
+SOLO|Danai||Βγήκαν όλοι ζωντανοί χάρη σε σένα. Αυτό δεν το έγραψε κανείς.|Passionate.
+REA|Petros|||He looks away, swallowing hard
+CUOTS|Petros|Danai|Τους είχα ειδοποιήσει, Δανάη. Η αντλία δεν άντεχε άλλο ταξίδι.|
+CU+DI|Danai||Ποιος σου απάντησε τότε; Ποιος σου είπε να φύγετε;|
+HIGH|Petros||Ένας κωδικός από τα γραφεία. Τον έγραψα στο ημερολόγιο της μηχανής.|
+MCU|Danai||Και πού είναι τώρα αυτό το ημερολόγιο;|
+OTS|Petros|Danai|Εκεί που είναι και το πλοίο. Τριάντα μέτρα κάτω από τη θάλασσα.|
+REA|Danai|||She turns her eyes toward the sea outside, an idea lighting up her face
+CU|Danai||Ευτυχώς ο κύριος Λεωνίδας παντρεύτηκε μια δύτρια.|A sly smile.
+# 3 | Καλώς τη νύφη | Taratsa | MORNING, bright Aegean sunlight
+AER@ExtVilla||||Quiet establishing view of the white and ochre villa on the cliff above the sea
+GER34|Myrto|Danai|Καλώς τη νύφη. Στα είκοσι ένα μου, εγώ δεν ήξερα ούτε καφέ να φτιάχνω.|She stands beside the breakfast table, elegant false smile.
+OTS|Danai|Myrto|Ούτε εγώ ξέρω, κυρία Μυρτώ. Ξέρω όμως να κρατάω την αναπνοή μου.|Calm, ironic.
+CU|Myrto||Πόσα σου έταξε ο αδελφός μου; Εγώ σου δίνω τα διπλά.|Cold.
+LOW|Danai||Μου έταξε μία μετοχή. Εσείς θα μου δώσετε δύο;|
+REA|Myrto|||Her smile freezes
+2S|Leonidas|Myrto|Η Δανάη έχει πια ψήφο, Μυρτώ. Εσύ πενήντα, εγώ σαράντα εννιά, εκείνη μία.|He is seated at the breakfast table.
+CU+DI|Myrto||Έδωσες τη δουλειά μιας ζωής σε μια κοπέλα που γνώρισες χθες;|Outraged.
+SOLO|Leonidas||Της έδωσα το δικαίωμα να πει όχι. Εσένα κανείς δεν σου το είπε ποτέ.|Seated at the breakfast table.
+CUOTS|Myrto|Leonidas|Η πώληση είναι έτοιμη. Κανένας δεν θα ξαναθυμηθεί την Αλκυόνη.|
+REA|Danai|||She looks up sharply, having heard a name that matters
+MCU|Danai||Ποιος μίλησε για την Αλκυόνη, κυρία Μυρτώ;|
+ACAO|Myrto|||She walks away along the terrace with her handbag, nervous, seen from the front, full body
+CU|Leonidas||Δύο χρόνια δεν είχε πει αυτό το όνομα.|Suspicion dawning.
+# 4 | Η κουρτίνα | Archeio | AFTERNOON, dim light from a high window and a desk lamp
+AER@ExtGrafeia||||Quiet establishing view of the neoclassical headquarters building on the harbor front
+ACAO|Leonidas|||He opens a heavy metal door with a key and steps into the archive room, full body
+OTS|Danai|Leonidas|Όλα τα πλοία σας έχουν φάκελο. Γιατί λείπει μόνο ένας;|
+SOLO|Leonidas||Μου είπαν ότι κάηκε. Κι εγώ προτίμησα να το πιστέψω.|Ashamed.
+CU|Danai||Ο αδελφός μου περίμενε δύο μέρες έξω από το γραφείο σας.|Hurt.
+HIGH|Leonidas||Τον είδα από το παράθυρο. Και τράβηξα την κουρτίνα.|Deep shame.
+REA|Danai|||Her eyes fill with tears of anger
+CUOTS|Danai|Leonidas|Αυτό δεν ήταν λάθος της εταιρείας. Ήταν δικό σας.|
+CU+DI|Leonidas||Το ξέρω. Από τότε δεν έχω ανοίξει εκείνη την κουρτίνα.|
+ACAO|Danai|||She pulls a rolled nautical chart from a shelf and unrolls it on the table under the lamp
+MCU|Danai||Εδώ είναι το στίγμα. Τριάντα μέτρα, ανοιχτά από τη Γυάρο.|
+OTS|Leonidas|Danai|Είναι επικίνδυνο, Δανάη. Μη ρισκάρεις για ένα τετράδιο.|Worried.
+LOW|Danai||Για εσάς είναι τετράδιο. Για τον Πέτρο είναι το όνομά του.|
+REA|Leonidas|||He nods slowly, with respect
+# 5 | Το καΐκι του Μπάμπη | Limani | MORNING, clear fresh sunlight
+AER||||Quiet establishing view of the small fishing harbor with colorful wooden boats
+GER34|Babis|Danai|Κυρία εκατομμυριούχα, σας το λέω από τώρα. Το καΐκι μου δεν έχει πισίνα.|He stands on the quay beside his wooden boat, hands on his hips.
+OTS|Danai|Babis|Δεν θέλω πισίνα, Μπάμπη. Θέλω κάποιον που δεν κάνει ερωτήσεις.|
+CU|Babis||Τότε ήρθες στον κατάλληλο. Πού πάμε, γιατί, και ποιος πληρώνει;|Comic.
+REA|Danai|||She bursts into a warm laugh
+2S|Leonidas|Babis|Πληρώνω εγώ. Έχεις μια θέση και για έναν γέρο;|He stands on the quay.
+SOLO|Babis||Εσείς έχετε τριάντα πλοία, και θέλετε να μπείτε στη βάρκα μου;|Amazed.
+CU|Leonidas||Στα δικά μου πλοία κανείς δεν μου λέει αστεία.|Dry humor.
+CUOTS|Danai|Leonidas|Δεν είναι ανάγκη να έρθετε. Μπορεί να σας πειράξει η θάλασσα.|
+MCU|Leonidas||Πενήντα χρόνια πουλάω θάλασσα. Καιρός να την ξαναδώ από κοντά.|Looking at the sea.
+ACAO|Leonidas|||He steps carefully onto the deck of the small wooden fishing boat, holding the rail, full body
+# 6 | Τριάντα μέτρα | Kaiki | MIDDAY, strong sunlight, calm deep-blue sea all around
+AER@ExtPelagos||||Quiet establishing view of one small wooden fishing boat alone on the open blue sea
+GER34|Danai|Leonidas|Αν σε είκοσι λεπτά δεν ανέβω, τραβάτε το σχοινί.|She stands on the deck in her diving suit, checking her equipment.
+OTS|Leonidas|Danai|Κι αν σε δεκαεννιά αλλάξεις γνώμη, κανείς δεν θα σε κρίνει.|
+CU|Babis||Εγώ θα σε κρίνω λιγάκι. Έβαλα ολόκληρο ντεπόζιτο πετρέλαιο.|Comic.
+ACAO|Danai|||Seated on the edge of the boat in full diving equipment, mask on her forehead, air tank on her back, ready to dive
+AER@Vythos||||Quiet view of the sunken ferry resting on the sandy seabed, sunbeams through blue water
+ACAO@Vythos|Danai|||A diver with mask, regulator and air tank swims slowly toward the dark open door of the sunken ferry, holding an underwater torch
+REA|Leonidas|||He stares at the water, then at his wristwatch, worried
+SOLO|Leonidas||Δεκαπέντε λεπτά. Πόσο αντέχει ένας άνθρωπος εκεί κάτω;|On the deck, anxious.
+MCU|Babis||Εκείνη αντέχει. Εσείς όμως σταματήσατε να αναπνέετε, κύριε Λεωνίδα.|On the deck.
+ACAO@Vythos|Danai|||Inside a flooded ship cabin, a diver with mask, regulator and air tank holds a small sealed metal box in both hands
+CU|Leonidas||Πίστεψα πως έφταιγε ένας νέος άνθρωπος, γιατί με βόλευε.|On the deck, confessing.
+CUOTS|Babis|Leonidas|Κι αν το τετράδιο λέει πως έφταιγε η οικογένειά σας;|
+LOW|Leonidas||Τότε θα μάθω επιτέλους σε ποιον έδωσα πενήντα χρόνια.|On the deck.
+ACAO|Danai|||She sits on the deck, hair wet, a big towel around her shoulders over the diving suit, a small sealed metal box on her knees, catching her breath
+CU+DI|Danai||Το βρήκα. Δύο χρόνια στο αλάτι, και δεν σκούριασε η αλήθεια.|Hair wet, towel around her shoulders, triumphant and moved.
+# 7 | Μηδέν δύο | Synergeio | NIGHT, one warm work lamp, dark harbor outside
+GER34|Petros|Danai|Δεν πίστευα ότι θα ξανάβλεπα αυτό το τετράδιο.|He stands at the workbench, an open metal box in front of him.
+ACAO|Petros|||At the workbench under the lamp, he carefully opens an old damp notebook with blurred unreadable pages
+OTS|Danai|Petros|Διάβασέ το εσύ, Πέτρο. Η φωνή σου λείπει εδώ και δύο χρόνια.|
+MCU|Petros||Έξι και δέκα το πρωί. Αντλία εκτός λειτουργίας. Ζητώ αναβολή αναχώρησης.|He reads from an old notebook, only its cover visible.
+CU|Danai||Και τι σου απάντησαν από τα γραφεία;|
+CU+DI|Petros||Το πλοίο φεύγει τώρα. Κωδικός έγκρισης, μηδέν δύο.|Reading, voice breaking.
+REA|Danai|||Her eyes open wide, she has understood
+SOLO|Danai||Το μηδέν ένα είναι του Λεωνίδα. Το έχει σε όλα τα κλειδιά του.|Thinking fast.
+OTS|Petros|Danai|Και το μηδέν δύο ποιος είναι; Εσύ ζεις μέσα σε εκείνο το σπίτι.|
+CU|Danai||Κάποια που δύο χρόνια δεν έλεγε το όνομα Αλκυόνη.|
+REA|Petros|||He presses his lips together, holding back tears
+HIGH|Petros||Ώστε δεν έφταιγα. Το λέω δυνατά για να το ακούσω.|Overwhelmed with relief.
+MCU|Danai||Δεν έφταιγες ποτέ. Τώρα πρέπει να το ακούσουν κι οι άλλοι.|Firm and tender.
+# 8 | Ο δικός σου αδελφός | Saloni | NIGHT, warm lamplight, open terrace door, dark sea outside
+GER34|Danai|Leonidas|Το βρήκαμε. Ο κωδικός είναι μηδέν δύο, κύριε Λεωνίδα.|She stands holding a small metal box.
+REA|Leonidas|||He closes his eyes slowly, as if he had always known
+OTS|Leonidas|Danai|Εγώ της έδωσα αυτόν τον κωδικό, δώρο στα γενέθλιά της.|Seated in an armchair.
+CU|Danai||Μπορείτε να το κρύψετε. Κανείς άλλος δεν το ξέρει ακόμα.|Testing him.
+SOLO|Leonidas||Έτσι έχασα ένα πλοίο. Δεν θα χάσω και τον εαυτό μου.|Seated in an armchair.
+CUOTS|Danai|Leonidas|Είναι η αδελφή σας. Εγώ ξέρω τι σημαίνει αδελφός.|
+CU+DI|Leonidas||Γι' αυτό σε ήθελα εδώ. Εσύ πάλεψες για τον δικό σου.|
+HIGH|Danai||Κι όμως, ήρθα για να σας μισήσω. Δεν τα καταφέρνω πολύ καλά.|A reluctant smile.
+MCU|Leonidas||Μη βιάζεσαι. Έχουμε ακόμα τριάντα μέρες γάμου μπροστά μας.|Seated in an armchair, dry humor.
+REA|Danai|||She laughs softly and wipes the corner of one eye
+MS+DO|Leonidas|||He stands alone at the open terrace door with his back half turned, looking at distant ship lights on the dark sea, small in the large room
+# 9 | Η ψηφοφορία | Symvoulio | DAY, cool bright light from tall windows over the port
+AER@ExtLimani||||Quiet establishing view of the big port with white ferries at the docks
+GER34|Myrto|Leonidas|Υπογράφουμε την πώληση, πίνουμε έναν καφέ, και ξεχνάμε τα παλιά.|She stands at the long table, confident.
+OTS|Leonidas|Myrto|Πριν ψηφίσουμε, πες μου κάτι. Ποιον κωδικό έχεις, Μυρτώ;|Seated at the long table.
+CU|Myrto||Τον ίδιο εδώ και είκοσι χρόνια. Γιατί ρωτάς τώρα;|Uneasy.
+TRIO|Danai|Myrto,Leonidas|Γιατί αυτός ο κωδικός έστειλε την Αλκυόνη στον βυθό.|She stands holding a small metal box.
+REA|Myrto|||The color leaves her face, one hand touching her necklace
+LOW|Myrto||Κάθε μέρα καθυστέρησης κόστιζε μια περιουσία! Κάποιος έπρεπε να αποφασίσει.|Defensive, raising her voice.
+CU|Danai||Αποφασίσατε για διακόσιους ανθρώπους που κοιμόντουσαν στις καμπίνες τους.|
+CUOTS|Myrto|Danai|Βγήκαν όλοι ζωντανοί. Δεν έπαθε κανείς τίποτα.|
+CU+DI|Danai||Έπαθε ο αδελφός μου. Δύο χρόνια δεν έχει ανέβει σε πλοίο.|Tears in her eyes, firm.
+REA|Petros|||He stands in the open doorway of the boardroom, calm and serious
+OTS|Petros|Myrto|Δεν θέλω χρήματα, κυρία Μυρτώ. Θέλω να καθαρίσετε το όνομά μου.|
+SOLO|Leonidas||Πρώτα εγώ. Εγώ τον άφησα δύο μέρες έξω από την πόρτα μου.|He stands up at the long table.
+MCU|Danai||Ψηφίζω όχι στην πώληση. Η εταιρεία μένει, και λέει την αλήθεια.|
+HIGH|Myrto||Λεωνίδα, θα με διώξεις; Είμαι η αδελφή σου.|Fragile for the first time.
+CU|Leonidas||Δεν σε διώχνω. Σου ζητάω να σταθείς δίπλα μου και να το πεις.|Firm and sad.
+REA|Myrto|||She lowers her eyes, a tear falling, defeated and relieved
+# 10 | Μπροστά σε όλους | Nafpigeio | DAY, bright sunlight, the huge bow of a new white ferry behind
+AER||||Quiet establishing view of the shipyard with a new white ferry on the slipway
+SOLO|Leonidas||Πριν από δύο χρόνια είπα ένα ψέμα, επειδή ήταν πιο εύκολο.|Standing on a small platform, speaking to a crowd off-screen.
+REA|Petros|||He listens, jaw tight, eyes shining
+CU+DI|Leonidas||Ο μηχανικός Πέτρος Βλάχος έσωσε διακόσιους ανθρώπους. Κι εγώ του πήρα τη δουλειά.|Speaking to a crowd off-screen.
+MCU|Myrto||Η εντολή ήταν δική μου. Παραιτούμαι, και θα τα πω όλα στο λιμεναρχείο.|Standing, humbled.
+CU|Petros||Δύο χρόνια είχα έτοιμη μια απάντηση. Τώρα δεν τη θυμάμαι.|Moved.
+OTS|Leonidas|Petros|Θέλεις να γίνεις πρώτος μηχανικός σε αυτό το πλοίο;|
+CUOTS|Petros|Leonidas|Μόνο αν φεύγει όταν το λέω εγώ.|Half a smile.
+SOLO|Leonidas||Αυτό ακριβώς θα γράφει και το συμβόλαιο. Με κεφαλαία γράμματα.|Smiling.
+CU|Babis||Εγώ κλαίω από τον ήλιο. Να το ξέρετε όλοι.|Comic, eyes full of tears.
+REA|Danai|||She smiles through tears of joy
+ACAO|Danai|||She pulls a long blue ribbon with one hand, the white bow of the ferry towering behind her, full body
+# 11 | Ο πιο σύντομος γάμος | Dimarcheio | LATE AFTERNOON, golden light on the marble steps
+AER||||Quiet establishing view of the neoclassical town hall and its marble square
+GER34|Leonidas|Danai|Πέρασαν οι σαράντα μέρες. Ο δήμαρχος μας περιμένει για το διαζύγιο.|They stand on the marble steps.
+OTS|Danai|Leonidas|Ο πιο σύντομος γάμος του νησιού. Κι ο πιο χρήσιμος.|Smiling.
+SOLO|Leonidas||Σου χρωστάω μια περιουσία. Ζήτησέ μου ό,τι θέλεις.|Sincere.
+CU|Danai||Κρατήστε την περιουσία. Εγώ θέλω μόνο τη μία μετοχή μου.|
+CUOTS|Leonidas|Danai|Και τι θα την κάνεις μία μετοχή;|Curious.
+LOW|Danai||Θα έρχομαι κάθε χρόνο στο συμβούλιο, να σας κάνω δύσκολες ερωτήσεις.|Playful.
+REA|Leonidas|||He laughs openly, years lighter
+CU+DI|Leonidas||Εβδομήντα ενός χρονών, και μόλις απέκτησα τον πρώτο μου φίλο.|Deeply moved.
+MCU|Danai||Τότε μη με λέτε κυρία Καραντή. Πείτε με συνέταιρο.|Warm.
+ACAO|Leonidas,Danai|||They walk down the marble steps side by side with space between them, smiling, toward the camera, full bodies
+# 12 | Η Αλκυόνη φεύγει | Gefyra | MORNING, one year later, radiant sunlight on the sea
+AER@ExtFerry||||Quiet establishing view of the new white ferry at the dock of the harbor town, ready to leave
+SOLO|Danai||Καλημέρα σας. Σας μιλάει η Δανάη Βλάχου, από την καινούργια Αλκυόνη.|She stands at the ship controls, holding an intercom handset.
+CU|Petros||Μηχανή έτοιμη, αντλίες έτοιμες. Τώρα ναι, μπορούμε να φύγουμε.|Proud.
+GER34@Katastroma|Babis|Leonidas|Κύριε Λεωνίδα, γιατί κάθεστε στο κατάστρωμα με τους επιβάτες;|Babis stands on the deck, hands on his hips.
+OTS@Katastroma|Leonidas|Babis|Έβγαλα εισιτήριο, σαν όλο τον κόσμο. Πρώτη φορά στη ζωή μου.|Seated on a simple deck bench, happy.
+CU@Katastroma|Babis||Και πώς είναι η θέα τώρα που δεν σας ανήκει;|
+CU+DI@Katastroma|Leonidas||Για πρώτη φορά, Μπάμπη, τη βλέπω ολόκληρη.|Seated on a simple deck bench, wind on his face, at peace.
+REA|Danai|||At the ship controls, she takes a deep breath and smiles, looking at the horizon
+OTS|Petros|Danai|Καπετάνισσα, όλοι στη θέση τους. Περιμένουμε εσένα.|
+MCU|Danai||Κυρίες και κύριοι, αυτό το πλοίο φεύγει μόνο όταν το πει ο μηχανικός.|She holds an intercom handset, joyful.
+AER@ExtFerry2||||Quiet view of the new white ferry sailing away into the bright blue Aegean sea

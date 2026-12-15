@@ -1,0 +1,1226 @@
+[
+ {
+  "n": 1,
+  "scene": 0,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Extreme close-up in warm candlelight: a slice of cranberry walnut cake on a small white plate, a fork just set down, a second plate and fork across the table, snow falling outside a tall window. No people, no hands.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 2,
+  "scene": 0,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Josie, this is my mother's cake. She has been gone three years. How do you know her recipe?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel at the corner table, pale, still, voice shaking, eyes on the plate then on her. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 3,
+  "scene": 0,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Grandma gave this recipe to only one person. Daniel, who are you, and why do you have her handwriting?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie across the table in warm candlelight, bright wide eyes and a soft astonished half-smile, cheeks glowing, radiant and curious rather than sad, no tears, a worn card on the tablecloth before her. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 4,
+  "scene": 0,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "An hour ago, I only asked one thing. Sit with me. I hate eating alone. I never imagined this.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, quiet wonder, a small broken smile, candle flame between them. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 5,
+  "scene": 1,
+  "plano": "WIDE",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. No people in frame. Scene: Cozy small apartment, a table set for three, twinkle lights, red tin on the counter, snow in the window.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 6,
+  "scene": 1,
+  "plano": "MS",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Three plates, three glasses, and Grandma's cranberry cake. Linda will love that I finally used the real recipe.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium shot from the waist up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie arranging the last napkin, alone, humming. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 7,
+  "scene": 1,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. No people in frame. Scene: [IMG] Open recipe notebook, handwritten title 'Rose's Cranberry Walnut Cake', a small photo of an elderly woman tucked in the page.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 8,
+  "scene": 1,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. No people in frame. Scene: [IMG] Phone on the counter lights up with a text message from Linda.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 9,
+  "scene": 1,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Sorry, Jo. Mark's family is taking us to Vermont tonight. The roads may close. We'll call you tomorrow, okay?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Linda] (38-year-old slim woman, shoulder-length light brown hair, forest-green wool coat over a white blouse) on the left facing right. Scene: Josie reads Linda's message aloud, softly. Josie is speaking, mouth slightly open mid-sentence.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 10,
+  "scene": 1,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "It's fine. They have their own family. It's fine. I just made enough food for a whole table, that's all.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie smiles gently, hurt but understanding. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 11,
+  "scene": 1,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. No people in frame. Scene: The table with three plates, the window, snow falling.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 12,
+  "scene": 1,
+  "plano": "MCU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie sits quietly, one hand resting on the notebook.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 13,
+  "scene": 1,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Grandma, you always said Christmas isn't about who sits with you. It's about not letting anyone sit alone.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie speaks to the notebook, warm and sad. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 14,
+  "scene": 1,
+  "plano": "MS",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium shot from the waist up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie slips the notebook into her tote bag, puts her phone in her coat pocket, lifts the red tin and takes her coat from the hook.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 15,
+  "scene": 1,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "If nobody is coming here, I'm going out. Grandma always wanted to eat at the Aldine. I'll go for her.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie, small determined smile. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 16,
+  "scene": 1,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [ApartamentoJosie] small cozy American apartment at dusk, twinkle lights, small Christmas tree, red tin on the counter, snow in the window. No people in frame. Scene: The apartment door closes, the lights twinkle over the empty table.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 17,
+  "scene": 2,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie from behind walking down a snowy city street, tin held carefully, scarf, flakes.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 18,
+  "scene": 2,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "It's only eleven blocks. Snow never hurt anybody. If the Aldine is full, I'll eat my cake in the lobby.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie walking, breath visible, amused at herself. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 19,
+  "scene": 2,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. No people in frame. Scene: Brown boots stepping through fresh snow.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 20,
+  "scene": 2,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Facade of the Aldine restaurant, warm lit windows, snow falling, nobody outside.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 21,
+  "scene": 2,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Look at those windows. Grandma, you would have cried. Okay. Deep breath. Nobody minds a woman carrying a cake.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie before the door, in awe, then determined. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 22,
+  "scene": 2,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. No people in frame. Scene: Her gloved hand on the brass door handle.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 23,
+  "scene": 2,
+  "plano": "MS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium shot from the waist up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: The door opens, warm light spills over Josie's face.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 24,
+  "scene": 2,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Interior reveal: nearly empty salon, Christmas tree, Walt at the host stand looks up with a gentle smile.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 25,
+  "scene": 3,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "Good evening, Miss, and welcome to the Aldine. You walked in this storm? Please, let me take your coat.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, kind and formal. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 26,
+  "scene": 3,
+  "plano": "OTS",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Table for one, please. I'm sorry, I don't have a reservation. I know it's Christmas Eve and everyone's with family.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Over-the-shoulder medium shot, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right; [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt's shoulder foreground, Josie faces camera, shy. Josie is speaking, mouth slightly open mid-sentence.  The listener (Walt) is seen only from behind, head and shoulder blurred at the edge of the frame, silent. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 27,
+  "scene": 3,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "The whole room is yours tonight. Take the table by the window, it has the best view of the snow.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, a warm small smile. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 28,
+  "scene": 3,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Walt hangs the red coat on a brass rack.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 29,
+  "scene": 3,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "My grandmother always dreamed of eating here, but she never could. She would have loved this room, honestly.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie looks around the salon. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 30,
+  "scene": 3,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "Then she is welcome tonight, through you. What was her name, if I may ask?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, gentle. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 31,
+  "scene": 3,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Rose Marsh. She baked for half this city's parties for forty years, and hardly anybody ever asked her name.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, soft, a little sad. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 32,
+  "scene": 3,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt pauses, his eyes soften, a tiny knowing smile, he says nothing.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 33,
+  "scene": 3,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt leads Josie across the salon toward the window table, passing a corner table set for two.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 34,
+  "scene": 3,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "Make yourself comfortable. I will bring warm bread and tea, and you may keep that lovely tin right beside you.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt pulls out her chair. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 35,
+  "scene": 4,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Across the room, Daniel alone at a corner table set for two, one chair empty, candle, phone face up.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 36,
+  "scene": 4,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: The empty chair, folded napkin, an untouched glass.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 37,
+  "scene": 4,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Nothing. Of course. Hundreds of people work for me, and tonight there's nobody left to call.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel checks his phone, resigned, not bitter. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 38,
+  "scene": 4,
+  "plano": "MCU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel puts the phone down and looks at the empty chair.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 39,
+  "scene": 4,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: [IMG] A small photo of an elderly woman with white hair and pearls in Daniel's coat pocket; his thumb on the edge.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 40,
+  "scene": 4,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Mom, you always asked for a chair for whoever might walk in. Three years, and nobody ever has.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel speaks softly to the photo, voice low. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 41,
+  "scene": 4,
+  "plano": "WIDE",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel's point of view: Josie settling at the window table, red tin beside her.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 42,
+  "scene": 4,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel notices her, notices the tin, looks away shyly.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 43,
+  "scene": 5,
+  "plano": "MS",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium shot from the waist up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie tears a piece of warm bread, glances at the empty seats, twinkle lights.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 44,
+  "scene": 5,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Three plates at home and one plate here. It's quiet in a way that I didn't expect tonight.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, gentle sadness, no one else in frame. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 45,
+  "scene": 5,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Josie lifts the red lid: a cranberry walnut cake dusted with sugar.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 46,
+  "scene": 5,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "I can't even eat the cake alone. It was made for a table, for people. Maybe I should go home.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, quiet, almost smiling at herself. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 47,
+  "scene": 5,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: The empty chair across from Josie, an untouched second place setting, candlelight.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 48,
+  "scene": 5,
+  "plano": "MCU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie closes the lid and picks up her scarf, preparing to stand.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 49,
+  "scene": 5,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Josie stands; across the room Daniel stands at the same moment, eyes meet.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 50,
+  "scene": 5,
+  "plano": "MCU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt at the host stand watches, a small hopeful smile.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 51,
+  "scene": 6,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel crosses the empty salon among white tablecloths, snow at the windows.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 52,
+  "scene": 6,
+  "plano": "OTS",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Excuse me. Is that cake meant for someone, or are you leaving because of the quiet?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Over-the-shoulder medium shot, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left; [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie's shoulder foreground, Daniel's face, honest and kind. Daniel is speaking, mouth slightly open mid-sentence.  The listener (Josie) is seen only from behind, head and shoulder blurred at the edge of the frame, silent. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 53,
+  "scene": 6,
+  "plano": "OTS",
+  "dur": 8,
+  "who": "Josie",
+  "text": "The quiet, honestly. My family canceled tonight, and I made a whole cake for people who aren't coming.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Over-the-shoulder medium shot, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel's shoulder foreground, Josie's face. Josie is speaking, mouth slightly open mid-sentence.  The listener (Daniel) is seen only from behind, head and shoulder blurred at the edge of the frame, silent. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 54,
+  "scene": 6,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, soft, understanding.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 55,
+  "scene": 6,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Sit with me. I hate eating alone. I always set a chair for someone, and tonight, you walked in.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel offers with open hand toward the table. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 56,
+  "scene": 6,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, surprised, holding the tin, doubt then warmth.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 57,
+  "scene": 6,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "You don't even know me. And honestly, I'm not much company tonight. I'm quiet, and I cry at commercials.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, shy humor. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 58,
+  "scene": 6,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I'm Daniel. Nobody has laughed at this table in three years. Quiet is fine. Quiet with someone is better.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, sincere, tiny smile. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 59,
+  "scene": 6,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "I'm Josie. Okay, Daniel. But I brought my own dessert, and it's my grandmother's recipe, so be gentle.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie smiling for the first time. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 60,
+  "scene": 6,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel pulls out the empty chair; Josie sits across from him, tin on the table.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 61,
+  "scene": 6,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Candle flame, two plates, the filled chair at last.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 62,
+  "scene": 6,
+  "plano": "MCU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt at the host stand, pleased, nods to himself.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 63,
+  "scene": 7,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt arrives at the corner table with menus.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 64,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "Tonight the kitchen made roast chicken with thyme, mashed potatoes, and winter vegetables. May I bring two plates, Mr. Hale?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, formal, warm. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 65,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Two plates, Walt. And bring the good tea. It's finally a table worth the good tea.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, lighter than before. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 66,
+  "scene": 7,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Steam rising from two plates of roast chicken and vegetables.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 67,
+  "scene": 7,
+  "plano": "OTS",
+  "dur": 8,
+  "who": "Josie",
+  "text": "So, what do you do, Daniel? You look like a man who goes to meetings even in his sleep.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Over-the-shoulder medium shot, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel's shoulder foreground, Josie's teasing smile. Josie is speaking, mouth slightly open mid-sentence.  The listener (Daniel) is seen only from behind, head and shoulder blurred at the edge of the frame, silent. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 68,
+  "scene": 7,
+  "plano": "OTS",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I run a logistics company. Trucks, warehouses, schedules. I move everything on time except myself. What about you?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Over-the-shoulder medium shot, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left; [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie's shoulder foreground, Daniel's rueful smile. Daniel is speaking, mouth slightly open mid-sentence.  The listener (Josie) is seen only from behind, head and shoulder blurred at the edge of the frame, silent. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 69,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "I'm a pastry cook for a catering company. I make the desserts that other people's families remember.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, proud and shy. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 70,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "That's the best job I've heard of all year. You build the part of the evening everyone talks about later.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, admiring. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 71,
+  "scene": 7,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie smiles, a little shy, tucks her braid behind her shoulder.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 72,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Nobody's ever said it like that. Usually they say wow, great cake, and then they don't remember who made it.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, touched. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 73,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I remember who made what mattered. My mother baked every Christmas Eve. I haven't tasted her cake in three years.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, quiet, honest. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 74,
+  "scene": 7,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, soft empathy, listening.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 75,
+  "scene": 7,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: The two of them at the corner table, laughing quietly, snow in the window beside them, Walt far in the background.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 76,
+  "scene": 7,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Then I think it's time. Walt, could we have two small plates? I brought something that belongs on this table.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie turns slightly toward the host stand, then back. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 77,
+  "scene": 8,
+  "plano": "INS",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Josie opens the red tin: a golden cranberry walnut cake with powdered sugar.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 78,
+  "scene": 8,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: Walt places two small plates on the table.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 79,
+  "scene": 8,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "It's cranberry and walnut. My grandmother Rose's recipe, with orange zest and a pinch of ginger. Be honest with me.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie serving a slice onto a small plate, shy. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 80,
+  "scene": 8,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel lifts his fork and takes a small bite.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 81,
+  "scene": 8,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel goes completely still, eyes widening, puts the fork down.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 82,
+  "scene": 8,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Josie, this is my mother's cake. She has been gone three years. How do you know her recipe?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel at the corner table, pale, still, voice shaking, eyes on the plate then on her. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 83,
+  "scene": 8,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: [IMG] Daniel slides a worn faded recipe card from his wallet across the tablecloth toward Josie.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 84,
+  "scene": 8,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Grandma gave this recipe to only one person. Daniel, who are you, and why do you have her handwriting?",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie across the table in warm candlelight, bright wide eyes and a soft astonished half-smile, cheeks glowing, radiant and curious rather than sad, no tears, a worn card on the tablecloth before her. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 85,
+  "scene": 8,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "My mother Evelyn met a baker named Rose at a party and asked her name. She kept it thirty years.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, gentle, certain. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 86,
+  "scene": 8,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: [IMG] Josie's notebook page beside the worn card; the handwriting is identical, both signed with a single letter R.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 87,
+  "scene": 8,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie's eyes fill with tears of wonder, her hand to her mouth, a smile breaking through.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 88,
+  "scene": 8,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Grandma talked about your mother all the time. She called her the lady who sat me down.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, tearful, smiling. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 89,
+  "scene": 8,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "An hour ago, I only asked one thing. Sit with me. I hate eating alone. I never imagined this.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, quiet wonder, a small broken smile, candle flame between them. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 90,
+  "scene": 8,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: The two at the corner table in candlelight, still, snow behind them.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 91,
+  "scene": 9,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "After she passed, I stopped hosting Christmas. I kept her chair set anyway. It felt like keeping a door open.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, looking down at the candle, then up at her. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 92,
+  "scene": 9,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie listening, eyes warm.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 93,
+  "scene": 9,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "After Grandma died, I kept cooking for a full table. I didn't know how to cook for one.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, honest. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 94,
+  "scene": 9,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: The notebook and the wallet card side by side on the tablecloth.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 95,
+  "scene": 9,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I run three hundred trucks across eleven states, and an empty table is the only thing that ever scared me.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, vulnerable. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 96,
+  "scene": 9,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Then let's make tonight the last empty one. Nobody sits alone at my table, not tonight and not ever.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, gentle and firm. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 97,
+  "scene": 9,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel's first real smile of the night.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 98,
+  "scene": 9,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt brings tea and sets it down quietly; they thank him.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 99,
+  "scene": 9,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "Forgive me for listening, Miss Josie. I knew your grandmother. Every Christmas Eve, she delivered cakes to our back door.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, tender. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 100,
+  "scene": 9,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, stunned and moved.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 101,
+  "scene": 9,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "I always offered her a table. She always smiled and said, next year. Tonight, she finally came.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, eyes shining. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 102,
+  "scene": 9,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left; [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: The three of them in warm light; Walt steps back; Daniel and Josie raise their teacups.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 103,
+  "scene": 10,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: The window, snow thicker, wind moving the trees outside.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 104,
+  "scene": 10,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "The city has closed the main avenues, Mr. Hale. But your driver says he can still reach Miss Josie's street.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, calm, professional. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 105,
+  "scene": 10,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Then let's get you home safely, Josie. I'll ride along, if you don't mind, just to make sure you arrive.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Daniel, respectful. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 106,
+  "scene": 10,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "I'd like that. Walt, thank you for everything. I'll come back, I promise, and I'll bring Grandma's other recipes.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right. Scene: Josie, standing, tin in hand. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 107,
+  "scene": 10,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "The window table will be waiting. Table one has been waiting for her for a long time.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, bows slightly. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 108,
+  "scene": 10,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left; [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt helps Josie with her coat; Daniel carefully closes the tin.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 109,
+  "scene": 10,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. No people in frame. Scene: Exterior: snow falling, a dark sedan at the curb with its driver never visible, the three step out under the awning.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 110,
+  "scene": 10,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [CarroDaniel] back seat of a dark luxury sedan at night, snow outside the windows, soft dashboard glow. No people in frame. Scene: The sedan door closing.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 111,
+  "scene": 10,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "I came here to eat alone and feel sorry for myself. I don't know what I'm doing. But I'm glad.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CarroDaniel] back seat of a dark luxury sedan at night, snow outside the windows, soft dashboard glow. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie in the back seat, warm light on her face. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 112,
+  "scene": 10,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I came to eat alone because I didn't know any other way to spend tonight. I'm glad you changed that.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CarroDaniel] back seat of a dark luxury sedan at night, snow outside the windows, soft dashboard glow. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left. Scene: Daniel in the back seat, smiling at her. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 113,
+  "scene": 11,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. No people in frame. Scene: The sedan stops at a brick building, snow, warm yellow light over the door.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 114,
+  "scene": 11,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the right of frame facing left; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left; [Linda] (38-year-old slim woman, shoulder-length light brown hair, forest-green wool coat over a white blouse) on the left facing right. Scene: Josie and Daniel at the building steps; Linda waits under the awning, holding a pie dish, coat dusted with snow.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 115,
+  "scene": 11,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Linda",
+  "text": "I called you five times, Jo. We turned the car around. Mark is parking. I couldn't leave you alone.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Linda] (38-year-old slim woman, shoulder-length light brown hair, forest-green wool coat over a white blouse) on the left facing right. Scene: Linda, worried and relieved. Linda is speaking, mouth slightly open mid-sentence.  Linda is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 116,
+  "scene": 11,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "My phone stayed in my coat! This is Daniel, a new friend from the Aldine. Daniel, my sister Linda.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the right of frame facing left. Scene: Josie, warm. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 117,
+  "scene": 11,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "Merry Christmas, Linda. Your sister saved my whole evening, and she brought the best cake I've ever had.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left. Scene: Daniel, genuine. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 118,
+  "scene": 11,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Linda",
+  "text": "I've been a bad sister. You keep everyone's Christmases together, and I forgot to hold yours tonight.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Linda] (38-year-old slim woman, shoulder-length light brown hair, forest-green wool coat over a white blouse) on the left facing right. Scene: Linda, tearing up. Linda is speaking, mouth slightly open mid-sentence.  Linda is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 119,
+  "scene": 11,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "You're not a bad sister. Come inside. I set the table for three, and now it needs a fourth chair.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the right of frame facing left. Scene: Josie, hugging distance. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 120,
+  "scene": 11,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I'd be honored to sit at any table Josie sets. Thank you, Linda, for turning the car around tonight.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left. Scene: Daniel, small bow. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 121,
+  "scene": 11,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the right of frame facing left; [Linda] (38-year-old slim woman, shoulder-length light brown hair, forest-green wool coat over a white blouse) on the left facing right. Scene: The three walk up the steps, Linda hugging Josie, door light warm.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 122,
+  "scene": 11,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [RuaNeve] big-city American street at night in heavy snowfall, street lamps, snowy sidewalks. No people in frame. Scene: The front door with a small wreath closes, light glowing through the glass.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 123,
+  "scene": 12,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. No people in frame. Scene: Snowy corner café on Christmas morning, wreath on the door, sunlight through frosted windows.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 124,
+  "scene": 12,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I slept better than I have in years. I wanted you to see my mother's card in daylight.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left. Scene: Daniel across a small wooden table, two cocoas. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 125,
+  "scene": 12,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "That card belongs with you. But I'd love to bake from it with you, if you want to learn.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie, glowing. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 126,
+  "scene": 12,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. No people in frame. Scene: [IMG] The faded card beside the notebook on the café table, matching handwriting.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 127,
+  "scene": 12,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I can't bake, but I know how to show up on time. Every Saturday, if you'll have me.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left. Scene: Daniel, hopeful. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 128,
+  "scene": 12,
+  "plano": "CU",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Close-up, 85mm lens, shallow depth of field, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie smiles and nods.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 129,
+  "scene": 12,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Then bring an apron. And Daniel, thank you for standing up last night. Nobody's ever done that for me.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, roomy cranberry-red wool coat over a cream cable-knit sweater, tartan scarf) on the left of frame facing right. Scene: Josie, moved. Josie is speaking, mouth slightly open mid-sentence.  Josie is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 130,
+  "scene": 12,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Daniel",
+  "text": "I only stood up first. You were the one who walked into a snowstorm carrying a cake for strangers.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, charcoal wool overcoat over a navy suit and white shirt, no tie) on the right of frame facing left. Scene: Daniel, tender. Daniel is speaking, mouth slightly open mid-sentence.  Daniel is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 131,
+  "scene": 12,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. No people in frame. Scene: The window, two cups of cocoa, sunlit snow outside, the two leaning toward each other.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 132,
+  "scene": 12,
+  "plano": "INS",
+  "dur": 4,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Extreme close-up detail shot, 85mm macro lens, shallow depth of field. Location: [CafeManha] warm simple American corner cafe on Christmas morning, wooden tables, sunlight through frosted windows, small wreath. No people in frame. Scene: Steam rising from two cups on the café table.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 133,
+  "scene": 13,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. No people in frame. Scene: The following Christmas Eve at the Aldine, table one by the window set for three with one chair left open, two framed photos of Rose and Evelyn together at the head of the table.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 134,
+  "scene": 13,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Walt",
+  "text": "Table one, as promised. Mrs. Rose Marsh and Mrs. Evelyn Hale, together at last. Merry Christmas, everyone.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Walt] (60-year-old man, silver hair neatly combed, black vest, white shirt, black bow tie) standing, facing the table. Scene: Walt, standing proudly beside the table. Walt is speaking, mouth slightly open mid-sentence.  Walt is completely ALONE in the frame; no other person, not even partial body, shoulder, hair or silhouette at the edges; whoever they talk to is off-screen. Subject centered with empty background on both sides. Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 135,
+  "scene": 13,
+  "plano": "MCU",
+  "dur": 8,
+  "who": "Josie",
+  "text": "Every table should have an empty chair for whoever might walk in, and every year, someone does.",
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Medium close-up from the chest up, 50mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left. Scene: Josie, glowing, Daniel beside her smiling. Josie is speaking, mouth slightly open mid-sentence.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 136,
+  "scene": 13,
+  "plano": "WIDE",
+  "dur": 6,
+  "who": "-",
+  "text": null,
+  "prompt": "Photorealistic cinematic 16:9 film still, natural skin texture, soft warm cinematic lighting, shot like a high-end streaming drama. Wide shot, 35mm lens, eye level. Location: [Aldine] elegant small American restaurant on Christmas Eve, white tablecloths, candles, tall windows with heavy snowfall, discreet Christmas tree, warm amber light. [Josie] (32-year-old very obese full-figured woman, full round face, dark auburn hair in a loose low braid, cream cable-knit sweater) on the left of frame facing right; [Daniel] (42-year-old tall man, longer dark brown hair swept back with grey at the temples, thick full beard, blue eyes, navy suit and white shirt, no tie, no coat) on the right of frame facing left; [Linda] (38-year-old slim woman, shoulder-length light brown hair, forest-green wool coat over a white blouse) on the left facing right. Scene: Candlelit table, Josie, Daniel and Linda around it, one empty chair, snow outside, slow pull back, fade.  Static camera, ONE cinematic still. Correct human anatomy: every person has exactly two arms and two hands, all attached to their own body; no extra, floating or detached hands or limbs. Mouths gently closed or very slightly open. No subtitles, no captions, no on-screen text, no watermark, no letters or words written anywhere in the frame; any handwriting or screen is soft unreadable scribbles. No particles, dust, sparkles or visual effects."
+ }
+]

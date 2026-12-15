@@ -1,0 +1,190 @@
+ROTEIRO_01_I_ALKYONI
+Título: Εκείνη ήταν 21 ετών, εκείνος ένας 71χρονος εκατομμυριούχος — Το μυστικό της νύχτας του γάμου τους...
+Sem narrador. Encenação em inglês só nos clipes sem fala.
+
+
+CAPÍTULO 1 — Ξέρω ποια είσαι
+001 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Ξέρω ποια είσαι, Δανάη. Το ήξερα πριν από τον γάμο.
+002 [REA] 4s | Danai — sem fala: She freezes, the color leaving her face, discovered
+003 [OTS] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Δεν καταλαβαίνω. Τι εννοείτε, κύριε Λεωνίδα;
+004 [CU+DI] 6s | FRENTE: Leonidas | LEONIDAS: Είσαι η αδελφή του μηχανικού που κατέστρεψα.
+005 [CU] 6s | FRENTE: Danai | DANAI: Και με παντρευτήκατε ενώ το ξέρατε; Γιατί;
+006 [LOW] 6s | FRENTE: Leonidas | LEONIDAS: Για τον ίδιο λόγο που με παντρεύτηκες κι εσύ. Για την αλήθεια.
+007 [ACAO] 6s | Danai — sem fala: She steps back toward the open terrace door, alert, the dark sea behind her, full body
+008 [MCU] 6s | FRENTE: Danai | DANAI: Ήρθα σε αυτό το σπίτι για να σας καταστρέψω.
+009 [OTS] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Το ξέρω. Γι' αυτό σου έχω γαμήλιο δώρο.
+010 [ACAO] 6s | Leonidas — sem fala: Seated, he places a small plain wooden box on the low table in front of him
+011 [HIGH] 6s | FRENTE: Danai | DANAI: Αν είναι κόσμημα, μπορείτε να το κρατήσετε.
+012 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Είναι μία μετοχή. Μόνο μία. Αλλά αυτή αποφασίζει για όλα.
+013 [CU] 6s | FRENTE: Danai | DANAI: Γιατί να εμπιστευτείτε κάποια που σας μισεί;
+014 [CUOTS] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Γιατί όλοι οι άλλοι με αγαπούν για τα λεφτά μου.
+015 [REA] 4s | Danai — sem fala: She looks down at something off-screen, her anger mixing with doubt
+016 [MCU] 6s | FRENTE: Leonidas | LEONIDAS: Σε σαράντα μέρες ψηφίζουμε. Ως τότε, βρες ποιος είπε ψέματα.
+017 [CU] 6s | FRENTE: Danai | DANAI: Κι αν αυτός που είπε ψέματα είστε εσείς;
+018 [LOW] 6s | FRENTE: Leonidas | LEONIDAS: Τότε ψήφισε εναντίον μου. Και θα σου ανοίξω εγώ την πόρτα.
+019 [ACAO] 6s | Danai — sem fala: She picks up the small plain wooden box from the low table with one hand, determined
+
+CAPÍTULO 2 — Κάτω από τη θάλασσα
+020 [AER] 4s | ExtErmoupoli — sem fala: Quiet establishing view of the harbor town climbing the hill above the blue sea
+021 [GER34] 6s | FRENTE: Petros | COSTAS: Danai | PETROS: Παντρεύτηκες τον άνθρωπο που μου πήρε τη δουλειά; Τρελάθηκες;
+022 [OTS] 6s | FRENTE: Danai | COSTAS: Petros | DANAI: Μπήκα στο σπίτι του, Πέτρο. Δύο χρόνια έψαχνα μια πόρτα.
+023 [CU] 6s | FRENTE: Petros | PETROS: Το πλοίο βούλιαξε κι έφταιγε ο μηχανικός. Τελείωσε αυτή η ιστορία.
+024 [SOLO] 6s | FRENTE: Danai | DANAI: Βγήκαν όλοι ζωντανοί χάρη σε σένα. Αυτό δεν το έγραψε κανείς.
+025 [REA] 4s | Petros — sem fala: He looks away, swallowing hard
+026 [CUOTS] 6s | FRENTE: Petros | COSTAS: Danai | PETROS: Τους είχα ειδοποιήσει, Δανάη. Η αντλία δεν άντεχε άλλο ταξίδι.
+027 [CU+DI] 6s | FRENTE: Danai | DANAI: Ποιος σου απάντησε τότε; Ποιος σου είπε να φύγετε;
+028 [HIGH] 6s | FRENTE: Petros | PETROS: Ένας κωδικός από τα γραφεία. Τον έγραψα στο ημερολόγιο της μηχανής.
+029 [MCU] 6s | FRENTE: Danai | DANAI: Και πού είναι τώρα αυτό το ημερολόγιο;
+030 [OTS] 6s | FRENTE: Petros | COSTAS: Danai | PETROS: Εκεί που είναι και το πλοίο. Τριάντα μέτρα κάτω από τη θάλασσα.
+031 [REA] 4s | Danai — sem fala: She turns her eyes toward the sea outside, an idea lighting up her face
+032 [CU] 6s | FRENTE: Danai | DANAI: Ευτυχώς ο κύριος Λεωνίδας παντρεύτηκε μια δύτρια.
+
+CAPÍTULO 3 — Καλώς τη νύφη
+033 [AER] 4s | ExtVilla — sem fala: Quiet establishing view of the white and ochre villa on the cliff above the sea
+034 [GER34] 8s | FRENTE: Myrto | COSTAS: Danai | MYRTO: Καλώς τη νύφη. Στα είκοσι ένα μου, εγώ δεν ήξερα ούτε καφέ να φτιάχνω.
+035 [OTS] 6s | FRENTE: Danai | COSTAS: Myrto | DANAI: Ούτε εγώ ξέρω, κυρία Μυρτώ. Ξέρω όμως να κρατάω την αναπνοή μου.
+036 [CU] 6s | FRENTE: Myrto | MYRTO: Πόσα σου έταξε ο αδελφός μου; Εγώ σου δίνω τα διπλά.
+037 [LOW] 6s | FRENTE: Danai | DANAI: Μου έταξε μία μετοχή. Εσείς θα μου δώσετε δύο;
+038 [REA] 4s | Myrto — sem fala: Her smile freezes
+039 [2S] 8s | FRENTE: Leonidas | COSTAS: Myrto | LEONIDAS: Η Δανάη έχει πια ψήφο, Μυρτώ. Εσύ πενήντα, εγώ σαράντα εννιά, εκείνη μία.
+040 [CU+DI] 6s | FRENTE: Myrto | MYRTO: Έδωσες τη δουλειά μιας ζωής σε μια κοπέλα που γνώρισες χθες;
+041 [SOLO] 8s | FRENTE: Leonidas | LEONIDAS: Της έδωσα το δικαίωμα να πει όχι. Εσένα κανείς δεν σου το είπε ποτέ.
+042 [CUOTS] 6s | FRENTE: Myrto | COSTAS: Leonidas | MYRTO: Η πώληση είναι έτοιμη. Κανένας δεν θα ξαναθυμηθεί την Αλκυόνη.
+043 [REA] 4s | Danai — sem fala: She looks up sharply, having heard a name that matters
+044 [MCU] 6s | FRENTE: Danai | DANAI: Ποιος μίλησε για την Αλκυόνη, κυρία Μυρτώ;
+045 [ACAO] 6s | Myrto — sem fala: She walks away along the terrace with her handbag, nervous, seen from the front, full body
+046 [CU] 6s | FRENTE: Leonidas | LEONIDAS: Δύο χρόνια δεν είχε πει αυτό το όνομα.
+
+CAPÍTULO 4 — Η κουρτίνα
+047 [AER] 4s | ExtGrafeia — sem fala: Quiet establishing view of the neoclassical headquarters building on the harbor front
+048 [ACAO] 6s | Leonidas — sem fala: He opens a heavy metal door with a key and steps into the archive room, full body
+049 [OTS] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Όλα τα πλοία σας έχουν φάκελο. Γιατί λείπει μόνο ένας;
+050 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Μου είπαν ότι κάηκε. Κι εγώ προτίμησα να το πιστέψω.
+051 [CU] 6s | FRENTE: Danai | DANAI: Ο αδελφός μου περίμενε δύο μέρες έξω από το γραφείο σας.
+052 [HIGH] 6s | FRENTE: Leonidas | LEONIDAS: Τον είδα από το παράθυρο. Και τράβηξα την κουρτίνα.
+053 [REA] 4s | Danai — sem fala: Her eyes fill with tears of anger
+054 [CUOTS] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Αυτό δεν ήταν λάθος της εταιρείας. Ήταν δικό σας.
+055 [CU+DI] 6s | FRENTE: Leonidas | LEONIDAS: Το ξέρω. Από τότε δεν έχω ανοίξει εκείνη την κουρτίνα.
+056 [ACAO] 6s | Danai — sem fala: She pulls a rolled nautical chart from a shelf and unrolls it on the table under the lamp
+057 [MCU] 6s | FRENTE: Danai | DANAI: Εδώ είναι το στίγμα. Τριάντα μέτρα, ανοιχτά από τη Γυάρο.
+058 [OTS] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Είναι επικίνδυνο, Δανάη. Μη ρισκάρεις για ένα τετράδιο.
+059 [LOW] 6s | FRENTE: Danai | DANAI: Για εσάς είναι τετράδιο. Για τον Πέτρο είναι το όνομά του.
+060 [REA] 4s | Leonidas — sem fala: He nods slowly, with respect
+
+CAPÍTULO 5 — Το καΐκι του Μπάμπη
+061 [AER] 4s | Limani — sem fala: Quiet establishing view of the small fishing harbor with colorful wooden boats
+062 [GER34] 8s | FRENTE: Babis | COSTAS: Danai | BABIS: Κυρία εκατομμυριούχα, σας το λέω από τώρα. Το καΐκι μου δεν έχει πισίνα.
+063 [OTS] 6s | FRENTE: Danai | COSTAS: Babis | DANAI: Δεν θέλω πισίνα, Μπάμπη. Θέλω κάποιον που δεν κάνει ερωτήσεις.
+064 [CU] 6s | FRENTE: Babis | BABIS: Τότε ήρθες στον κατάλληλο. Πού πάμε, γιατί, και ποιος πληρώνει;
+065 [REA] 4s | Danai — sem fala: She bursts into a warm laugh
+066 [2S] 6s | FRENTE: Leonidas | COSTAS: Babis | LEONIDAS: Πληρώνω εγώ. Έχεις μια θέση και για έναν γέρο;
+067 [SOLO] 6s | FRENTE: Babis | BABIS: Εσείς έχετε τριάντα πλοία, και θέλετε να μπείτε στη βάρκα μου;
+068 [CU] 6s | FRENTE: Leonidas | LEONIDAS: Στα δικά μου πλοία κανείς δεν μου λέει αστεία.
+069 [CUOTS] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Δεν είναι ανάγκη να έρθετε. Μπορεί να σας πειράξει η θάλασσα.
+070 [MCU] 6s | FRENTE: Leonidas | LEONIDAS: Πενήντα χρόνια πουλάω θάλασσα. Καιρός να την ξαναδώ από κοντά.
+071 [ACAO] 6s | Leonidas — sem fala: He steps carefully onto the deck of the small wooden fishing boat, holding the rail, full body
+
+CAPÍTULO 6 — Τριάντα μέτρα
+072 [AER] 4s | ExtPelagos — sem fala: Quiet establishing view of one small wooden fishing boat alone on the open blue sea
+073 [GER34] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Αν σε είκοσι λεπτά δεν ανέβω, τραβάτε το σχοινί.
+074 [OTS] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Κι αν σε δεκαεννιά αλλάξεις γνώμη, κανείς δεν θα σε κρίνει.
+075 [CU] 6s | FRENTE: Babis | BABIS: Εγώ θα σε κρίνω λιγάκι. Έβαλα ολόκληρο ντεπόζιτο πετρέλαιο.
+076 [ACAO] 6s | Danai — sem fala: Seated on the edge of the boat in full diving equipment, mask on her forehead, air tank on her back, ready to dive
+077 [AER] 4s | Vythos — sem fala: Quiet view of the sunken ferry resting on the sandy seabed, sunbeams through blue water
+078 [ACAO] 6s | Danai — sem fala: A diver with mask, regulator and air tank swims slowly toward the dark open door of the sunken ferry, holding an underwater torch
+079 [REA] 4s | Leonidas — sem fala: He stares at the water, then at his wristwatch, worried
+080 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Δεκαπέντε λεπτά. Πόσο αντέχει ένας άνθρωπος εκεί κάτω;
+081 [MCU] 6s | FRENTE: Babis | BABIS: Εκείνη αντέχει. Εσείς όμως σταματήσατε να αναπνέετε, κύριε Λεωνίδα.
+082 [ACAO] 6s | Danai — sem fala: Inside a flooded ship cabin, a diver with mask, regulator and air tank holds a small sealed metal box in both hands
+083 [CU] 6s | FRENTE: Leonidas | LEONIDAS: Πίστεψα πως έφταιγε ένας νέος άνθρωπος, γιατί με βόλευε.
+084 [CUOTS] 6s | FRENTE: Babis | COSTAS: Leonidas | BABIS: Κι αν το τετράδιο λέει πως έφταιγε η οικογένειά σας;
+085 [LOW] 6s | FRENTE: Leonidas | LEONIDAS: Τότε θα μάθω επιτέλους σε ποιον έδωσα πενήντα χρόνια.
+086 [ACAO] 6s | Danai — sem fala: She sits on the deck, hair wet, a big towel around her shoulders over the diving suit, a small sealed metal box on her knees, catching her breath
+087 [CU+DI] 6s | FRENTE: Danai | DANAI: Το βρήκα. Δύο χρόνια στο αλάτι, και δεν σκούριασε η αλήθεια.
+
+CAPÍTULO 7 — Μηδέν δύο
+088 [GER34] 6s | FRENTE: Petros | COSTAS: Danai | PETROS: Δεν πίστευα ότι θα ξανάβλεπα αυτό το τετράδιο.
+089 [ACAO] 6s | Petros — sem fala: At the workbench under the lamp, he carefully opens an old damp notebook with blurred unreadable pages
+090 [OTS] 6s | FRENTE: Danai | COSTAS: Petros | DANAI: Διάβασέ το εσύ, Πέτρο. Η φωνή σου λείπει εδώ και δύο χρόνια.
+091 [MCU] 6s | FRENTE: Petros | PETROS: Έξι και δέκα το πρωί. Αντλία εκτός λειτουργίας. Ζητώ αναβολή αναχώρησης.
+092 [CU] 6s | FRENTE: Danai | DANAI: Και τι σου απάντησαν από τα γραφεία;
+093 [CU+DI] 6s | FRENTE: Petros | PETROS: Το πλοίο φεύγει τώρα. Κωδικός έγκρισης, μηδέν δύο.
+094 [REA] 4s | Danai — sem fala: Her eyes open wide, she has understood
+095 [SOLO] 8s | FRENTE: Danai | DANAI: Το μηδέν ένα είναι του Λεωνίδα. Το έχει σε όλα τα κλειδιά του.
+096 [OTS] 8s | FRENTE: Petros | COSTAS: Danai | PETROS: Και το μηδέν δύο ποιος είναι; Εσύ ζεις μέσα σε εκείνο το σπίτι.
+097 [CU] 6s | FRENTE: Danai | DANAI: Κάποια που δύο χρόνια δεν έλεγε το όνομα Αλκυόνη.
+098 [REA] 4s | Petros — sem fala: He presses his lips together, holding back tears
+099 [HIGH] 6s | FRENTE: Petros | PETROS: Ώστε δεν έφταιγα. Το λέω δυνατά για να το ακούσω.
+100 [MCU] 6s | FRENTE: Danai | DANAI: Δεν έφταιγες ποτέ. Τώρα πρέπει να το ακούσουν κι οι άλλοι.
+
+CAPÍTULO 8 — Ο δικός σου αδελφός
+101 [GER34] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Το βρήκαμε. Ο κωδικός είναι μηδέν δύο, κύριε Λεωνίδα.
+102 [REA] 4s | Leonidas — sem fala: He closes his eyes slowly, as if he had always known
+103 [OTS] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Εγώ της έδωσα αυτόν τον κωδικό, δώρο στα γενέθλιά της.
+104 [CU] 6s | FRENTE: Danai | DANAI: Μπορείτε να το κρύψετε. Κανείς άλλος δεν το ξέρει ακόμα.
+105 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Έτσι έχασα ένα πλοίο. Δεν θα χάσω και τον εαυτό μου.
+106 [CUOTS] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Είναι η αδελφή σας. Εγώ ξέρω τι σημαίνει αδελφός.
+107 [CU+DI] 6s | FRENTE: Leonidas | LEONIDAS: Γι' αυτό σε ήθελα εδώ. Εσύ πάλεψες για τον δικό σου.
+108 [HIGH] 6s | FRENTE: Danai | DANAI: Κι όμως, ήρθα για να σας μισήσω. Δεν τα καταφέρνω πολύ καλά.
+109 [MCU] 6s | FRENTE: Leonidas | LEONIDAS: Μη βιάζεσαι. Έχουμε ακόμα τριάντα μέρες γάμου μπροστά μας.
+110 [REA] 4s | Danai — sem fala: She laughs softly and wipes the corner of one eye
+111 [MS+DO] 6s | Leonidas — sem fala: He stands alone at the open terrace door with his back half turned, looking at distant ship lights on the dark sea, small in the large room
+
+CAPÍTULO 9 — Η ψηφοφορία
+112 [AER] 4s | ExtLimani — sem fala: Quiet establishing view of the big port with white ferries at the docks
+113 [GER34] 6s | FRENTE: Myrto | COSTAS: Leonidas | MYRTO: Υπογράφουμε την πώληση, πίνουμε έναν καφέ, και ξεχνάμε τα παλιά.
+114 [OTS] 6s | FRENTE: Leonidas | COSTAS: Myrto | LEONIDAS: Πριν ψηφίσουμε, πες μου κάτι. Ποιον κωδικό έχεις, Μυρτώ;
+115 [CU] 6s | FRENTE: Myrto | MYRTO: Τον ίδιο εδώ και είκοσι χρόνια. Γιατί ρωτάς τώρα;
+116 [TRIO] 6s | FRENTE: Danai | COSTAS: Myrto, Leonidas | DANAI: Γιατί αυτός ο κωδικός έστειλε την Αλκυόνη στον βυθό.
+117 [REA] 4s | Myrto — sem fala: The color leaves her face, one hand touching her necklace
+118 [LOW] 6s | FRENTE: Myrto | MYRTO: Κάθε μέρα καθυστέρησης κόστιζε μια περιουσία! Κάποιος έπρεπε να αποφασίσει.
+119 [CU] 6s | FRENTE: Danai | DANAI: Αποφασίσατε για διακόσιους ανθρώπους που κοιμόντουσαν στις καμπίνες τους.
+120 [CUOTS] 6s | FRENTE: Myrto | COSTAS: Danai | MYRTO: Βγήκαν όλοι ζωντανοί. Δεν έπαθε κανείς τίποτα.
+121 [CU+DI] 6s | FRENTE: Danai | DANAI: Έπαθε ο αδελφός μου. Δύο χρόνια δεν έχει ανέβει σε πλοίο.
+122 [REA] 4s | Petros — sem fala: He stands in the open doorway of the boardroom, calm and serious
+123 [OTS] 6s | FRENTE: Petros | COSTAS: Myrto | PETROS: Δεν θέλω χρήματα, κυρία Μυρτώ. Θέλω να καθαρίσετε το όνομά μου.
+124 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Πρώτα εγώ. Εγώ τον άφησα δύο μέρες έξω από την πόρτα μου.
+125 [MCU] 6s | FRENTE: Danai | DANAI: Ψηφίζω όχι στην πώληση. Η εταιρεία μένει, και λέει την αλήθεια.
+126 [HIGH] 6s | FRENTE: Myrto | MYRTO: Λεωνίδα, θα με διώξεις; Είμαι η αδελφή σου.
+127 [CU] 8s | FRENTE: Leonidas | LEONIDAS: Δεν σε διώχνω. Σου ζητάω να σταθείς δίπλα μου και να το πεις.
+128 [REA] 4s | Myrto — sem fala: She lowers her eyes, a tear falling, defeated and relieved
+
+CAPÍTULO 10 — Μπροστά σε όλους
+129 [AER] 4s | Nafpigeio — sem fala: Quiet establishing view of the shipyard with a new white ferry on the slipway
+130 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Πριν από δύο χρόνια είπα ένα ψέμα, επειδή ήταν πιο εύκολο.
+131 [REA] 4s | Petros — sem fala: He listens, jaw tight, eyes shining
+132 [CU+DI] 8s | FRENTE: Leonidas | LEONIDAS: Ο μηχανικός Πέτρος Βλάχος έσωσε διακόσιους ανθρώπους. Κι εγώ του πήρα τη δουλειά.
+133 [MCU] 8s | FRENTE: Myrto | MYRTO: Η εντολή ήταν δική μου. Παραιτούμαι, και θα τα πω όλα στο λιμεναρχείο.
+134 [CU] 6s | FRENTE: Petros | PETROS: Δύο χρόνια είχα έτοιμη μια απάντηση. Τώρα δεν τη θυμάμαι.
+135 [OTS] 6s | FRENTE: Leonidas | COSTAS: Petros | LEONIDAS: Θέλεις να γίνεις πρώτος μηχανικός σε αυτό το πλοίο;
+136 [CUOTS] 6s | FRENTE: Petros | COSTAS: Leonidas | PETROS: Μόνο αν φεύγει όταν το λέω εγώ.
+137 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Αυτό ακριβώς θα γράφει και το συμβόλαιο. Με κεφαλαία γράμματα.
+138 [CU] 6s | FRENTE: Babis | BABIS: Εγώ κλαίω από τον ήλιο. Να το ξέρετε όλοι.
+139 [REA] 4s | Danai — sem fala: She smiles through tears of joy
+140 [ACAO] 6s | Danai — sem fala: She pulls a long blue ribbon with one hand, the white bow of the ferry towering behind her, full body
+
+CAPÍTULO 11 — Ο πιο σύντομος γάμος
+141 [AER] 4s | Dimarcheio — sem fala: Quiet establishing view of the neoclassical town hall and its marble square
+142 [GER34] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Πέρασαν οι σαράντα μέρες. Ο δήμαρχος μας περιμένει για το διαζύγιο.
+143 [OTS] 6s | FRENTE: Danai | COSTAS: Leonidas | DANAI: Ο πιο σύντομος γάμος του νησιού. Κι ο πιο χρήσιμος.
+144 [SOLO] 6s | FRENTE: Leonidas | LEONIDAS: Σου χρωστάω μια περιουσία. Ζήτησέ μου ό,τι θέλεις.
+145 [CU] 6s | FRENTE: Danai | DANAI: Κρατήστε την περιουσία. Εγώ θέλω μόνο τη μία μετοχή μου.
+146 [CUOTS] 6s | FRENTE: Leonidas | COSTAS: Danai | LEONIDAS: Και τι θα την κάνεις μία μετοχή;
+147 [LOW] 6s | FRENTE: Danai | DANAI: Θα έρχομαι κάθε χρόνο στο συμβούλιο, να σας κάνω δύσκολες ερωτήσεις.
+148 [REA] 4s | Leonidas — sem fala: He laughs openly, years lighter
+149 [CU+DI] 6s | FRENTE: Leonidas | LEONIDAS: Εβδομήντα ενός χρονών, και μόλις απέκτησα τον πρώτο μου φίλο.
+150 [MCU] 6s | FRENTE: Danai | DANAI: Τότε μη με λέτε κυρία Καραντή. Πείτε με συνέταιρο.
+151 [ACAO] 6s | Leonidas, Danai — sem fala: They walk down the marble steps side by side with space between them, smiling, toward the camera, full bodies
+
+CAPÍTULO 12 — Η Αλκυόνη φεύγει
+152 [AER] 4s | ExtFerry — sem fala: Quiet establishing view of the new white ferry at the dock of the harbor town, ready to leave
+153 [SOLO] 6s | FRENTE: Danai | DANAI: Καλημέρα σας. Σας μιλάει η Δανάη Βλάχου, από την καινούργια Αλκυόνη.
+154 [CU] 6s | FRENTE: Petros | PETROS: Μηχανή έτοιμη, αντλίες έτοιμες. Τώρα ναι, μπορούμε να φύγουμε.
+155 [GER34] 6s | FRENTE: Babis | COSTAS: Leonidas | BABIS: Κύριε Λεωνίδα, γιατί κάθεστε στο κατάστρωμα με τους επιβάτες;
+156 [OTS] 6s | FRENTE: Leonidas | COSTAS: Babis | LEONIDAS: Έβγαλα εισιτήριο, σαν όλο τον κόσμο. Πρώτη φορά στη ζωή μου.
+157 [CU] 6s | FRENTE: Babis | BABIS: Και πώς είναι η θέα τώρα που δεν σας ανήκει;
+158 [CU+DI] 6s | FRENTE: Leonidas | LEONIDAS: Για πρώτη φορά, Μπάμπη, τη βλέπω ολόκληρη.
+159 [REA] 4s | Danai — sem fala: At the ship controls, she takes a deep breath and smiles, looking at the horizon
+160 [OTS] 6s | FRENTE: Petros | COSTAS: Danai | PETROS: Καπετάνισσα, όλοι στη θέση τους. Περιμένουμε εσένα.
+161 [MCU] 8s | FRENTE: Danai | DANAI: Κυρίες και κύριοι, αυτό το πλοίο φεύγει μόνο όταν το πει ο μηχανικός.
+162 [AER] 4s | ExtFerry2 — sem fala: Quiet view of the new white ferry sailing away into the bright blue Aegean sea

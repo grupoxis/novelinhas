@@ -202,4 +202,28 @@ Varie enquadramento, lente, ângulo e movimento sutil conforme a emoção do mom
 | 11/12/2026 | Vídeos curtos (4 s) de plano com fala saem sem áudio mesmo após 4 tentativas (#1309, #1315: planos 115, 127, 205, 251) | Checar áudio de TODO vídeo com fala (faixa + mean > -38 dB). Refazer; a partir da 3ª tentativa usar 6 s e depois 8 s (mais tempo p/ a fala), até 6 tentativas; a sobra corta-se no CapCut |
 | 12/12/2026 | Ambiente trocado: fachada (exterior) gerada como salão (interior); cena de casaco dentro do restaurante gerada na rua | Seção 'Mudança de ambiente': mapa de ambientes por cena, ambiente repetido em todo prompt, interior ≠ exterior, plano de transição a cada troca, figurino por ambiente, conferir cenário na curadoria |
 | 14/12/2026 | Ritmo lento demais frente ao canal de referência (Amor de Cristal: plano médio de 4 s, sem narrador) e câmera repetida | Seguir 'Referência 2' e o 'Catálogo de câmera': título dito no 1º segundo, falas de 6–16 palavras, clipes de REAÇÃO de 4 s para cortar as falas, nunca o mesmo setup duas vezes seguidas, cobertura do carro em 4 ângulos |
+| 15/12/2026 | Falas em clipes de 4 s saíram mudas (#273, #276: clipes 069, 073, 077 do espanhol) e só seriam conferidas no fim da fila | Todo clipe COM fala tem no mínimo 6 s (4 s só sem fala); conferir a faixa de áudio assim que cada vídeo baixa e refazer na hora |
+| 15/12/2026 | Plano geral ou de dois com quem fala de perfil | Em GER34 e 2S escrever que a câmera fica atrás de quem ouve e que quem fala está de frente, 'full frontal face, both eyes visible, NOT a side profile' |
+| 15/12/2026 | Falas de 1 a 4 palavras ('¿Dónde?', '¿Cuál?') saíram mudas em 5 tentativas seguidas, mesmo com 6 e 8 s | Toda fala tem no mínimo 6 palavras: alongar a fala no roteiro ('¿Y dónde fue esa única vez, Valeria?'). Com isso os 6 clipes voltaram com som na 1ª tentativa; aumentar a duração não resolve |
 **Procedimento:** quando o usuário corrigir algo, no mesmo turno (1) consertar, (2) acrescentar linha nesta tabela nas 3 cópias da skill, (3) refletir no `build.py` do gerador, se for regra de prompt.
+
+## Referência 3 — jogo de câmera "muda sempre" (análise quadro a quadro em 14/12/2026)
+Vídeo: youtube.com/watch?v=z2d9sd76t_0 (canal Puxando o Fio), 5 primeiros minutos a 1 quadro/s, 48 cortes medidos.
+
+**Medido:** planos de **6–8 s** (média 6,9 s); cada plano é **um clipe com uma fala**. Câmera sempre **parada** (no máximo um dolly-in quase imperceptível), altura dos olhos, lente de retrato, fundo bem desfocado nos planos fechados. Luz quente de janela ou de fim de tarde, realismo de documentário.
+
+**Regra 1 — a câmera muda de posição a CADA plano.** Nunca dois planos seguidos do mesmo lugar. A câmera "gira" em volta dos personagens:
+1. GERAL 3/4: os dois de corpo inteiro; quem fala de frente para a câmera, o outro de perfil ou 3/4 de costas.
+2. OTS: a nuca e o ombro do ouvinte ocupam ~1/3 do quadro, desfocados; quem fala aparece **de frente**, nítido.
+3. Contraplano OTS do outro lado, invertendo quem fica de costas (porque agora o outro fala).
+4. CLOSE-OTS: os dois rostos próximos; quem fala em 3/4 de frente, o ouvinte de perfil, cortado e desfocado na borda.
+5. SOLO: quem fala sozinho, do peito para cima, cenário visível atrás.
+6. AÇÃO: plano aberto **sem fala** (abrir caixa, assinar papel, guardar coisa na bolsa, costurar), entre blocos de diálogo.
+
+**Regra 2 — quem fala fica SEMPRE de frente e em foco.** Com duas ou três pessoas no quadro, a que fala está virada para a câmera; quem escuta fica de costas, de perfil ou desfocado. Quando a fala passa para o outro, a câmera **troca de lado** em vez de girar o personagem.
+
+**Regra 3 — trio:** duas pessoas ao fundo, de frente (a que fala nítida), e a terceira em primeiro plano, de costas ou de perfil. Se o terceiro fala, corta para um OTS dele.
+
+**Regra 4 — a geografia gira, mas os figurinos e o cenário não mudam:** o personagem pode aparecer à esquerda num plano e à direita no seguinte (a câmera mudou de lado), desde que o cenário de fundo confirme o lugar.
+
+**Códigos novos:** `GER34` geral 3/4 · `OTS` (já existia) · `CUOTS` close-OTS · `SOLO` peito pra cima sozinho · `ACAO` ação sem fala · `TRIO` três no quadro. Em todo roteiro, cada linha diz quem fica de frente e quem fica de costas.

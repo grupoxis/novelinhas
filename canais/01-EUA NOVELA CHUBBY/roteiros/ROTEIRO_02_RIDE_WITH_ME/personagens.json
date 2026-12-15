@@ -1,0 +1,81 @@
+{
+ "base_url": "http://127.0.0.1:7812",
+ "project_id": 7,
+ "out": "roteiros/ROTEIRO_02_RIDE_WITH_ME/referencias",
+ "altura_label": "Height",
+ "chars": [
+  {
+   "tag": "Hazel",
+   "label": "HAZEL",
+   "altura": "5'6\"",
+   "desc": "31-year-old American woman with a VERY LARGE body, about 150 kg (330 lb) at 5'6\" (1.68 m), a US plus size 32 to 34 (6X): clearly much heavier than a typical plus-size model; a very large round belly that clearly rounds out the front of her sweater dress, very wide hips, very thick full thighs and calves that touch, very thick upper arms, broad rounded shoulders and back, a large full chest, a broad round soft face with full round cheeks, a soft double chin and light freckles, bright green eyes, shoulder-length curly honey-blonde hair, small gold hoop earrings. Clothing sized to her real body: a roomy mustard-yellow wool coat worn open over a forest-green knit sweater dress, black leggings, brown lace-up boots. Warm, friendly, slightly shy smile. Realistic, natural, dignified and attractive, never a caricature."
+  },
+  {
+   "tag": "Owen",
+   "label": "OWEN",
+   "altura": "6'2\"",
+   "desc": "40-year-old American man, tall and fit, neatly combed dark-blond hair, short trimmed dark-blond beard, grey-green eyes, camel wool overcoat worn open over a black turtleneck, charcoal trousers, black leather shoes, steel wristwatch, calm kind expression with a hint of loneliness."
+  },
+  {
+   "tag": "Gus",
+   "label": "GUS",
+   "altura": "5'11\"",
+   "desc": "66-year-old American man, broad-shouldered retired county snowplow driver, short white hair, thick white mustache, weathered kind face with crow's feet, red-and-black buffalo plaid wool jacket over a grey henley shirt, worn work jeans, brown work boots, no hat, warm proud expression."
+  },
+  {
+   "tag": "Marlene",
+   "label": "MARLENE",
+   "altura": "5'4\"",
+   "desc": "64-year-old American woman, owner of a small-town roadside diner, silver chin-length bob, warm brown eyes, reading glasses hanging on a beaded chain, teal short-sleeve diner dress with a white apron, comfortable white shoes, motherly warm expression."
+  },
+  {
+   "tag": "Rita",
+   "label": "RITA",
+   "altura": "5'7\"",
+   "desc": "45-year-old American woman, airport car-rental counter agent, dark hair in a neat low bun, navy blazer uniform over a white blouse with a red neck scarf, a blank name badge with no writing, navy trousers, black flats, apologetic professional expression."
+  }
+ ],
+ "flash": [],
+ "locs": [
+  {
+   "tag": "AluguelCarros",
+   "desc": "INTERIOR of a quiet American airport car-rental hall at night on Christmas Eve, one lit rental counter, a tall glass wall showing heavy snowfall outside, polished floor, a few empty chairs, a small Christmas wreath, no signs, no screens with text, empty of people."
+  },
+  {
+   "tag": "CalcadaAeroporto",
+   "desc": "EXTERIOR airport departures curb at night in heavy snowfall, covered walkway with warm lights, snowy road lane, no signs with text, no people, no cars."
+  },
+  {
+   "tag": "SUVOwen",
+   "desc": "INTERIOR of a black luxury SUV at night seen from the back seat, left-hand drive, front seats empty, soft dashboard glow with no readable numbers, wipers on a windshield covered in falling snow, dark snowy road ahead, empty of people."
+  },
+  {
+   "tag": "EstradaNeve",
+   "desc": "EXTERIOR two-lane rural highway in Michigan at night during a snowstorm, snow-covered pine trees on both sides, snow on the asphalt, no road signs, no cars, no people."
+  },
+  {
+   "tag": "LanchoneteExt",
+   "desc": "EXTERIOR of a small classic American roadside diner at night in snowfall, warm light glowing from big windows, a sign with no letters, snowy gravel parking lot, pine trees, no people, no cars."
+  },
+  {
+   "tag": "LanchoneteInt",
+   "desc": "INTERIOR of a small classic American roadside diner at night on Christmas Eve, long counter with red vinyl stools, window booths with red seats, a Christmas garland over the counter, a coat hook by the booth, snow visible through the windows, warm light, no text anywhere, empty of people."
+  },
+  {
+   "tag": "BarreiraNeve",
+   "desc": "EXTERIOR snowy rural county road at night, a road closure barrier with flashing amber lights across the road, deep snowdrifts beyond it, snow-covered pines, no signs with text, no people, no vehicles."
+  },
+  {
+   "tag": "LimpaNeve",
+   "desc": "EXTERIOR a big orange county snowplow truck with a large front plow blade and amber roof lights, parked on a snowy rural road at night, headlights on, no lettering or numbers on the truck, no people."
+  },
+  {
+   "tag": "CasaQuinnNoite",
+   "desc": "EXTERIOR small white wooden house in a small Michigan town at night in snowfall, a covered front porch with the porch light on, two porch steps, a porch rail, a medium pine tree beside the porch wrapped in UNLIT string lights, snowy front yard, no people."
+  },
+  {
+   "tag": "CasaQuinnManha",
+   "desc": "EXTERIOR the same small white wooden house on a bright sunny winter morning, blue sky, fresh snow, covered front porch, a medium pine tree beside the porch with warm string lights turned on, a shoveled path to the street, no people, no cars."
+  }
+ ]
+}

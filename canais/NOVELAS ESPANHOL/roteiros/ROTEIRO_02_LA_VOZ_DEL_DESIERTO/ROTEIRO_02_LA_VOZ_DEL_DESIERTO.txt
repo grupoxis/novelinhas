@@ -1,0 +1,199 @@
+ROTEIRO 02 — LA VOZ DEL DESIERTO
+Título: Aceptó casarse con un árabe rico de 71 años — pero no sabía lo que...
+Idioma: espanhol. Sem narrador. História na Arábia Saudita (final em Mérida, México).
+
+
+CAPÍTULO 1 — El papel al revés  [Biblioteca]
+001 [SOLO] 6s | FRENTE: Abril | ABRIL: Don Nasser, acaba de firmar un papel que está al revés.
+002 [REA] 4s | Nasser — sem fala: Seated at the desk, he stops with a fountain pen in his hand, very still, discovered
+003 [OTS] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Cierra la puerta, Abril. Y baja la voz, por favor.
+004 [CUOTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Nos casamos esta tarde, ¿y ya tengo que guardarle secretos?
+005 [LOW] 8s | FRENTE: Nasser | NASSER: Uno nada más. Tarik es el único que sabe que no puedo ver.
+006 [CU] 6s | FRENTE: Abril | ABRIL: Pero usted me dijo que mi vestido era hermoso.
+007 [SOLO] 6s | FRENTE: Nasser | NASSER: Todas las novias se ponen algo hermoso. Era una apuesta segura.
+008 [ACAO] 6s | Abril — sem fala: Standing at the desk, she picks up a plain sheet of paper and turns it around in her hands
+009 [HIGH] 6s | FRENTE: Nasser | NASSER: Tú vives de leer en voz alta. Léeme qué acabo de firmar.
+010 [MCU] 8s | FRENTE: Abril | ABRIL: Dice que usted no quiere recibir a su hija. Ni hoy, ni nunca.
+011 [CU+DI] 6s | FRENTE: Nasser | NASSER: Eso es imposible. Mi hija no me escribe desde hace seis años.
+012 [OTS] 8s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Pues esto es la respuesta a una carta suya. De la semana pasada.
+013 [REA] 4s | Nasser — sem fala: His hand tightens around the silver handle of his cane, deeply shaken
+014 [GER34] 6s | FRENTE: Tarik | COSTAS: Abril | TARIK: Perdón. No sabía que la señora leía los papeles del jeque.
+015 [CU] 6s | FRENTE: Abril | ABRIL: Solo le leía un cuento antes de dormir, señor Tarik.
+016 [MCU] 6s | FRENTE: Tarik | TARIK: Qué amable. Desde mañana, de los cuentos me encargo yo.
+017 [ACAO] 6s | Abril — sem fala: She stands with one hand behind her back hiding a folded sheet of paper, looking toward the door, alert
+
+CAPÍTULO 2 — Once pasos hasta la fuente  [PatioPalacio]
+018 [AER] 4s | PatioPalacio — sem fala: Quiet establishing view of the courtyard, the fountain and the palm trees
+019 [GER34] 8s | FRENTE: Samira | COSTAS: Abril | SAMIRA: Años sirviendo café en esta casa, y nunca vi una novia tan despierta.
+020 [OTS] 6s | FRENTE: Abril | COSTAS: Samira | ABRIL: Samira, ¿quién le lee las cartas a don Nasser?
+021 [MCU] 6s | FRENTE: Samira | SAMIRA: El señor Tarik. Cartas, contratos, y hasta el menú, si lo dejan.
+022 [CU] 6s | FRENTE: Abril | ABRIL: ¿Y nunca le pareció raro que él no leyera nada?
+023 [CUOTS] 6s | FRENTE: Samira | COSTAS: Abril | SAMIRA: En esta casa, señora, lo raro se sirve con mucha azúcar.
+024 [REA] 4s | Abril — sem fala: She tries not to laugh, biting her lip
+025 [ACAO] 6s | Nasser — sem fala: He walks slowly along the edge of the fountain, touching the tiled rim with the tip of his cane, full body
+026 [2S] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Once pasos hasta la fuente, nueve hasta la mesa. Siéntate, Abril.
+027 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Usted necesitaba una lectora. ¿Para qué me pidió matrimonio?
+028 [SOLO] 8s | FRENTE: Nasser | NASSER: Porque a una empleada la despide Tarik con una llamada. A mi esposa, no.
+029 [CU] 6s | FRENTE: Abril | ABRIL: Y yo que pensé que se había enamorado de mi programa.
+030 [HIGH] 8s | FRENTE: Nasser | NASSER: Tres años te escuché cada noche. Eras la única voz que no me pedía nada.
+031 [CU+DI] 6s | FRENTE: Abril | ABRIL: Usted prometió reabrir Radio Ceiba. Once familias viven de esa estación.
+032 [OTS] 8s | FRENTE: Nasser | COSTAS: Abril | NASSER: Y la vas a tener. A cambio de un año diciéndome la verdad.
+033 [REA] 4s | Abril — sem fala: She takes a slow breath and nods, decided
+
+CAPÍTULO 3 — Una carta muy larga  [Majlis]
+034 [ACAO] 6s | Tarik — sem fala: He walks into the hall toward the camera carrying a leather folder, self-assured, full body
+035 [TRIO] 6s | FRENTE: Tarik | COSTAS: Nasser, Abril | TARIK: Llegó carta de la fundación, jeque. Se la leo en un minuto.
+036 [OTS] 6s | FRENTE: Nasser | COSTAS: Tarik | NASSER: Adelante, Tarik. Hoy mi esposa se queda a escuchar.
+037 [MCU] 8s | FRENTE: Tarik | TARIK: Dice que las tres escuelas van muy bien, y que le mandan saludos.
+038 [REA] 4s | Abril — sem fala: Seated on the low cushioned sofa, she narrows her eyes, watching someone off-screen with suspicion
+039 [CU] 6s | FRENTE: Abril | ABRIL: Qué carta tan larga para decir tan poquito, ¿no cree?
+040 [LOW] 6s | FRENTE: Tarik | TARIK: Es que yo resumo, señora. El jeque se cansa con los detalles.
+041 [CUOTS] 6s | FRENTE: Nasser | COSTAS: Tarik | NASSER: ¿Y de mi hija? ¿Llegó algo de Nur esta semana?
+042 [CU+DI] 6s | FRENTE: Tarik | TARIK: Nada, jeque. Como siempre. En su lugar, yo ya no esperaría.
+043 [REA] 4s | Nasser — sem fala: Seated on the low cushioned sofa, he lowers his head, hurt
+044 [SOLO] 6s | FRENTE: Abril | ABRIL: Señor Tarik, ¿me presta el sobre? Colecciono estampillas de todo el mundo.
+045 [OTS] 6s | FRENTE: Tarik | COSTAS: Abril | TARIK: Lo siento, señora. Aquí los papeles viejos se destruyen cada noche.
+046 [GER34] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: ¿Qué viste, Abril? Te quedaste callada, y tú nunca te callas.
+047 [CU] 6s | FRENTE: Abril | ABRIL: Que leyó una página entera sin mover los ojos.
+
+CAPÍTULO 4 — El atardecer contado  [Dunas]
+048 [AER] 4s | Dunas — sem fala: Quiet establishing view of the endless golden dunes at sunset
+049 [ACAO] 6s | Nasser, Abril — sem fala: They walk side by side with space between them along the crest of a dune, toward the camera, he leans on his cane, full bodies
+050 [2S] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Antes venía aquí a ver el atardecer. Ahora vengo a oírlo.
+051 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Pues hoy se lo narro yo. Pero cobro por palabra, le aviso.
+052 [CU] 6s | FRENTE: Abril | ABRIL: La arena parece pan recién horneado, y el cielo, mermelada de durazno.
+053 [REA] 4s | Nasser — sem fala: He laughs softly with his eyes closed, face lit by the sunset
+054 [SOLO] 6s | FRENTE: Nasser | NASSER: Nur dibujaba casas en esta arena, con un palito, cuando era niña.
+055 [CUOTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: ¿Y qué pasó entre ustedes dos, don Nasser?
+056 [HIGH] 8s | FRENTE: Nasser | NASSER: Quiso irse a Madrid a ser arquitecta. Le dije que, si se iba, no volviera.
+057 [CU] 6s | FRENTE: Abril | ABRIL: Y se fue. Y usted se quedó esperando una carta.
+058 [CU+DI] 8s | FRENTE: Nasser | NASSER: Esa misma noche me arrepentí. Pero Tarik me leyó la respuesta de ella.
+059 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: ¿Y qué decía esa respuesta, don Nasser?
+060 [MCU] 6s | FRENTE: Nasser | NASSER: Que para ella, su padre era un señor en una foto vieja.
+061 [CU] 6s | FRENTE: Abril | ABRIL: Ninguna hija escribe eso. Eso lo escribe alguien con miedo.
+062 [REA] 4s | Nasser — sem fala: He slowly turns his face toward the voice beside him, a spark of hope
+063 [MS+DO] 6s | Nasser, Abril — sem fala: Two small seated figures on a red rug on top of a huge dune, apart from each other, looking at the horizon, seen from far away
+
+CAPÍTULO 5 — El que vende dátiles  [Zoco]
+064 [AER] 4s | Zoco — sem fala: Quiet establishing view of the traditional market lane with its stalls of dates and spices, almost empty
+065 [GER34] 6s | FRENTE: Samira | COSTAS: Abril | SAMIRA: Si quiere secretos, compre dátiles. El que vende dátiles lo sabe todo.
+066 [OTS] 6s | FRENTE: Abril | COSTAS: Samira | ABRIL: Yo solo quiero uno, Samira. ¿Dónde vive Nur?
+067 [CU] 8s | FRENTE: Samira | SAMIRA: En Madrid. Cada año le mando una caja de dátiles a su casa.
+068 [REA] 4s | Abril — sem fala: She is stunned, lips slightly parted
+069 [CUOTS] 6s | FRENTE: Abril | COSTAS: Samira | ABRIL: ¿Y ella qué le contesta cuando los recibe?
+070 [SOLO] 8s | FRENTE: Samira | SAMIRA: Me da las gracias, y siempre pregunta lo mismo: si su papá sigue enojado.
+071 [CU] 6s | FRENTE: Abril | ABRIL: Samira, él cree que ella no le escribe desde hace seis años.
+072 [REA] 4s | Samira — sem fala: She covers her mouth with one hand, shocked
+073 [OTS] 6s | FRENTE: Samira | COSTAS: Abril | SAMIRA: ¡Pero si yo misma le entrego esas cartas al señor Tarik!
+074 [CU+DI] 6s | FRENTE: Abril | ABRIL: Entonces él se las guarda. Y luego inventa lo que dicen.
+075 [MCU] 8s | FRENTE: Samira | SAMIRA: Ay, señora. Y yo que le servía siempre el mejor pedazo de cordero.
+076 [ACAO] 6s | Samira — sem fala: Beside a market stall, she takes a small phone out of her handbag and looks at it with determination
+
+CAPÍTULO 6 — Setenta y dos respuestas
+077 [AER] 4s | ExtMadrid — sem fala: Quiet establishing view of the rooftops of Madrid at dusk
+078 [SOLO] 6s | FRENTE: Nur | NUR: ¿Quién habla? Este número solo lo tiene Samira.
+079 [MCU] 8s | FRENTE: Abril | ABRIL: Me llamo Abril. Soy la esposa de su papá, y le pido que no cuelgue.
+080 [CU] 6s | FRENTE: Nur | NUR: ¿La esposa? Mi papá no me invitó ni a su boda.
+081 [HIGH] 6s | FRENTE: Abril | ABRIL: Su papá ni siquiera sabe que usted le escribe.
+082 [REA] 4s | Nur — sem fala: Holding a phone to her ear, she freezes, confused
+083 [LOW] 6s | FRENTE: Nur | NUR: Tengo setenta y dos respuestas suyas. Todas me dicen que no vuelva.
+084 [CU] 6s | FRENTE: Abril | ABRIL: Su papá no pudo escribirlas. Nur, él ya no puede ver.
+085 [CU+DI] 6s | FRENTE: Nur | NUR: ¿Cómo que no puede ver? ¿Desde cuándo está así mi papá?
+086 [SOLO] 8s | FRENTE: Abril | ABRIL: Desde el año en que usted se fue. Y solo lo sabe Tarik.
+087 [REA] 4s | Nur — sem fala: Phone lowered in her hand, tears in her eyes, looking at the architecture drawings on her table
+088 [MCU] 8s | FRENTE: Nur | NUR: Yo le pedí a Tarik las cuentas de las escuelas. Ahí empezó el silencio.
+089 [CU] 8s | FRENTE: Abril | ABRIL: Entonces no le tiene miedo a usted. Le tiene miedo a sus preguntas.
+090 [SOLO] 6s | FRENTE: Nur | NUR: Dígale a mi papá que todavía dibujo casas en la arena.
+091 [ACAO] 6s | Abril — sem fala: Seated at the small desk, she places an old portable cassette recorder in front of her and rests her hand on it, with an idea
+
+CAPÍTULO 7 — Lo que decía el médico
+092 [AER] 4s | ExtClinica — sem fala: Quiet establishing view of the modern clinic building among palm trees
+093 [GER34] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: No entiendo a qué vinimos. Tarik me leyó ese resultado hace años.
+094 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Por eso vinimos, don Nasser. Porque se lo leyó Tarik.
+095 [SOLO] 6s | FRENTE: Nasser | NASSER: Dijo que no había remedio. Que mejor me acostumbrara a la oscuridad.
+096 [ACAO] 6s | Abril — sem fala: Standing by the window, she takes a plain sheet of paper out of a plain envelope and reads it
+097 [REA] 4s | Abril — sem fala: She looks up from the paper, stunned, eyes moist
+098 [CUOTS] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Abril, estás respirando distinto. ¿Qué dice ese papel?
+099 [CU] 6s | FRENTE: Abril | ABRIL: Dice cataratas, don Nasser. Dice que se opera en una mañana.
+100 [CU+DI] 6s | FRENTE: Nasser | NASSER: ¿Me estás diciendo que yo podía haber visto todos estos años?
+101 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Le estoy leyendo lo que está escrito. Palabra por palabra.
+102 [REA] 4s | Nasser — sem fala: His eyes fill with tears, he breathes deeply
+103 [LOW] 8s | FRENTE: Nasser | NASSER: Seis años, Abril. Me quitó seis años de luz, y a mi hija.
+104 [CU] 6s | FRENTE: Abril | ABRIL: La luz la recuperamos el domingo. A su hija la encontré anoche.
+105 [HIGH] 6s | FRENTE: Nasser | NASSER: ¿Hablaste con Nur? ¿Qué te dijo mi hija?
+106 [MCU] 6s | FRENTE: Abril | ABRIL: Que todavía dibuja casas en la arena.
+107 [REA] 4s | Nasser — sem fala: He laughs and cries silently at the same time, one hand over his heart
+
+CAPÍTULO 8 — Lo que sale al aire  [EstudioAbril]
+108 [GER34] 8s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Mañana firma en el consejo. Tarik le va a leer el documento, como siempre.
+109 [OTS] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Y yo voy a firmar, como siempre. ¿Qué estás tramando?
+110 [SOLO] 8s | FRENTE: Abril | ABRIL: En la radio hay una regla: todo lo que sale al aire se graba.
+111 [CU] 6s | FRENTE: Nasser | NASSER: Me casé con una locutora, y me salió detective.
+112 [CUOTS] 6s | FRENTE: Samira | COSTAS: Abril | SAMIRA: Yo pongo el aparato debajo de la servilleta. Nadie revisa el café.
+113 [CU+DI] 8s | FRENTE: Abril | ABRIL: Don Nasser, si esto falla, Tarik va a decir que yo lo inventé todo.
+114 [MCU] 8s | FRENTE: Nasser | NASSER: Solo te he oído mentir una vez. Cuando dijiste que te gustaba mi café.
+115 [REA] 4s | Abril — sem fala: She laughs quietly, relieved, one hand on her chest
+116 [ACAO] 6s | Samira — sem fala: She covers an old portable cassette recorder with a folded white cloth on a brass tray
+
+CAPÍTULO 9 — Palabra por palabra
+117 [AER] 4s | ExtJaima — sem fala: Quiet establishing view of the big tent glowing in the desert at night
+118 [GER34] 6s | FRENTE: Tarik | COSTAS: Nasser | TARIK: Es el permiso para ampliar las escuelas, jeque. Solo falta su firma.
+119 [OTS] 6s | FRENTE: Nasser | COSTAS: Tarik | NASSER: Léemelo completo, Tarik. Esta noche tengo tiempo de sobra.
+120 [SOLO] 6s | FRENTE: Tarik | TARIK: Dice que la fundación construirá dos aulas nuevas para los niños.
+121 [REA] 4s | Abril — sem fala: Seated on cushions, she watches someone off-screen, tense, waiting
+122 [CU] 6s | FRENTE: Nasser | NASSER: ¿Eso dice? ¿Palabra por palabra, como lo estás leyendo?
+123 [CUOTS] 6s | FRENTE: Tarik | COSTAS: Nasser | TARIK: Palabra por palabra, jeque. ¿Cuándo le he leído yo otra cosa?
+124 [ACAO] 6s | Abril — sem fala: Standing beside a brass tray, she lifts a white cloth and picks up an old portable cassette recorder
+125 [MCU] 6s | FRENTE: Abril | ABRIL: Qué bueno que lo dijo tan claro, porque quedó grabado.
+126 [TRIO] 8s | FRENTE: Abril | COSTAS: Tarik, Nasser | ABRIL: Ahora leo yo. Este documento le entrega toda la fundación a Tarik Haddad.
+127 [REA] 4s | Tarik — sem fala: He freezes, color gone from his face
+128 [LOW] 8s | FRENTE: Tarik | TARIK: Esa mujer llegó hace un mes, jeque. Yo llevo veinte años a su lado.
+129 [CU+DI] 6s | FRENTE: Nasser | NASSER: Veinte años a mi lado, y nunca me dijiste que había remedio.
+130 [OTS] 6s | FRENTE: Tarik | COSTAS: Nasser | TARIK: Yo lo cuidé. Sin mí, usted no encontraba ni la puerta.
+131 [GER34] 8s | FRENTE: Nur | COSTAS: Tarik | NUR: La puerta la encontré yo, Tarik. Y traje las setenta y dos cartas.
+132 [CU] 6s | FRENTE: Nasser | NASSER: Ese paso lo conozco. Así caminaba mi hija cuando llegaba tarde.
+133 [REA] 4s | Nur — sem fala: Her eyes fill with tears, a trembling smile
+134 [OTS] 6s | FRENTE: Nur | COSTAS: Nasser | NUR: Perdón por la tardanza, papá. Había seis años de tráfico.
+135 [CUOTS] 6s | FRENTE: Nasser | COSTAS: Nur | NASSER: Perdóname tú a mí, hija. Esa puerta nunca estuvo cerrada.
+136 [SOLO] 6s | FRENTE: Nur | NUR: Las cuentas de las escuelas ya las tiene el auditor, Tarik. Todas.
+137 [MCU] 6s | FRENTE: Nasser | NASSER: Deja las llaves sobre la mesa. Mañana le explicas todo al auditor.
+138 [ACAO] 6s | Tarik — sem fala: He stands alone outside at the entrance of the tent at night, head down, his leather folder hanging from one hand
+
+CAPÍTULO 10 — La cara de la voz  [ClinicaRiad]
+139 [ACAO] 6s | Nasser — sem fala: Seated in a light armchair, a clean soft white bandage covers both his eyes, he waits calmly with his hands on his cane
+140 [GER34] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: El doctor dice que la quite despacio. Así que no haga trampa.
+141 [OTS] 8s | FRENTE: Nasser | COSTAS: Abril | NASSER: Tengo miedo, Abril. ¿Y si afuera no es como tú me lo contaste?
+142 [CU] 6s | FRENTE: Abril | ABRIL: Entonces me demanda. Pero le advierto que no tengo dinero.
+143 [REA] 4s | Nasser — sem fala: No bandage: he opens his eyes slowly and blinks in the soft light, amazed, focusing for the first time
+144 [CU+DI] 6s | FRENTE: Nasser | NASSER: Así que esa es la cara de la voz.
+145 [REA] 4s | Abril — sem fala: She smiles with tears running down her cheeks
+146 [CUOTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: ¿Y bien? ¿Me parezco a lo que se imaginaba?
+147 [SOLO] 6s | FRENTE: Nasser | NASSER: No. Te imaginaba más alta, y muchísimo menos despeinada.
+148 [OTS] 6s | FRENTE: Nur | COSTAS: Nasser | NUR: Papá, aquí estoy. Ya me salieron canas, no te asustes.
+149 [CU] 6s | FRENTE: Nasser | NASSER: Eres igual a la niña que dibujaba casas en la arena.
+
+CAPÍTULO 11 — El año de la verdad
+150 [AER] 4s | ExtPalacio — sem fala: Quiet establishing view of the palace among palm trees at sunrise
+151 [GER34] 8s | FRENTE: Nasser | COSTAS: Abril | NASSER: Hoy se cumple el año, Abril. Y Radio Ceiba ya tiene antena nueva.
+152 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Me llamaron las once familias. Gritaban tanto que no entendí nada.
+153 [SOLO] 8s | FRENTE: Nasser | NASSER: Te están esperando. Una estación sin su voz es solo un cuarto con cables.
+154 [CU] 6s | FRENTE: Abril | ABRIL: Qué raro. Yo pensé que hoy iba a estar contenta.
+155 [CUOTS] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Ahora también leo caras. Y la tuya dice que extrañas tu casa.
+156 [REA] 4s | Abril — sem fala: She smiles and wipes a tear with her fingers
+157 [MCU] 8s | FRENTE: Abril | ABRIL: Me casé para salvar una radio. Nadie me avisó que iba a extrañar un desierto.
+158 [ACAO] 6s | Nasser — sem fala: Standing at the desk, he places an old portable cassette recorder inside a small open wooden box
+159 [CU+DI] 6s | FRENTE: Nasser | NASSER: Llévate la grabadora. Y grábame un atardecer de tu tierra.
+160 [MS+DO] 6s | Nasser — sem fala: He stands alone by the carved window, looking out at the palm trees, small in the large library
+
+CAPÍTULO 12 — Al aire
+161 [AER] 4s | ExtCeiba — sem fala: Quiet establishing view of the little radio station house under the giant ceiba tree at nightfall
+162 [SOLO] 8s | FRENTE: Abril | ABRIL: Buenas noches. Esto es Radio Ceiba, y yo leo para quien no puede leer.
+163 [CU] 6s | FRENTE: Abril | ABRIL: Tenemos una llamada. Adelante, ¿desde dónde nos escucha?
+164 [LOW] 8s | FRENTE: Nasser | NASSER: Desde su puerta, señorita. Vine a ver ese atardecer, y llegué de noche.
+165 [REA] 4s | Abril — sem fala: Headphones on, she freezes and then smiles in disbelief, looking toward the door
+166 [GER34] 6s | FRENTE: Nasser | COSTAS: Abril | NASSER: Crucé medio mundo para conocer la casa de una voz.
+167 [OTS] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Aquí todos los invitados firman el libro. Tenga, don Nasser.
+168 [ACAO] 6s | Nasser — sem fala: Standing at the desk, he signs in an open guest book with a pen, with a mischievous smile
+169 [CU] 6s | FRENTE: Abril | ABRIL: Don Nasser, lo firmó al revés otra vez.
+170 [CU+DI] 6s | FRENTE: Nasser | NASSER: Ya veo perfectamente. Lo hice para que me lo tengas que leer.
+171 [2S] 6s | FRENTE: Abril | COSTAS: Nasser | ABRIL: Entonces siéntese, que estamos al aire. Y esta historia apenas empieza.

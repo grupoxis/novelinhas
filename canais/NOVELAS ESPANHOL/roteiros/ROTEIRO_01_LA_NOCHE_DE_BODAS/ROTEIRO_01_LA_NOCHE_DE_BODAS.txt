@@ -1,0 +1,231 @@
+ROTEIRO 01 — LA NOCHE DE BODAS
+Título: Ella tenía 21, él era un millonario de 69 años — El secreto de la noche de bodas...
+Idioma das falas: espanhol do México. Sem narrador. 164 clipes, cerca de 16 min.
+
+COMO LER CADA LINHA
+NNN [PLANO] duração | FRENTE = quem está virado para a câmera e em foco | COSTAS = quem escuta (de costas, perfil ou desfocado)
+Planos (skill enquadramento, Referência 3): GER34 geral 3/4 · OTS por cima do ombro · CUOTS close por cima do ombro · SOLO peito pra cima sozinho
+· TRIO três no quadro · ACAO ação sem fala · AER fachada/paisagem · REA reação sem fala · CU close · CU+DI close com aproximação · LOW de baixo · HIGH de cima
+· MS+DO médio com afastamento · CAR-EXT / CAR-T / CAR-M / CAR-P (carro). A câmera muda de posição a cada clipe; quem fala fica sempre de frente.
+
+PERSONAGENS (5 fichas)
+- VALERIA RÍOS (21): mesera de una cafetería en la plaza de Tequila. Directa, graciosa, no se deja comprar.
+  Vestido de novia de manga larga y cuello alto (caps. 1, 4, 5). Resto: blusa coral, jeans, cabello castaño en trenza.
+- DON AURELIO SALCEDO (69): dueño de la tequilera Salcedo. Viudo de Elena. Humor seco. Corazón delicado.
+  Traje gris carbón (noche de bodas y juzgado). Resto: guayabera de lino crema, sombrero de palma.
+- IVÁN SALCEDO (38): hijo de Aurelio, director de la empresa. Traje azul marino siempre.
+- DOÑA LUPE (72): abuela de Valeria. Rebozo morado, blusa bordada. La que ve todo.
+- RODRIGO (25): ex novio de Valeria, auxiliar en la notaría. Camisa azul claro, corbata gris.
+  Cuando miente, se toca la oreja (Lupe lo dice en el cap. 7).
+Elena (esposa fallecida de Aurelio) y la mamá de Rodrigo solo se mencionan.
+
+CENÁRIOS (12, troca a cada 1–2 min)
+SalitaSuite (antesala de la suite: sillones, mesa, lámpara, puerta; NUNCA cama) · PasilloHacienda · PatioLupe (Tlaquepaque) · PlazaCafe (Tequila)
+· JardinBoda · ComedorHacienda · NotariaInt · NotariaExt · CampoAgave · OficinaDestileria · CamionetaInt · PasilloJuzgado
+
+REGRAS DESTE ROTEIRO
+- Noite de núpcias sem nada sexual: ela de vestido de noiva inteiro, ele de terno, numa salinha com a porta aberta para ela sair.
+- Romance lento e respeitoso: sem beijo, sem toque em close. O afeto vem das conversas e do cuidado (o remédio, o café, o agave).
+- Crime só de papel: assinatura copiada, despejo, pedido de interdição. Iván perde a empresa; Rodrigo confessa e perde o emprego.
+- Pergunta que segura o vídeo: "¿Por qué yo?" (respondida no cap. 3) e "¿Quién robó mi firma?" (respondida no cap. 7 e provada no 11).
+
+======================================================================
+CAPÍTULO 1 — La noche de bodas  [SalitaSuite, noche]
+001 [SOLO] 8s | FRENTE: Aurelio | AURELIO: Quítate el anillo, Valeria. Este matrimonio no es lo que crees.
+002 [ACAO] 6s | Valeria, de pie junto a la puerta, se quita el anillo despacio y lo deja sobre la mesa. Sin fala.
+003 [OTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: Llevo tres horas siendo su esposa, ¿y ya me está corriendo?
+004 [OTS] 6s | FRENTE: Aurelio | COSTAS: Valeria | AURELIO: No te corro. La puerta está abierta y la llave es tuya.
+005 [GER34] 6s | FRENTE: Aurelio | COSTAS: Valeria (perfil) | Él desliza una carpeta sobre la mesa. AURELIO: Pero antes de irte, lee esto.
+006 [CUOTS] 8s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: Es la escritura de la casa de mi abuela. Dice que la vendí.
+007 [HIGH] 6s | FRENTE: Valeria | VALERIA: Y esta firma es mía. Pero yo nunca firmé esto.
+008 [CU+DI] 6s | FRENTE: Aurelio | AURELIO: Tiene fecha de hace un año. Y la compradora es mi empresa.
+009 [OTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Su empresa? ¿Entonces usted nos quitó la casa?
+010 [LOW] 8s | FRENTE: Aurelio | AURELIO: Yo no. Alguien usó tu firma. Y es alguien en quien tú confías.
+011 [REA] 4s | Valeria contiene la respiración.
+012 [SOLO] 6s | PasilloHacienda. FRENTE: Iván, golpeando la puerta | IVÁN: ¡Papá, abre la puerta! Sé que ya se lo enseñaste.
+013 [GER34] 6s | FRENTE: Aurelio | COSTAS: Valeria | Los dos miran la manija que se mueve. AURELIO: Si abro esa puerta, ese papel desaparece esta noche.
+014 [CU] 6s | FRENTE: Valeria | VALERIA: Entonces no abra. Esta noche todavía soy su esposa.
+015 [ACAO] 4s | Valeria toma el anillo de la mesa y se lo vuelve a poner. Sin fala.
+016 [MCU] 8s | FRENTE: Aurelio | AURELIO: Mañana a las ocho, desayuno. Y te cuento por qué me casé contigo.
+
+CAPÍTULO 2 — Diez días para salir  [PatioLupe, Tlaquepaque, tarde, una semana antes]
+017 [AER] 4s | Patio con macetas y bugambilias, casa sencilla de adobe pintada. Sin fala.
+018 [GER34] 8s | FRENTE: Lupe, regando | COSTAS: Valeria, entrando con un sobre | LUPE: Si ese sobre es otra cuenta, déjalo con las demás en la maceta.
+019 [OTS] 6s | FRENTE: Valeria | COSTAS: Lupe | VALERIA: Es una orden de desalojo, abuela. Dicen que vendimos la casa.
+020 [MCU] 6s | FRENTE: Lupe | LUPE: ¿Vendimos? Yo no vendo ni la gallina, mija. ¿Quién firmó?
+021 [CU] 6s | FRENTE: Valeria | VALERIA: Dice que yo, hace un año. Y tenemos diez días para salir.
+022 [CUOTS] 6s | FRENTE: Lupe | COSTAS: Valeria | LUPE: Cuarenta años en esta casa. Aquí te enseñé a caminar.
+023 [REA] 4s | Valeria, los ojos húmedos, mira el patio.
+024 [ACAO] 4s | Rodrigo abre la reja y entra al patio. Sin fala.
+025 [TRIO] 8s | FRENTE: Rodrigo | COSTAS: Valeria (primer plano), Lupe (perfil) | RODRIGO: Vi el sobre en la puerta. Trabajo en la notaría, déjenme revisarlo.
+026 [OTS] 6s | FRENTE: Valeria | COSTAS: Rodrigo | VALERIA: Rodrigo, tú sabes que yo nunca vendería esta casa.
+027 [OTS] 6s | FRENTE: Rodrigo | COSTAS: Valeria | RODRIGO: Lo sé. Pero el papel dice otra cosa. Contra un papel no se pelea.
+028 [CU] 6s | FRENTE: Lupe | LUPE: El que dice que no se pelea es porque no quiere pelear.
+029 [REA] 4s | Rodrigo desvía la mirada.
+
+CAPÍTULO 3 — Una propuesta que no se puede rechazar  [PlazaCafe, Tequila, mañana]
+030 [AER] 4s | Plaza de Tequila con kiosco y portales; una cafetería con mesas afuera. Sin fala.
+031 [GER34] 8s | FRENTE: Aurelio, sentado | COSTAS: Valeria, sirviendo café | AURELIO: Señorita Ríos. Hace un año usted me devolvió una cartera con todo adentro.
+032 [OTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿El señor de la cartera café? Me quiso dar una propina enorme.
+033 [SOLO] 8s | FRENTE: Aurelio | AURELIO: Y usted no la aceptó. Hoy le traigo algo que no va a poder rechazar.
+034 [CU] 6s | FRENTE: Valeria | VALERIA: Eso dicen en las películas justo antes de algo malo.
+035 [CUOTS] 8s | FRENTE: Aurelio | COSTAS: Valeria | AURELIO: Cásese conmigo. Solo en papel. Y su abuela conserva la casa.
+036 [REA] 4s | Valeria se queda con la cafetera en el aire.
+037 [OTS] 8s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: Usted tiene sesenta y nueve, yo veintiuno. La gente va a hablar.
+038 [LOW] 8s | FRENTE: Aurelio | AURELIO: La gente siempre habla. Yo necesito una esposa que nadie pueda comprar.
+039 [CU] 6s | FRENTE: Valeria | VALERIA: ¿Y por qué yo? Hay mil mujeres que le dirían que sí.
+040 [CU+DI] 6s | FRENTE: Aurelio | AURELIO: Por eso. Mil dirían que sí. Usted me devolvió la cartera.
+041 [ACAO] 4s | Iván cruza la plaza hacia la mesa. Sin fala.
+042 [TRIO] 6s | FRENTE: Iván | COSTAS: Aurelio (perfil), Valeria | IVÁN: Papá, te esperan en la junta. ¿Y la señorita es...?
+043 [OTS] 6s | FRENTE: Aurelio | COSTAS: Iván | AURELIO: Mi prometida. La boda es el jueves. Estás invitado.
+044 [REA] 4s | Iván sonríe sin ganas.
+
+CAPÍTULO 4 — Un papel de diez minutos  [JardinBoda, hacienda, jueves, tarde]
+045 [AER] 4s | Hacienda de muros ocre con jardín, arcos y papel picado blanco. Sin fala.
+046 [GER34] 8s | FRENTE: Lupe, arreglando el velo | COSTAS: Valeria | LUPE: Si te arrepientes, me haces una seña y nos vamos corriendo.
+047 [OTS] 6s | FRENTE: Valeria | COSTAS: Lupe | VALERIA: No me voy a arrepentir. Es un papel, abuela. Diez minutos.
+048 [CU] 6s | FRENTE: Lupe | LUPE: Los papeles son los que más pesan, mija. Pregúntale a nuestra casa.
+049 [GER34] 6s | FRENTE: Rodrigo, acercándose | COSTAS: Valeria | RODRIGO: Vale, todavía estás a tiempo. Ese señor te va a usar.
+050 [OTS] 6s | FRENTE: Valeria | COSTAS: Rodrigo | VALERIA: Hace un año me pediste que confiara en ti. Y confié.
+051 [CU] 6s | FRENTE: Rodrigo | RODRIGO: Por eso te lo digo. No firmes nada sin enseñármelo antes.
+052 [TRIO] 8s | FRENTE: Iván | COSTAS: Aurelio (primer plano), Valeria al fondo | IVÁN: Papá, el lunes es la audiencia. Con esta boda el juez no te va a creer.
+053 [OTS] 8s | FRENTE: Aurelio | COSTAS: Iván | AURELIO: El lunes el juez va a ver a un hombre casado y en sus cinco sentidos.
+054 [REA] 4s | Iván aprieta la mandíbula.
+
+CAPÍTULO 5 — Detrás de la puerta  [SalitaSuite, madrugada, la misma noche del cap. 1]
+055 [GER34] 8s | FRENTE: Aurelio, sentado | COSTAS: Valeria, de pie | AURELIO: Se fue. Cuando no le abro, siempre va a buscar a su abogado.
+056 [OTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Y para qué quiere su hijo la casa de mi abuela?
+057 [SOLO] 8s | FRENTE: Aurelio | AURELIO: No quiere la casa. Quiere el terreno. Por ahí pasa el camino a la destilería nueva.
+058 [CU] 4s | FRENTE: Valeria | VALERIA: ¿Y cómo consiguió mi firma?
+059 [CU+DI] 6s | FRENTE: Aurelio | AURELIO: Eso no lo sé. Pero alguien se la dio. Y tú lo conoces.
+060 [REA] 4s | Valeria mira el anillo en su mano.
+061 [CUOTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Y usted? ¿Para qué necesitaba una esposa de verdad?
+062 [LOW] 8s | FRENTE: Aurelio | AURELIO: El lunes mi hijo le pide a un juez que me declare incapaz. Que no sé lo que firmo.
+063 [HIGH] 6s | FRENTE: Aurelio | AURELIO: Una esposa puede oponerse. Un hijo solo no puede contra ella.
+064 [CU] 6s | FRENTE: Valeria | VALERIA: O sea que no me compró. Me contrató de abogada.
+065 [2S] 8s | FRENTE: Aurelio, sonriendo | COSTAS: Valeria (perfil) | AURELIO: De abogada, de esposa y de testigo. Y sin sueldo, que es lo peor.
+066 [MS+DO] 6s | Aurelio se acomoda en un sillón; Valeria se sienta en otro, junto a la ventana. Cada uno en su lugar. Sin fala.
+
+CAPÍTULO 6 — Café de olla  [ComedorHacienda, mañana]
+067 [GER34] 6s | FRENTE: Aurelio | COSTAS: Valeria | AURELIO: Café de olla, pan dulce y una esposa enojada. Buen comienzo.
+068 [OTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: No estoy enojada. Estoy haciendo una lista de sospechosos.
+069 [CU] 6s | FRENTE: Aurelio | AURELIO: ¿Y quién va primero en esa lista tuya?
+070 [SOLO] 6s | FRENTE: Valeria | VALERIA: Su hijo. Luego su abogado. Luego el señor que le sirve el café.
+071 [2S] 6s | FRENTE: Aurelio, riendo | COSTAS: Valeria | AURELIO: Ese señor soy yo. Me sirvo solo desde que murió mi esposa.
+072 [REA] 4s | Valeria baja la mirada, se le pasa el enojo.
+073 [CUOTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Cómo se llamaba su esposa, don Aurelio?
+074 [CU] 6s | FRENTE: Aurelio | AURELIO: Elena. Treinta años juntos. Ella sí sabía de dónde salía cada firma.
+075 [ACAO] 6s | Valeria abre la carpeta sobre la mesa y busca la firma con el dedo. Sin fala.
+076 [CU] 8s | FRENTE: Valeria | VALERIA: Esta firma tiene una rayita al final. Así firmé solo una vez en mi vida.
+077 [OTS] 6s | FRENTE: Aurelio | COSTAS: Valeria | AURELIO: ¿Y dónde fue esa única vez, Valeria?
+078 [CU+DI] 8s | FRENTE: Valeria | VALERIA: En la solicitud de beca, hace un año. Me ayudó a llenarla Rodrigo.
+079 [REA] 4s | Aurelio deja la taza despacio.
+
+CAPÍTULO 7 — La oreja de Rodrigo  [NotariaInt / NotariaExt, mañana]
+080 [AER] 4s | Fachada colonial de la notaría en Guadalajara. Sin fala.
+081 [GER34] 8s | FRENTE: Lupe, sentada en la sala de espera | COSTAS: Valeria | LUPE: Si ese muchacho miente, se va a tocar la oreja. Desde niño.
+082 [OTS] 6s | FRENTE: Valeria | COSTAS: Lupe | VALERIA: Abuela, solo vengo a preguntar. Sin acusar a nadie.
+083 [GER34] 6s | FRENTE: Rodrigo, saliendo de una oficina | COSTAS: Valeria | RODRIGO: ¡Valeria! ¿Ya casada con el millonario y vienes a verme?
+084 [OTS] 6s | FRENTE: Valeria | COSTAS: Rodrigo | VALERIA: La beca de hace un año. ¿Dónde quedó la hoja que firmé?
+085 [SOLO] 8s | FRENTE: Rodrigo, se toca la oreja | RODRIGO: La mandé a la universidad. Ni me acuerdo, eran cientos de papeles.
+086 [REA] 4s | Lupe mira la mano de Rodrigo en la oreja.
+087 [CU] 4s | FRENTE: Valeria | VALERIA: La universidad dice que nunca le llegó.
+088 [CUOTS] 6s | FRENTE: Rodrigo | COSTAS: Valeria | RODRIGO: Pues se perdió. Así es la burocracia. ¿Algo más, señora Salcedo?
+089 [TRIO] 6s | FRENTE: Lupe | COSTAS: Rodrigo (primer plano), Valeria | LUPE: Sí. ¿De quién es la camioneta nueva de allá afuera? Está bonita.
+090 [CU] 4s | FRENTE: Rodrigo, se toca la oreja otra vez | RODRIGO: Es prestada. De un amigo.
+091 [GER34] 6s | NotariaExt. FRENTE: Lupe, caminando | COSTAS: Valeria | LUPE: Dos veces la oreja, mija. Ese muchacho se vendió.
+092 [CU] 6s | FRENTE: Valeria | VALERIA: Y yo lo defendí delante de todos. En mi propia boda.
+
+CAPÍTULO 8 — Siete años tarda el agave  [CampoAgave, tarde]
+093 [AER] 4s | Campo de agave azul hasta los cerros, luz dorada. Sin fala.
+094 [ACAO] 6s | Aurelio y Valeria caminan entre los surcos de agave. Sin fala.
+095 [2S] 8s | FRENTE: Aurelio | COSTAS: Valeria (perfil) | AURELIO: Un agave tarda siete años en estar listo. Mi padre decía: igual que un hombre.
+096 [OTS] 4s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Y usted cuántos años tardó?
+097 [CU] 4s | FRENTE: Aurelio | AURELIO: Sesenta y nueve. Y todavía me falta.
+098 [SOLO] 8s | FRENTE: Valeria | VALERIA: Ya sé quién tomó mi firma. Fue Rodrigo. Pero no tengo cómo probarlo.
+099 [OTS] 6s | FRENTE: Aurelio | COSTAS: Valeria | AURELIO: El que miente se cansa. Hay que darle tiempo, como al agave.
+100 [CU] 4s | FRENTE: Valeria | VALERIA: No hay tiempo. El lunes es la audiencia.
+101 [CUOTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Y su medicina del corazón? Vi la caja sin abrir.
+102 [HIGH] 6s | FRENTE: Aurelio | AURELIO: La dejé. Sabe horrible, y nadie me la recordaba.
+103 [CU] 6s | FRENTE: Valeria | VALERIA: Pues ahora tiene esposa. Una pastilla en el desayuno, o le cobro.
+104 [REA] 4s | Aurelio sonríe por primera vez de verdad.
+
+CAPÍTULO 9 — Detrás del cristal  [OficinaDestileria, noche]
+105 [AER] 4s | Destilería de piedra con luces cálidas, noche. Sin fala.
+106 [ACAO] 4s | Valeria camina por un pasillo y ve luz detrás de una puerta de cristal. Sin fala.
+107 [OTS] 6s | FRENTE: Iván | COSTAS: Rodrigo | IVÁN: ¿Fue a la notaría? ¿Y qué le dijiste?
+108 [OTS] 6s | FRENTE: Rodrigo | COSTAS: Iván | RODRIGO: Que la beca se perdió. Pero la abuela vio la camioneta.
+109 [SOLO] 6s | FRENTE: Iván | IVÁN: Te dije que no la sacaras hasta después del lunes.
+110 [CU] 6s | FRENTE: Rodrigo | RODRIGO: ¿Y si Valeria habla con el juez? Ahora es la esposa.
+111 [LOW] 8s | FRENTE: Iván | IVÁN: Ningún juez le cree a una mesera de veintiuno casada con un viejo enfermo.
+112 [REA] 4s | Valeria, detrás del cristal, se tapa la boca.
+113 [CU+DI] 6s | FRENTE: Iván | IVÁN: El lunes mi padre queda incapaz, y ese matrimonio no vale nada.
+114 [CU] 6s | FRENTE: Rodrigo | RODRIGO: Yo solo quería la camioneta, Iván. No quiero problemas.
+115 [GER34] 4s | FRENTE: Iván, volteando hacia la puerta | Valeria tropieza con una caja de cartón. IVÁN: ¿Quién anda ahí?
+
+CAPÍTULO 10 — Las firmas se pierden  [CamionetaInt, noche; Valeria maneja]
+116 [CAR-EXT] 4s | La camioneta blanca baja por un camino entre agaves, faros encendidos. Sin fala.
+117 [CAR-P] 4s | FRENTE: Aurelio (pasajero) | AURELIO: Te vio. Ya sabe que lo sabes.
+118 [CAR-M] 6s | FRENTE: Valeria (al volante) | VALERIA: Que lo sepa. Ya me cansé de que todos decidan por mí.
+119 [CAR-P] 8s | FRENTE: Aurelio | AURELIO: En algo tiene razón Iván. El juez no le va a creer a una muchacha.
+120 [CAR-M] 6s | FRENTE: Valeria | VALERIA: Entonces que le crea a Rodrigo. Él va a confesar.
+121 [CAR-T] 4s | Los dos de espaldas, el camino oscuro por el parabrisas. Sin fala.
+122 [CAR-P] 4s | FRENTE: Aurelio | AURELIO: ¿Y cómo lo vas a convencer?
+123 [CAR-M] 6s | FRENTE: Valeria | VALERIA: Con lo único que le duele. A su mamá nunca le ha podido mentir.
+124 [CAR-P] 8s | FRENTE: Aurelio | AURELIO: Valeria, si esto sale mal, te devuelvo tu libertad. Te lo firmo.
+125 [CAR-M] 6s | FRENTE: Valeria | VALERIA: No me firme nada. En esta familia las firmas se pierden.
+126 [REA] 4s | Aurelio se ríe en silencio mirando el camino.
+
+CAPÍTULO 11 — Mejor sin trabajo que sin vergüenza  [PatioLupe, sábado, mañana]
+127 [GER34] 8s | FRENTE: Lupe | COSTAS: Rodrigo, entrando | LUPE: Siéntate, Rodrigo. Tu mamá viene en camino. Le hablé yo.
+128 [OTS] 6s | FRENTE: Rodrigo | COSTAS: Lupe | RODRIGO: A mi mamá no la meta en esto, doña Lupe. Por favor.
+129 [CU] 6s | FRENTE: Lupe | LUPE: Tú la metiste el día que le quitaste la casa a su comadre.
+130 [OTS] 6s | FRENTE: Valeria | COSTAS: Rodrigo | VALERIA: En esta mesa hiciste la tarea conmigo diez años.
+131 [HIGH] 8s | FRENTE: Rodrigo | RODRIGO: Iván me dijo que nadie iba a perder. Que les daría otra casa.
+132 [CU] 4s | FRENTE: Valeria | VALERIA: ¿Y le creíste? ¿Con mi firma copiada?
+133 [SOLO] 8s | FRENTE: Rodrigo | RODRIGO: Guardé la hoja original de la beca. La firma la calcaron de ahí.
+134 [ACAO] 4s | Rodrigo saca un sobre de su mochila y lo pone sobre la mesa. Sin fala.
+135 [CUOTS] 6s | FRENTE: Valeria | COSTAS: Rodrigo | VALERIA: Entonces el lunes lo dices tú. Delante del juez.
+136 [CU] 4s | FRENTE: Rodrigo | RODRIGO: Me van a correr de la notaría.
+137 [MCU] 6s | FRENTE: Lupe | LUPE: Mejor sin trabajo que sin vergüenza, mijo. Eso no se recupera.
+138 [REA] 4s | Rodrigo asiente, vencido.
+
+CAPÍTULO 12 — En sus cinco sentidos  [PasilloJuzgado, lunes, mañana]
+139 [AER] 4s | Fachada del juzgado, escalinata de cantera. Sin fala.
+140 [GER34] 6s | FRENTE: Iván | COSTAS: Aurelio y Valeria, llegando | IVÁN: Llegaste con tu esposa. Qué tierno. El juez te espera, papá.
+141 [OTS] 6s | FRENTE: Aurelio | COSTAS: Iván | AURELIO: Y yo te espero a ti, hijo. Desde hace un año.
+142 [CU] 6s | FRENTE: Iván | IVÁN: ¿De qué estás hablando, papá? No te entiendo.
+143 [TRIO] 6s | FRENTE: Rodrigo, llegando con el sobre | COSTAS: Iván (primer plano), Valeria | RODRIGO: Iván, ya entregué la hoja original. El juez la tiene.
+144 [REA] 4s | Iván se queda inmóvil.
+145 [LOW] 8s | FRENTE: Valeria | VALERIA: La casa de mi abuela no se vendió. Y mi esposo sabe muy bien lo que firma.
+146 [OTS] 6s | FRENTE: Iván | COSTAS: Aurelio | IVÁN: Papá, yo solo quería que la empresa creciera.
+147 [CU+DI] 6s | FRENTE: Aurelio | AURELIO: La empresa crece con agave, Iván. No con firmas ajenas.
+148 [2S] 8s | FRENTE: Aurelio | COSTAS: Iván | AURELIO: Ya no eres director. Y le vas a pagar a doña Lupe cada día de miedo.
+149 [MS+DO] 6s | Iván se queda solo en el pasillo mientras los demás entran a la sala. Sin fala.
+
+CAPÍTULO 13 — Ahora porque quiero  [SalitaSuite, noche, una semana después]
+150 [GER34] 8s | FRENTE: Aurelio, con una carpeta | COSTAS: Valeria | AURELIO: Esta es la anulación. Ya no me debes nada. Ya eres libre.
+151 [OTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: ¿Y la pastilla del desayuno? ¿Quién se la va a recordar?
+152 [CU] 6s | FRENTE: Aurelio | AURELIO: Me pongo una alarma. Los viejos también aprendemos.
+153 [SOLO] 8s | FRENTE: Valeria | VALERIA: Usted me dijo por qué se casó conmigo. Ahora dígame por qué me suelta.
+154 [CU+DI] 8s | FRENTE: Aurelio | AURELIO: Porque me casé para salvarte. Y no quiero que te quedes por deber.
+155 [ACAO] 6s | Valeria se quita el anillo y lo deja sobre la anulación, igual que la primera noche. Sin fala.
+156 [CU] 4s | FRENTE: Valeria | VALERIA: La primera vez me lo puse por mi abuela.
+157 [ACAO] 4s | Valeria toma el anillo y se lo pone otra vez. Sin fala.
+158 [CUOTS] 6s | FRENTE: Valeria | COSTAS: Aurelio | VALERIA: Ahora me lo pongo porque quiero. Con una condición.
+159 [OTS] 6s | FRENTE: Aurelio | COSTAS: Valeria | AURELIO: ¿Y cuál es esa condición, Valeria?
+160 [MCU] 8s | FRENTE: Valeria | VALERIA: Desayuno a las ocho. Pastilla, café de olla, y usted me enseña el agave.
+161 [REA] 4s | Aurelio, emocionado, sin palabras.
+162 [2S] 4s | FRENTE: Aurelio | COSTAS: Valeria (perfil) | AURELIO: Siete años tarda el agave, Valeria.
+163 [CU] 6s | FRENTE: Valeria | VALERIA: Pues entonces empecemos hoy mismo, don Aurelio.
+164 [GER34] 8s | PatioLupe, recién pintado, mañana. FRENTE: Lupe | LUPE: Mi casa, mi gallina y mi nieta casada con un señor que sí sabe firmar.
+
+======================================================================
+CHECKLIST (roteiro-seguro-novela)
+1. Título e thumb neutros ainda vendem? Sim: o mistério é a aliança e o papel, não o quarto.
+2. Contexto em cada evento? Despejo, assinatura, interdição: todos explicados (causa e consequência).
+3. Cena mais grave? A noite de núpcias, que é uma conversa de pé numa salinha, com a porta aberta.
+4. Temas sensíveis? Doença do coração só citada (remédio retomado). Nada de abuso, violência ou vício.
+5. Frases apelativas? Nenhuma; não há narrador.
+6. Consequências até o fim? Casa devolvida; Iván fora da direção e pagando a Lupe; Rodrigo confessa e perde o emprego.
+7. Thumb: os dois vestidos (noiva e terno), a aliança sobre o papel; ela com aparência claramente adulta; nada de cama.

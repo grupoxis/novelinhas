@@ -1,0 +1,89 @@
+{
+ "base_url": "http://127.0.0.1:7812",
+ "project_id": 13,
+ "out": "roteiros/ROTEIRO_02_LA_VOZ_DEL_DESIERTO/referencias",
+ "altura_label": "Altura",
+ "chars": [
+  {
+   "tag": "Abril",
+   "label": "ABRIL",
+   "altura": "1,62 m",
+   "desc": "ordinary unknown 33-year-old adult woman from Yucatan, Mexico, unique everyday face, warm brown skin, light freckles on the nose, dark eyes, curly black chin-length bob slightly messy, small turquoise earrings; elegant and modest: long burnt-orange dress with long sleeves down to the ankles, open light-sand abaya over it, flat brown leather sandals"
+  },
+  {
+   "tag": "Nasser",
+   "label": "NASSER",
+   "altura": "1,76 m",
+   "desc": "ordinary unknown 71-year-old Saudi gentleman, unique everyday face not resembling any public figure, olive skin with deep kind wrinkles, round face, large nose, short white beard and white mustache, light-brown eyes; traditional Saudi dress: spotless long white thobe down to the ankles with closed collar, plain white ghutra headdress with a black agal cord, brown leather sandals; no jewelry"
+  },
+  {
+   "tag": "Tarik",
+   "label": "TARIK",
+   "altura": "1,82 m",
+   "desc": "ordinary unknown 52-year-old man, unique everyday face, long narrow face, black hair combed to the side with grey temples, thin black mustache, no beard, thin build; chocolate-brown suit, cream shirt, olive-green tie, dark brown shoes"
+  },
+  {
+   "tag": "Samira",
+   "label": "SAMIRA",
+   "altura": "1,60 m",
+   "desc": "ordinary unknown 48-year-old plump cheerful woman, unique everyday face, rosy round cheeks, thick eyebrows, lively black eyes; cream hijab neatly covering her hair, long teal-blue dress with long sleeves, plain white apron, black flat shoes"
+  },
+  {
+   "tag": "Nur",
+   "label": "NUR",
+   "altura": "1,70 m",
+   "desc": "ordinary unknown 38-year-old woman architect, unique everyday face, olive skin, straight long black hair with a few grey strands tied in a low loose knot, light-brown eyes; burgundy blazer, black turtleneck, black wide trousers, black ankle boots"
+  }
+ ],
+ "flash": [
+  {
+   "tag": "AbrilGala",
+   "label": "ABRIL (BODA)",
+   "altura": "1,62 m",
+   "base": "Abril",
+   "desc": "the same woman as in the reference image, same face, same freckles, same curly black bob, now wearing an elegant modest floor-length emerald-green kaftan with long sleeves, closed neckline and fine gold embroidery, gold sandals"
+  }
+ ],
+ "locs": [
+  {
+   "tag": "Biblioteca",
+   "desc": "luxurious private library of a wealthy family in a perfectly restored old Najdi palace in Saudi Arabia: smooth immaculate sand-colored plaster walls with small triangular niches, floor-to-ceiling carved dark wood bookshelves full of fine leather books without visible titles, large polished dark wooden desk with an elegant brass lamp and a leather chair, rich red silk rug, polished stone floor, tall carved wooden window, double carved wooden door with brass details; warm lamplight at night; clean, elegant; no bed"
+  },
+  {
+   "tag": "PatioPalacio",
+   "desc": "immaculate luxurious inner courtyard of a perfectly restored Najdi palace in Saudi Arabia in the morning: smooth sand-colored walls with white triangular crenellations, polished stone floor, large round fountain with running clear water and blue-and-white tiled rim, trimmed date palms and flowering plants in big pots, low carved wooden table with fine cushions in the shade; spotless, well kept, wealthy home"
+  },
+  {
+   "tag": "Majlis",
+   "desc": "traditional Saudi majlis reception hall: long low sofas with deep red and cream woven cushions along the walls, carved plaster walls, wooden ceiling beams, large patterned rug, low brass tables, light filtered through carved wooden screens"
+  },
+  {
+   "tag": "Dunas",
+   "desc": "vast golden sand dunes of the Saudi desert at sunset, soft wind ripples on the sand, orange and peach sky, no vehicles, no buildings"
+  },
+  {
+   "tag": "Zoco",
+   "desc": "traditional covered market lane in old Riyadh in the morning: stalls with pyramids of dates, baskets of spices, hanging brass lanterns, fabric awnings, earthen walls, no signs, no lettering"
+  },
+  {
+   "tag": "EstudioAbril",
+   "desc": "elegant cozy private study of a wealthy restored Najdi palace: smooth sand-colored plaster walls, polished small wooden desk with a warm brass lamp and an old portable cassette recorder, one comfortable cream armchair, fine woven wall textile, polished stone floor with a soft rug, arched window with clean carved wooden shutters overlooking date palms at blue dusk; spotless and well kept; no bed"
+  },
+  {
+   "tag": "PisoMadrid",
+   "desc": "bright modern architect's home studio in a top-floor apartment in Madrid at dusk: large drawing table with house sketches without text, small cardboard house models, white walls, big window over old tiled rooftops"
+  },
+  {
+   "tag": "ClinicaRiad",
+   "desc": "elegant private consultation room of a modern eye clinic in Riyadh: light wood, beige armchairs, large window with sheer white curtains and palm trees outside, a green plant, no medical machines in view, no posters, no lettering"
+  },
+  {
+   "tag": "Jaima",
+   "desc": "interior of a large traditional Bedouin tent in the Saudi desert at night: black and red woven fabric walls, rugs, low cushions, hanging brass lanterns with warm light, a low brass table with a coffee pot, open entrance showing the dark desert"
+  },
+  {
+   "tag": "CabinaCeiba",
+   "desc": "small old community radio booth in Merida, Yucatan, Mexico at night: wooden desk with a big vintage studio microphone and headphones, simple old mixing console, turquoise painted walls, cork panels, warm desk lamp, wooden door, window with a huge ceiba tree outside, no lettering"
+  }
+ ]
+}

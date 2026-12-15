@@ -1,0 +1,95 @@
+REGISTRO ANTI-REPETIÇÃO — 01 EUA NOVELA CHUBBY
+(consultar SEMPRE antes de escrever um roteiro novo; atualizar ao terminar cada roteiro)
+
+REGRAS FIXAS DO CANAL (valem para todo roteiro)
+- Idioma das falas: inglês americano. Época atual. Máx. 20 min. Máx. 5 personagens com ficha.
+- ZERO humilhação: ninguém ridiculariza, cochicha, olha torto ou zomba do corpo/condição da protagonista. Nem sugerida.
+  O conflito vem de dentro (solidão, dúvida, luto), de um cancelamento sem maldade ou de um imprevisto (neve, voo, trabalho).
+- Corpo da protagonista nunca é piada, nunca há "transformação"; ela é escolhida como é.
+- Sem sangue, arma, violência, abuso, vício, suicídio, criança em risco. Perdas já aconteceram e só são lembradas.
+- Contexto -> causa -> evento -> consequência. Título/thumbnail focam no dilema humano, sem ato chocante.
+- Cada roteiro (desde o 02, padrão "Amor de Cristal"): SEM narrador, falas de 6-16 palavras (6 s; 8 s só p/ 12-20), 1 falante por clipe,
+  clipes de REAÇÃO de 4 s para cortar as falas, frase do título no 1º segundo, nunca o mesmo setup de câmera seguido (catálogo na skill).
+
+======================================================================
+1. ABERTURAS JÁ USADAS (primeiras palavras da 1ª fala)
+ 01 | SIT WITH ME | "Josie, this is my mother's cake. She has been gone three years." | gancho flash-forward 28 s: abre no mistério do bolo (pergunta aberta, sem resposta) + frase do título, depois "3 horas antes"
+ 02 | RIDE WITH ME | "Every flight is canceled, and I just got the last car in Chicago." | proposta direta no balcão de aluguel de carros, frase do título no 1º segundo, 3 perguntas abertas (mesma cidade? dívida de 28 anos? brinquedo?)
+Tipos de abertura AINDA NÃO usados: telefonema de madrugada · carta lida em off · chegada de estranho na porta ·
+ elevador parado · pergunta de criança (sem risco) · mensagem de voz esquecida · objeto achado numa mala · cena do fim já consumado.
+
+2. NOMES USADOS (proibido reutilizar)
+ 01 | Personagens: Josie Marsh, Daniel Hale, Walt, Linda, Mark (só citado), Rose Marsh (avó, só foto/lembrança), Evelyn Hale (mãe, só foto/lembrança)
+    | Lugares: restaurante Aldine, cidade grande americana sem nome, Vermont (só citado)
+    | Empresas/marcas: empresa de logística de Daniel (sem nome), buffet/catering de Josie (sem nome)
+ 02 | Personagens: Hazel Quinn, Owen Ashford, Gus Quinn, Marlene, Rita (+ avó e mãe do Owen só citadas)
+    | Lugares: Chicago (aeroporto sem nome), Harlow Creek (Michigan, fictícia), County Road 12, lanchonete da Marlene, gate twelve, Arizona (só citado)
+    | Empresas/marcas: rede de hotéis do Owen (sem nome), limpa-neve nº 7 do condado
+ Sobrenomes usados: Marsh, Hale, Quinn, Ashford.
+
+3. MECANISMOS / REVIRAVOLTAS USADOS
+ 01 | Solidão compartilhada na Véspera de Natal -> convite à mesa -> o bolo revela que a avó dela e a mãe dele já se conheciam
+    | Reviravoltas: a receita de cranberry-nozes-laranja-gengibre; o cartão de receita guardado 30 anos; "a mulher que perguntou o nome";
+    |   a cadeira vazia posta; Walt conhecia Rose (entregava bolos na porta dos fundos, recusava a mesa "ano que vem");
+    |   irmã que cancelou volta por remorso; epílogo com as duas fotos na mesa 1.
+ 02 | Road trip na nevasca -> o CEO é o menino que o pai dela salvou em 1998 -> público e Owen sabem na metade, ela só no fim
+    | Reviravoltas: a frase do pai = frase do Owen; Marlene confirma e guarda segredo ("onions"); estrada fechada às 23h31;
+    |   o pai chega com o limpa-neve nº 7 e repete a frase; o brinquedo do painel; pinheiro aceso à meia-noite; convite invertido.
+
+4. OBJETOS-ASSINATURA JÁ USADOS (não repetir como objeto central)
+ lata vermelha de bolo · caderno de receitas da avó (letra "R.") · cartão de receita desbotado na carteira · cadeira vazia posta para dois ·
+ foto da mãe no bolso do casaco · mesa 1 junto à janela · casaco vermelho-cranberry · neve/nevasca fechando a cidade.
+ 02: limpa-neve de brinquedo laranja · limpa-neve nº 7 de verdade · pinheiro da varanda aceso à meia-noite · chocolate com dois marshmallows ·
+ foto da placa do SUV · barreira com luzes âmbar · SUV preto · contagem de "sorry".
+ PRÓXIMO: sair de neve, Natal em casa/varanda e ligação via geração anterior (pais/avós) — já usados 2x.
+
+5. FRASES-ASSINATURA JÁ USADAS
+ "Table for one, please." (cena 3) · "Where did you get this recipe?" · "Sit with me. I hate eating alone." · "I always set a chair for someone." · "The lady who sat me down." ·
+ "Every table should have an empty chair for whoever might walk in." · "Quiet with someone is better." · "Next year." (Rose para Walt)
+ 02: "Ride with me. I hate driving alone." · "Retired, not rusted." · "Five sorries since we met." · "There are no onions in apple pie." ·
+ "The room is better with you in it." · "Give it to the next person you drive home." · "Then you got in my car." · "You didn't say sorry. Not once."
+
+6. ESTRUTURAS JÁ USADAS
+ 01 | Gancho flash-forward (~1 min) -> 3 atos, 14 cenas, 136 clipes (15:00) -> revelação no meio (cena 8) -> consequência na porta de casa -> manhã seguinte -> epílogo de 1 ano -> CTA
+ Para o próximo, VARIAR pelo menos 3: sem flash-forward · revelação no fim · ligação entre os dois via objeto diferente · cenário externo (aeroporto, estrada) ·
+ par que não se conhecia vs. par que se reencontra · epílogo diferente · outro tipo de "convite".
+ 02 | Sem flash-forward e sem narrador -> 7 cenas, 176 clipes (17:16) -> segredo descoberto na metade pelo público -> revelação no fim, na estrada,
+    | pelo próprio pai -> meia-noite na varanda -> coda 2 dias depois com o convite invertido -> CTA em tela final.
+
+7. GANCHOS DE FINAL DE CENA JÁ USADOS
+ mensagem cancelando o jantar · "alguém se levantou do outro lado" · "a letra do cartão era a mesma do caderno" · "a porta dela ainda tinha alguém esperando" ·
+ "table one will be waiting".
+ 02: "that little plow is the debt" · "plow number seven" (público sabe antes dela) · Marlene chorando ("onions") · luzes âmbar na neve.
+ NÃO repetir: revelação por receita/cartão; frase do herói = frase do pai/avó; "ano que vem" como promessa; irmã aparecendo na porta.
+
+8. CHECKLIST DE PRÉ-ESCRITA
+ [ ] Primeiras palavras diferentes?
+ [ ] Nomes, cidades, empresas novos?
+ [ ] Objeto central novo?
+ [ ] Reviravolta principal nova (não é receita/cartão/foto)?
+ [ ] Ganchos de cena novos?
+ [ ] Frases-assinatura novas?
+ [ ] Estrutura diferente em pelo menos 3 elementos?
+ [ ] Zero humilhação (nem cochicho, nem olhar, nem piada com o corpo)?
+ [ ] Curadoria de furos feita (cronologia, relações, setups/payoffs)?
+ [ ] Este registro foi atualizado?
+
+======================================================================
+REGISTRO POR ROTEIRO
+
+ROTEIRO Nº 01 — SIT WITH ME (Chubby Girl's Christmas Dinner Canceled)
+ Arquivo: roteiros/ROTEIRO_01_CHUBBY_CHRISTMAS/ROTEIRO_01_SIT_WITH_ME.md
+ Resumo: Véspera de Natal. Josie (32, plus-size, confeiteira) tem o jantar em família cancelado e vai sozinha ao restaurante Aldine,
+ que a avó Rose sonhava conhecer. Daniel (42, CEO viúvo de mãe, janta sozinho há 3 anos) a convida: "Sit with me. I hate eating alone."
+ O bolo dela é a receita que Rose escreveu uma vez para Evelyn, mãe de Daniel, a única que lhe perguntou o nome. Linda, a irmã, volta
+ arrependida. Manhã de Natal no café; epílogo um ano depois, na mesa 1 do Aldine.
+ Tema emocional: ninguém deve sentar sozinho; cuidado entre gerações.
+
+ROTEIRO Nº 02 — RIDE WITH ME (Chubby Girl's Christmas Flight Canceled)
+ Arquivo: roteiros/ROTEIRO_02_RIDE_WITH_ME/ROTEIRO_02_RIDE_WITH_ME.md (curadoria em 00c_curadoria.md)
+ Resumo: Véspera de Natal, todos os voos cancelados em Chicago. Hazel (31, plus-size, 150 kg, professora de música, pede desculpa por tudo)
+ precisa chegar a Harlow Creek antes da meia-noite, quando o pai Gus acende o pinheiro. Owen (40, CEO de hotéis, sozinho) pega o último carro:
+ "Ride with me. I hate driving alone." Na estrada, ela conta a história favorita do pai: o menino que ele salvou na nevasca de 1998, que é o Owen.
+ Marlene, da lanchonete, confirma e guarda segredo. A estrada fecha às 23h31; Gus chega com o limpa-neve nº 7 e repete a frase. Revelação,
+ pinheiro aceso à meia-noite, e Hazel convida Owen para a volta sem pedir desculpa.
+ Tema emocional: o bem que a gente faz volta pela estrada; parar de pedir desculpa por existir.

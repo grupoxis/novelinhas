@@ -1,0 +1,29 @@
+# NOVELAS ESPANHOL — regras para o Claude
+
+Canal de novelinhas dramatizadas em espanhol do México. Variáveis em `canal.json`. Conversa com o usuário em PT-BR; falas e título em espanhol do México.
+
+## Antes de escrever ou gerar
+1. skill `roteiro-seguro-novela`
+2. skill `enquadramento-low-priority`
+3. `roteiros/REGISTRO_ANTI_REPETICAO.txt`
+
+## Geração (Dark Planner)
+- Vídeo SOMENTE Low Priority (`quality:"relaxed"`). Fichas e cenários: Nano Banana 3. Cenas: Nano Banana 2.
+- Chave do Dark Planner fora do repositório; nunca mostrar.
+
+## Trilha sonora (Flow Music)
+- Usar só as 3 contas que o usuário habilitou (30 créditos cada; pode gastar todos). **NUNCA usar a conta 4.**
+- A API com chave não mostra nem deixa escolher a conta: só enviar música se o Flow Music da conta 4 estiver desligado no painel.
+- Trilha instrumental, bem sutil, por baixo das falas, coerente com a cena. Os vídeos saem sem música ("NO music") e a trilha entra na montagem.
+
+## Ritmo de trabalho
+- Com a história aprovada, gerar tudo em sequência (imagens, conferência, vídeos, conferência) sem parar para pedir confirmação.
+
+## Final de toda novelinha (padrão)
+- Vídeos prontos e falas conferidas → usar a skill `capcut-novela` sem esperar pedido: monta o projeto com os clipes em ordem e abre no CapCut para o usuário editar. Nunca fechar o CapCut à força.
+
+## Cenas (padrão aprovado pelo usuário)
+- Sempre usar a skill `cenas-novelinha` no roteiro clipe a clipe, nos prompts e na conferência. É o enquadramento do vídeo La noche de bodas.
+
+## Nunca repetir história (ordem do usuário)
+- Antes de qualquer roteiro, ler `C:/Users/italo/.claude-conta-2/skills/cenas-novelinha/HISTORIAS_JA_USADAS.md`. Nunca, em hipótese alguma, repetir nomes, segredo, vilão, desfecho, objetos ou frases, nem de outro canal. Registrar lá cada história nova.

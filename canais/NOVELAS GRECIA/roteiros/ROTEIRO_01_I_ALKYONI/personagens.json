@@ -1,0 +1,103 @@
+{
+ "base_url": "http://127.0.0.1:7812",
+ "project_id": 14,
+ "out": "roteiros/ROTEIRO_01_I_ALKYONI/referencias",
+ "altura_label": "Altura",
+ "chars": [
+  {
+   "tag": "Danai",
+   "label": "DANAI",
+   "altura": "1,68 m",
+   "desc": "ordinary unknown 21-year-old adult Greek woman, clearly an adult in her early twenties, fresh youthful natural face, unique everyday features, long wavy copper-brown hair worn loose, grey-green eyes, light tan, a few freckles, athletic build; sky-blue linen shirt with long sleeves buttoned up, high-waist white wide-leg trousers, tan leather sandals"
+  },
+  {
+   "tag": "Leonidas",
+   "label": "LEONIDAS",
+   "altura": "1,78 m",
+   "desc": "ordinary unknown 71-year-old Greek businessman, unique everyday face not resembling any public figure, bald on top with short white hair on the sides, thick white mustache, no beard, round tortoiseshell glasses, tanned wrinkled skin, strong nose; navy double-breasted blazer with gold buttons, cream open-collar shirt, white trousers, brown loafers"
+  },
+  {
+   "tag": "Myrto",
+   "label": "MYRTO",
+   "altura": "1,70 m",
+   "desc": "ordinary unknown 58-year-old elegant slim Greek woman, unique everyday face, short silver-blonde bob, sharp cheekbones, dark eyes, discreet make-up; crimson-red trouser suit, white silk blouse, big amber bead necklace, black heels"
+  },
+  {
+   "tag": "Petros",
+   "label": "PETROS",
+   "altura": "1,83 m",
+   "desc": "ordinary unknown 29-year-old Greek man, unique everyday face, dark curly hair, full dark beard, tired brown eyes, strong build; grey mechanic coverall with rolled sleeves and light oil stains, black work boots"
+  },
+  {
+   "tag": "Babis",
+   "label": "BABIS",
+   "altura": "1,67 m",
+   "desc": "ordinary unknown 60-year-old stocky Greek fisherman, unique everyday face, sunburnt round face, grey stubble, bushy eyebrows, laughing eyes, old straw hat; yellow-and-white checkered shirt, blue suspenders, beige trousers rolled at the ankles, blue canvas shoes"
+  }
+ ],
+ "flash": [
+  {
+   "tag": "DanaiNyfi",
+   "label": "DANAI (GAMOS)",
+   "altura": "1,68 m",
+   "base": "Danai",
+   "desc": "the same 21-year-old adult woman as in the reference image, same face, same long wavy copper-brown hair, now with a thin gold olive-leaf headband, wearing a modest elegant floor-length pleated white wedding dress in ancient Greek style with long sleeves, high closed neckline and a gold belt, flat gold sandals"
+  },
+  {
+   "tag": "DanaiDytria",
+   "label": "DANAI (DYTRIA)",
+   "altura": "1,68 m",
+   "base": "Danai",
+   "desc": "the same 21-year-old adult woman as in the reference image, same face, copper-brown hair tied back in a braid, wearing a thick professional full-body black neoprene diving suit with yellow shoulder stripes, long sleeves, high neck, diving boots"
+  },
+  {
+   "tag": "DanaiStoli",
+   "label": "DANAI (STOLI)",
+   "altura": "1,68 m",
+   "base": "Danai",
+   "desc": "the same adult woman as in the reference image, same face, copper-brown hair in a neat low braid, wearing a white short-sleeve merchant navy officer shirt with plain black shoulder boards, navy trousers, black shoes"
+  }
+ ],
+ "locs": [
+  {
+   "tag": "Saloni",
+   "desc": "luxurious grand sitting room of a wealthy ship-owner's neoclassical villa on a Greek island at night: gleaming white marble floor, high ceiling with gilded details, crystal chandelier, elegant cream silk armchairs, polished marble low table, fine antique ship model, large oil painting of the sea without text, warm lamps, tall arched glass doors open to a terrace over the dark sea; immaculate and expensive; no bed"
+  },
+  {
+   "tag": "Synergeio",
+   "desc": "small boat-repair workshop by a Greek island harbor in the morning: whitewashed stone walls, wooden workbench, boat engine on a stand, hanging ropes and tools, big wooden doors open to the blue sea, no signs, no lettering"
+  },
+  {
+   "tag": "Taratsa",
+   "desc": "wide sunny terrace of a luxurious cliff villa on a Greek island: white balustrade, breakfast table with white tablecloth, fruit and coffee, pink bougainvillea, deep-blue Aegean sea and distant islands"
+  },
+  {
+   "tag": "Archeio",
+   "desc": "old archive room of a shipping company: tall grey metal shelves full of plain folders, rolled nautical charts, big wooden table with a green desk lamp, small high window with dusty light, no lettering"
+  },
+  {
+   "tag": "Limani",
+   "desc": "small picturesque fishing harbor on a Greek island in the morning: colorful wooden boats, yellow fishing nets on the stone quay, white houses with blue shutters behind, calm clear water, no signs, no lettering"
+  },
+  {
+   "tag": "Kaiki",
+   "desc": "view on the deck of a small traditional blue-and-white wooden Greek fishing boat out on the open Aegean sea at midday: wooden rail, coiled ropes, small wheelhouse, calm deep-blue sea all around, no land, no lettering"
+  },
+  {
+   "tag": "Symvoulio",
+   "desc": "modern elegant boardroom of a shipping company: very long dark wood table, black leather chairs, floor-to-ceiling windows overlooking a Greek port with white ferries, a model ship on a shelf, no lettering, no screens"
+  },
+  {
+   "tag": "Nafpigeio",
+   "desc": "shipyard on a Greek island in bright daylight: the huge white bow of a brand-new passenger ferry on the slipway decorated with long blue ribbons, small wooden platform in front, cranes, blue sea, no lettering on the ship"
+  },
+  {
+   "tag": "Dimarcheio",
+   "desc": "monumental wide marble staircase of a neoclassical town hall on a Greek island at golden hour, tall columns, palm trees, marble square, no signs, no flags, no lettering"
+  },
+  {
+   "tag": "Gefyra",
+   "desc": "navigation bridge of a modern passenger ferry: wide panoramic windows over bright blue sea, long control console with blurred unreadable screens, captain's chair, clean white and grey surfaces, no lettering"
+  }
+ ]
+}

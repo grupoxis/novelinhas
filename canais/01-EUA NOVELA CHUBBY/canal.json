@@ -1,0 +1,55 @@
+{
+ "slug": "01-eua-novela-chubby",
+ "idioma_publico": "inglês americano (en-US)",
+ "idioma_pesquisa_referencia": "inglês",
+ "pais_mercado": "EUA",
+ "tema_nicho": "romance dramático de acolhimento e redenção: CEO milionário solitário + mulher plus-size (chubby) invisível ou rejeitada; ele a enxerga e a escolhe",
+ "subtema": "festas de fim de ano (Natal, Véspera, Réveillon); solidão como gatilho: ceia cancelada, presente sozinha, tempestade de neve, aeroporto",
+ "epoca": "atual",
+ "cenarios_tipicos": [
+  "restaurante elegante em dia de nevasca",
+  "apartamento pequeno decorado para o Natal",
+  "rua nevada de cidade grande",
+  "escritório/cobertura do CEO",
+  "aeroporto"
+ ],
+ "duracao_alvo_min": 18,
+ "duracao_max_min": 20,
+ "canal_novo": true,
+ "canal_link": "",
+ "protagonista": "rosto novo por IA",
+ "gancho": "clipes normais do Dark Planner (Low Priority)",
+ "modelo_video": "relaxed",
+ "titulo_a": "Chubby Girl's Christmas Dinner Canceled — Millionaire CEO Said, \"Sit With Me. I Hate Eating Alone\"",
+ "vozes": {
+  "Josie": "leda",
+  "Daniel": "orus",
+  "Walt": "algieba",
+  "Linda": "sulafat"
+ },
+ "trilha": {
+  "plataforma": "Flow Music",
+  "instrumentos": [
+   "piano suave",
+   "cordas leves",
+   "sinos discretos",
+   "violão acústico"
+  ],
+  "clima_base": "natalino íntimo, acolhedor, melancolia que vira esperança"
+ },
+ "paleta_visual": "luz quente dourada interna contra azul frio de neve lá fora; vermelho e verde do Natal só em detalhes",
+ "regras_extra": [
+  "ZERO humilhação: nenhum personagem ridiculariza, cochicha ou olha torto para a protagonista; nem sugerido. O conflito vem de solidão, luto, dúvida própria ou imprevisto",
+  "protagonista plus-size retratada com dignidade; corpo nunca é piada; sem 'transformação'",
+  "todas as regras de roteiro-seguro-novela valem: contexto → causa → evento → consequência; título/thumbnail focam no dilema humano",
+  "consultar roteiros/REGISTRO_ANTI_REPETICAO.txt antes de todo roteiro"
+ ],
+ "palavras_proibidas_extra": [
+  "fat",
+  "obese",
+  "ugly",
+  "disgusting",
+  "pig"
+ ],
+ "max_personagens": 5
+}

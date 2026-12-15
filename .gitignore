@@ -3,3 +3,9 @@ _rev_*.jpg
 *.mp4
 __pycache__/
 .env
+
+dp_key
+*.mp3
+*.wav
+canais/**/*.jpg
+canais/**/*.png

@@ -1,0 +1,4 @@
+STATUS — 15/12/2026
+Roteiro 01 "Η Αλκυόνη" (Dark Planner projeto 14, pacote 16): 162 cenas em cenas.txt; fichas e cenários prontos.
+Imagens: python ferramentas/novela.py roteiros/ROTEIRO_01_I_ALKYONI img_um (uma por vez, enquanto os vídeos do espanhol 02 rodam).
+Depois: conferir imagens → vid_auto (SÓ depois do espanhol 02) → conferir falas e imagem → capcut-novela (GR01_ALKYONI) → título, descrição, thumbs.

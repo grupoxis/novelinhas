@@ -1,0 +1,19 @@
+{
+ "slug": "novelas-espanhol",
+ "idioma_publico": "espanhol do México (es-MX)",
+ "pais_mercado": "México",
+ "tema_nicho": "romance dramático com segredo de família e herança",
+ "epoca": "atual",
+ "duracao_max_min": 20,
+ "modelo_video": "relaxed",
+ "max_personagens": 5,
+ "titulo_a": "Ella tenía 21, él era un millonario de 69 años — El secreto de la noche de bodas...",
+ "regras_extra": [
+  "personagens sempre adultos; a jovem de 21 anos deve parecer claramente adulta nas fichas",
+  "nenhuma cena, diálogo ou thumbnail de teor sexual: sem cama, camisola ou toque sugestivo",
+  "sem coação: ela sempre pode sair do quarto; nunca há ameaça",
+  "nunca sugerir parentesco entre o casal, nem que ele a observava desde criança",
+  "seguir roteiro-seguro-novela e enquadramento-low-priority",
+  "consultar roteiros/REGISTRO_ANTI_REPETICAO.txt antes de todo roteiro"
+ ]
+}
