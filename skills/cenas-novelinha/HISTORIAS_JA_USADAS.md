@@ -71,3 +71,10 @@ Detalhes por canal: `roteiros/REGISTRO_ANTI_REPETICAO.txt`.
 - **Desfecho:** ele assume a culpa em público, a irmã renuncia, o irmão dela vira engenheiro-chefe; divórcio amigável em 40 dias; ela vira oficial do navio novo e ele viaja como passageiro comum
 - **Papéis e objetos:** pescador cômico, irmão injustiçado; caixa de madeira com uma ação, diário de máquinas, carta náutica, cortina fechada, fita azul
 - **Frases:** "Este navio só sai quando o engenheiro disser" · "Dois anos no sal e a verdade não enferrujou" · "Vejo a vista inteira pela primeira vez" · "Puxei a cortina"
+
+## Reels ESP — Série "Dígame su precio" (capítulos 1 a 5 escritos em 16/12/2026; série continua)
+- **Personagens:** Jimena Lazcano, Emiliano Orozco (usa o sobrenome falso "Cruz"), Sebastián Ibarra, Regina de Lazcano, don Jacinto Lazcano, Hernán Ibarra, Meche (Mercedes), doña Amparo, Renata Orozco, don Anselmo Pineda, Padre da igreja
+- **Lugares:** Cholula e Atlixco (Puebla), hacienda Lazcano, aeroporto, patio da família Orozco, Cantera Azul (empresa fantasma)
+- **Segredo:** a segunda folha de um contrato de 14 anos atrás foi falsificada com a assinatura de Ramiro Orozco; o original está com o notário Hernán Ibarra; Regina foi testemunha e recebeu sociedade na Cantera Azul para calar
+- **Objetos:** bolsa de couro esquecida no táxi, carta lacrada "Familia Orozco" escrita por Jacinto e nunca enviada, livro de testemunhas do escrivão, recibo da clínica, traje do pai de Emiliano, vestido de noiva
+- **Frases:** "Todo el mundo tiene un precio, joven" · "Que su hija sepa que no le robé" · "Las familias no se casan, las personas sí" · "Mi padre guarda una carta con tu apellido" · "Si esta carta llega, busca el original en la notaría" · "Yo conozco uno, padre. Y trae la firma de los testigos"

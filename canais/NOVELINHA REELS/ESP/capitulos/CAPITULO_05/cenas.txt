@@ -1,0 +1,42 @@
+# 5 | El impedimento | Iglesia | MORNING, soft sunlight through stained glass, a flower-filled colonial church
+CU|Padre|Jimena|Si alguien conoce un impedimento para esta boda, que hable ahora o calle para siempre.|A priest in white vestments at the altar steps, solemn.
+REA|Jimena|||In the modest long-sleeve wedding dress and short veil beside Sebastián, she glances back toward the church door.
+CU|Emiliano|Padre|Yo conozco uno, padre. Y trae la firma de los testigos.|At the open church door in the charcoal suit holding an old leather book, voice firm.
+REA|Hernan|||In the first pew, his face turns to stone.
+SOLO@Hacienda|Regina|Jimena|Me dijeron que Ramiro ya había firmado en su casa. Yo solo firmé como testigo.|In the dark grand hall at night, a single lamp, the emerald suit, her hands trembling.
+CU|Jimena|Regina|¿Y por qué nunca preguntaste cuando Ramiro juró que no había firmado?|Holding the old book, tears in her eyes.
+CU|Regina|Jimena|Porque Hernán me hizo una oferta, hija. Y yo pensé que protegía esta casa.|Looking away, ashamed.
+CU|Jimena|Regina|Una oferta no se llama protección, mamá. Se llama silencio comprado.|Quiet and hurt.
+SOLO|Regina|Jimena|Si hablo, me hundo con él. Y contigo, y con tu padre.|Voice breaking.
+CU|Jimena|Regina|Entonces mañana hablas frente a todos. Una Lazcano no calla dos veces.|Firm.
+GER34@Despacho|Jacinto|Emiliano|Ibarra quiere quemar el contrato original el día de la boda. Eso necesito.|At his desk at night with Jimena and Emiliano standing in front of him.
+CU|Jacinto|Jimena|Hija, tendrás que caminar hasta el altar. Solo así traerá el papel original.|Looking at her with regret.
+CU|Emiliano|Jacinto|Señor, no voy a ver a Jimena caminar hacia él. Es demasiado.|Pained, looking away.
+CU|Jimena|Emiliano|Camino hasta que él saque el papel, Emiliano. Ni un paso más allá.|Taking one step toward him.
+CU|Jacinto|Emiliano|Y usted estará en la puerta con todo lo que Anselmo guardó.|Nodding once.
+CU@Mirador|Emiliano|Jimena|Si mañana algo sale mal, quiero que sepa que no me arrepiento de haberla conocido.|At a hilltop viewpoint at dusk, the old town lights below, standing a respectful distance from her.
+CU|Jimena|Emiliano|Nada saldrá mal. Y cuando todo termine, quiero que me enseñes ese taller de talavera.|A warm smile, looking at the lights.
+CU|Emiliano|Jimena|Mi padre lo pintaba de azul. Hoy es una bodega, pero algún día volverá a abrir.|A soft, hopeful look.
+GER34@Patio|Meche|Emiliano|Es el traje de tu padre. Hoy lo estrenas para limpiarle el nombre.|Holding a charcoal suit on a hanger in the morning light of the courtyard.
+CU|Emiliano|Meche|Me queda grande, mamá. Pero lo voy a llenar con su honra.|Putting a hand on the sleeve of the suit.
+SOLO|Amparo|Emiliano|Camina derecho, hijo. Tu padre te acompaña en cada paso de ese pasillo.|Fixing his collar with small hands.
+CU@Iglesia|Hernan|Padre|Padre, este chofer no está invitado. Que lo saquen antes de que arruine la boda.|Standing up in the first pew, forcing calm.
+CU|Padre|Emiliano|Hijo, estás en la casa de Dios. Habla con respeto y entrega ese libro.|Raising a calming hand from the altar steps.
+CU|Emiliano|Padre|Con todo respeto, padre. Lo traigo para que la verdad también se oiga en misa.|Stopping halfway down the aisle, holding the book to his chest.
+CU|Meche|Amparo|Suegra, si algo le pasa a mi hijo ahí adelante, no me detengan.|Whispering in a pew in her best fuchsia blouse, gripping a handkerchief.
+CU|Amparo|Meche|Respira, Mercedes. Hoy la verdad entra por la puerta grande.|Calm, a hand over her daughter-in-law's.
+CU|Emiliano|Hernan|Entre usted, señor, y la verdad hay un libro. Que lo lea todo el pueblo.|Walking slowly down the aisle with the book.
+CU|Sebastian|Jimena|Jimena, dile que se calle. Hoy es nuestro día y tú lo sabes.|Tense, whispering at the altar.
+CU|Jimena|Sebastian|Hoy es el día de la verdad, Sebastián. Y tu padre ya la conoce.|Looking straight at him.
+CU|Jacinto|Hernan|Hernán, saca el contrato original. Hoy lo quemamos juntos, como acordamos.|Standing in the front pew with his cane.
+CU|Jacinto|Hernan|Hace catorce años te creí a ti y no a mi mejor amigo. Hoy corrijo ese error.|Standing with his cane, voice firm for the first time.
+ECU||||A sealed manila envelope slowly drawn from a leather briefcase by a hand with a gold ring.
+SOLO|Hernan|Jacinto|Aquí está. Pero nadie leerá lo que no debe: se quema ahora mismo.|Holding the envelope up, cold smile.
+CU|Emiliano|Hernan|Antes de quemarlo, léanos la hora de la firma. Las cuatro de la tarde.|Stopping in front of him, holding the book open.
+CU|Emiliano|Padre|A esa hora mi padre estaba en la clínica. Aquí está el recibo.|Holding up the yellowed receipt toward the priest.
+CU|Regina|Hernan|Es verdad. Yo fui testigo, y ese día Ramiro nunca estuvo en la notaría.|Standing in the pew, voice trembling but clear.
+REA|Jimena|||Tears run down her cheeks, a small relieved smile.
+CU|Hernan|Regina|Siéntate, Regina. O diré en voz alta cuánto te pagué por callar.|A low threat, jaw tight.
+CU|Regina|Hernan|Dilo. Ya no voy a esconderme de ti.|Lifting her chin.
+CU|Hernan|Regina|Entonces que todos lo sepan: la dueña de Cantera Azul es Regina de Lazcano.|Turning to the whole church, triumphant and cruel.
+CU|Jimena|Regina|Mamá, ¿tú eres la dueña de la empresa que arruinó a los Orozco?|Whispering, her bouquet slipping from her hand.

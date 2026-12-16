@@ -1,0 +1,45 @@
+# 4 | La hoja de los testigos | Despacho | MORNING, bright light through office windows
+CU|Renata|Emiliano|Encontré dónde terminó el dinero de los Lazcano. Todo fue a una empresa llamada Cantera Azul.|At a desk covered with open ledgers, tired eyes, speaking low.
+CU|Emiliano|Renata|¿Y quién es el dueño de Cantera Azul? Dime que lo averiguaste.|Leaning over the desk.
+CU|Renata|Emiliano|La sociedad está registrada en la notaría de Hernán Ibarra. Los socios están ocultos.|Pointing at a line in a ledger.
+CU|Hernan|Renata|Señorita Orozco, su puesto depende de mí. Yo manejo el crédito de esta empresa.|Standing at the open office door, warm voice, cold eyes.
+CU|Renata|Hernan|Mi puesto depende de don Jacinto, señor. Usted no me contrató.|Not looking up from the ledger.
+SOLO|Jacinto|Renata|Siga con Cantera Azul sin decírselo a nadie. Ni a Ibarra, ni a mi esposa.|Entering quietly with his cane, closing the door behind him.
+CU|Emiliano|Renata|Necesitamos a alguien que estuviera dentro de esa notaría aquel día.|Thinking, hand on his chin.
+GER34@Patio|Amparo|Emiliano|Anselmo Pineda era el escribiente. Él lo vio todo aquel día, hijo.|Sitting on the bench in the courtyard at midday, sunlight on the clothesline.
+CU|Meche|Amparo|¿Y lo dice ahora, suegra? ¡Doce años llorando y recién lo dice!|Hands on her hips, wounded.
+SOLO|Amparo|Meche|Se mudó a Atlixco por miedo. Anoche le escribí y aceptó recibirlos.|Calm, folding a cloth.
+CU|Meche|Emiliano|Guardé el recibo de la clínica del día de la firma. Nadie quiso verlo.|Taking a folded paper from her apron pocket.
+ECU||||A yellowed clinic receipt with a handwritten time, held in a worn hand, nothing readable.
+CU|Emiliano|Meche|Ese recibo prueba que papá estaba con la abuela cuando dicen que firmó.|Taking the paper with respect.
+CU|Meche|Emiliano|Hijo, si esa muchacha te rompe el corazón, yo la sigo recibiendo con té y malas caras.|A tough, tender look, wiping her hands on her apron.
+CU|Emiliano|Meche|No se trata de eso, mamá. Se trata de papá y de nuestro apellido.|A small, tired smile.
+CU@Calle|Sebastian|Emiliano|Sé que tienes algo de Jimena. Dámelo y tu hermana conserva su trabajo.|Blocking the white taxi on the street with his car, leaning on the door.
+CU|Emiliano|Sebastian|Mi hermana conserva su trabajo por saber contar, no por favores.|Calm, hand on the steering wheel.
+CU|Sebastian|Emiliano|Tú no sabes con quién juegas, taxista. Los Ibarra siempre cobran sus deudas.|Straightening his blazer, arrogant.
+CU|Emiliano|Sebastian|Entonces cóbrenme a mí, joven. Pero a mi familia déjenla en paz.|Calm, starting the engine.
+CAR-EXT@Calle||||The white taxi leaving the neighborhood along a road with agave fields in the afternoon sun.
+CAR-M@Taxi|Emiliano|Jimena|Faltan dos días, señorita. Después usted volverá a su mundo de siempre.|Both hands on the wheel, looking ahead.
+CAR-P|Jimena|Emiliano|Mi mundo es donde alguien devuelve una bolsa sin pedir nada a cambio.|Looking at him in the mirror, soft.
+CAR-M|Emiliano|Jimena|Prométame que no hará nada precipitado hasta tener la prueba en la mano.|Serious, a small worried glance.
+CAR-P|Jimena|Emiliano|Te lo prometo. Y ya basta de usted, Emiliano. Me hace sentir lejos.|A small smile.
+CAR-P|Jimena|Emiliano|Si no consigo la prueba, el sábado tendré que caminar hacia el altar.|Looking out the window, worried.
+CAR-M|Emiliano|Jimena|Entonces iremos primero por la hoja. Un día más y sabremos todo.|Determined.
+AER@Casa||||A small adobe house on a hill near Atlixco with a bright geranium wall, late afternoon.
+GER34@Casa|Anselmo|Emiliano|Pasen. Hace catorce años espero que alguien toque a mi puerta.|A thin elderly man in a faded cardigan opening a wooden door, emotional.
+CU|Anselmo|Jimena|Usted es la hija de Jacinto. Tiene su mirada y también su terquedad.|Studying her face with a gentle smile.
+CU|Anselmo|Emiliano|Hernán me despidió al día siguiente. Me regaló un sobre con dinero para que callara.|Sitting heavily on a wooden chair.
+CU|Emiliano|Anselmo|¿Y por qué no habló en doce años, don Anselmo?|Respectful, quiet.
+CU|Anselmo|Emiliano|Por miedo, muchacho. Pero al ver su apellido en la carta de Amparo, perdí el miedo.|Looking at Emiliano with wet eyes.
+CU|Emiliano|Anselmo|Don Anselmo, ¿usted vio a mi padre firmar esa segunda hoja?|At the wooden table, leaning forward.
+CU|Anselmo|Emiliano|Nunca. Ese día su padre estaba en la clínica con su abuela operada.|Firm, shaking his head.
+CU|Anselmo|Emiliano|Yo guardé el libro de testigos, con la hora exacta de aquella firma.|Taking an old leather book out of a drawer.
+ECU||||An old leather registry book opened on a wooden table, a finger resting on a handwritten line, nothing readable.
+CU|Anselmo|Jimena|Léalo usted, señorita. Quiero que una Lazcano lo lea en voz alta.|Pushing the book toward her.
+CU|Anselmo|Emiliano|Llévese el libro y el recibo. El sábado nadie podrá negar la hora.|Closing the book gently and handing it over with both hands.
+CU|Jimena|Emiliano|Firma a las cuatro de la tarde. Testigos: Hernán Ibarra y Regina de Lazcano.|Reading with her finger on the line, her voice breaking.
+REA|Jimena|||The book trembles in her hands, her eyes full of tears.
+CU|Emiliano|Jimena|Tu madre estaba ahí, Jimena. Tu madre vio cómo falsificaron esa hoja.|Gentle but stunned.
+CU|Jimena|Emiliano|O no vio nada. O lo vio todo y calló catorce años. Se lo preguntaré.|Closing the book, wiping a tear.
+GER34@Hacienda|Regina|Jimena|Sé dónde estuviste hoy. Y sé exactamente lo que encontraste.|In the dark grand hall at night, a single lamp, in the emerald suit, arms folded.
+CU|Jimena|Regina|Entonces dime, mamá: ¿por qué tu nombre aparece en esa hoja?|Holding the old book against her chest, eyes shining.

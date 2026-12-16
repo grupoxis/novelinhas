@@ -1,0 +1,44 @@
+# 2 | La carta sin enviar | Patio | NIGHT, a single warm lamp, a modest courtyard house and its iron gate
+CU|Jimena|Emiliano|Mi padre escribió esto hace doce años y nunca se atrevió a mandarlo.|At the courtyard gate holding a small sealed cream envelope, serious, a little out of breath.
+CU|Emiliano|Jimena|¿Y por qué me lo trae a esta hora, señorita Jimena?|Guarded, standing inside the gate, one hand on the iron bars.
+CU|Jimena|Emiliano|El sobre dice Familia Orozco. Y ya no confío en mi propia casa.|Quiet and firm, holding the envelope out.
+LOW|Meche|Jimena|Aquí no recibimos nada de los Lazcano. Llévese su sobre y su lástima.|In the doorway in the fuchsia blouse and denim apron, arms crossed, hurt and angry.
+CU|Jimena|Meche|Señora, no vengo a pedir perdón por mi padre. Vengo a preguntar la verdad.|Calm, not backing down.
+SOLO|Amparo|Meche|Déjala pasar, Mercedes. Una puerta cerrada nunca arregló nada en esta casa.|Behind Meche in the lilac blouse, gently touching her daughter-in-law's arm.
+REA|Meche|||Her jaw tightens, then she steps aside slowly.
+ACAO|Jimena|||She walks into the courtyard and sits on the bench while Amparo sets a cup of tea beside her.
+GER34|Amparo|Jimena|Siéntate, hija. Aquí el té se sirve primero y las preguntas después.|Sitting on the bench under the lamp, kind.
+CU|Jimena|Amparo|Doña Amparo, ¿qué pasó de verdad entre mi padre y su hijo Ramiro?|Leaning forward, sincere.
+SOLO|Amparo|Jimena|Eran como hermanos. Ramiro llevaba las cuentas y Jacinto ponía el nombre.|Remembering, looking at the lamp.
+CU|Meche|Jimena|Hasta que salió una segunda hoja con la firma de mi marido. Él juró que no era suya.|Standing by the door, voice shaking.
+CU|Emiliano|Jimena|Perdimos la casa, el taller y el apellido en un solo mes.|Looking at the floor, quiet.
+CU|Jimena|Emiliano|Entonces abramos esta carta juntos. Que ustedes la lean antes que mi familia.|Holding the envelope with both hands.
+ECU||||Amparo's weathered hands slowly breaking the wax seal of the cream envelope.
+SOLO|Amparo|Jimena|Ramiro, hoy descubrí que la segunda hoja no lleva tu letra. Perdóname.|Reading aloud by the lamp with her round glasses, voice trembling.
+SOLO|Amparo|Jimena|Si esta carta llega, busca el original en la notaría de Hernán Ibarra.|Reading the last line, then lowering the paper.
+REA|Jimena|||The color drains from her face.
+CU|Jimena|Emiliano|Hernán Ibarra es el padre de Sebastián. Mi madre quiere unir las dos familias.|Stunned, almost a whisper.
+CU|Emiliano|Jimena|Entonces el hombre que usted rechazó es hijo del que destruyó a mi padre.|Slowly, eyes on her.
+CU|Jimena|Emiliano|Sebastián no es mi prometido, Emiliano. Y esta noche decidí que nunca lo será.|Firm, looking straight at him.
+SOLO|Meche|Amparo|Si esto es cierto, suegra, ¿por qué Jacinto calló doce años? ¿Por qué ahora?|Gripping the back of a chair.
+SOLO|Jimena|Meche|No lo sé, señora. Pero el sobre está gastado de tanto sacarlo y guardarlo.|Turning the worn envelope in her hands.
+CU|Emiliano|Jimena|Su padre me ofreció trabajo. Si acepto, entro a su casa y busco esa hoja.|Decided, a quiet determination.
+CU|Jimena|Emiliano|Y yo estaré ahí. Solo tengo dos semanas, pero no me iré sin saber.|Meeting his eyes.
+CU|Amparo|Emiliano|Hijo, tu padre se fue con esa duda. Cuídate, que los Ibarra muerden.|Worried but proud.
+SOLO|Emiliano|Amparo|Entonces que muerdan, abuela. Prefiero un mordisco que vivir con la cabeza baja.|Standing straight under the lamp.
+CU|Renata|Emiliano|Escuché todo desde la ventana. Yo también quiero entrar a esa empresa, hermano.|Appearing at the kitchen door with a cardigan over her sleepwear, a notebook against her chest.
+CU|Emiliano|Renata|Eres la mejor de tu clase. Si alguien encuentra los números torcidos, eres tú.|A proud, tired smile.
+AER@Despacho||||The glass offices of the Lazcano group in the morning sun, employees walking in through the front doors.
+CU@Despacho|Renata|Emiliano|Hermano, me tiemblan las manos. Nunca he entrado a una empresa tan grande.|A young woman in a simple blazer holding a folder against her chest, nervous in the lobby.
+CU|Emiliano|Renata|Tú sabes de números mejor que cualquiera de ellos. Entra y no mires atrás.|Gentle, adjusting her collar.
+SOLO|Jacinto|Renata|Señorita Orozco, su hermano dice que usted cuadra libros con los ojos cerrados.|Seated behind a big desk, the wooden cane leaning beside him, a faint smile.
+CU|Renata|Jacinto|Solo si los números son honestos, don Jacinto. Si no, me quitan el sueño.|Polite and direct.
+CU|Jacinto|Renata|Entonces empiece hoy. Hay cuentas de hace catorce años que nadie quiere abrir.|Leaning forward, serious, lowering his voice.
+CU|Renata|Jacinto|Dígame dónde empiezo, señor, y no se arrepentirá de haber confiado en mí.|Standing straight with the folder in both hands, nervous but determined.
+REA|Hernan|||In the office doorway holding a leather folder, a polished smile that stiffens.
+OTS|Hernan|Jacinto|Jacinto, ¿contratas a una niña para revisar mis años de trabajo?|Smooth and friendly on the surface, eyes cold.
+CU|Jacinto|Hernan|Contrato a quien sepa contar, Hernán. Por cierto, se apellida Orozco.|Calm, watching his reaction.
+REA|Hernan|||His smile freezes for a full second.
+CU|Hernan|Jacinto|Orozco. Qué apellido tan viejo. Cuídate de lo que vuelve desde el pasado.|A thin, controlled smile.
+MCU@Calle|Hernan|Sebastian|Anoche tu prometida visitó la casa del taxista. Averigua qué le entregaron.|Sitting in the back seat of a black sedan, phone to his ear, cold.
+CU|Sebastian|Hernan|Déjamelo a mí, papá. Antes de que acabe la semana, esa carta no existirá.|Behind the wheel of a parked car, jaw set, a dangerous half smile.

@@ -1,0 +1,47 @@
+# 3 | La cena de las dos familias | Comedor | EVENING, warm candlelight, a long elegant dining table in the hacienda
+CU|Hernan|Jimena|Brindo por la boda más esperada del pueblo: mi hijo Sebastián y la señorita Jimena.|Raising a crystal glass at the head of a long table, smug and polished.
+CU|Jimena|Hernan|Brinde usted solo, señor Ibarra. Yo no me caso con el hijo de un falsificador.|Standing with her napkin in hand, voice steady.
+REA|Regina|||Frozen with her glass halfway to her lips, her hand trembling.
+CAR-EXT@Calle||||The white taxi rolling along the colonial avenue in bright morning light.
+GER34@Cafe|Sebastian|Jimena|Te seguí anoche, Jimena. ¿Qué hacías en casa del taxista?|Sitting at a café table, relaxed but sharp, a coffee cup in front of him.
+CU|Jimena|Sebastian|Visitaba a una familia a la que la tuya le debe una explicación.|Standing, bag on her shoulder, straight posture.
+CU|Sebastian|Jimena|Mi familia no le debe nada a nadie. Tu hacienda nos debe a nosotros.|Leaning back, patient and condescending.
+CU|Jimena|Sebastian|¿De qué hablas? Mi padre nunca me dijo que debiera dinero.|Surprised, a small frown.
+CU|Sebastian|Jimena|Mi papá guarda sus pagarés. La boda arreglaría todo, y tú lo sabes.|Calm, almost kind, which makes it colder.
+SOLO|Jimena|Sebastian|Entonces ya sé cuánto vale mi apellido para ti. Gracias por la lección.|Turning to leave, head high.
+GER34@Hacienda|Jacinto|Emiliano|Será mi chofer desde hoy. Quiero que me lleve donde nadie me vea.|Standing by a black sedan at the hacienda gate with his cane, Emiliano in his grey shirt and vest.
+CU|Emiliano|Jacinto|Con gusto, señor. ¿A dónde necesita ir sin que lo vean?|Respectful, holding the car door.
+CAR-P@Taxi|Jacinto|Emiliano|Al panteón de Cholula. Hace doce años no fui al entierro de su padre.|Sitting in the back seat of the sedan, hands on his cane, looking out the window.
+CAR-M|Emiliano|Jacinto|Entonces dígame la verdad, señor. ¿Por qué cree que mi padre no firmó?|Eyes on the road, voice low.
+CAR-P|Jacinto|Emiliano|Porque la segunda hoja tenía la letra de otro. Yo lo vi demasiado tarde.|Heavy with regret.
+CAR-M|Emiliano|Jacinto|¿Y dónde está el original, don Jacinto? ¿Quién lo tiene?|Glancing at the mirror for a second.
+CAR-P|Jacinto|Emiliano|Hernán Ibarra. Y mientras me tenga endeudado, lo guarda mejor que un banco.|Bitter.
+CAR-M@Taxi|Emiliano|Jacinto|¿Y por qué no hizo nada en doce años, don Jacinto?|Looking at the old man in the mirror.
+CAR-P|Jacinto|Emiliano|Por cobardía, hijo. Tenía deudas, una esposa asustada y una hija adolescente.|Lowering his eyes.
+CAR-P|Jacinto|Emiliano|Su padre me pidió cuidar a su familia. Hoy empiezo a cumplirlo.|Quiet, moved.
+SOLO@Panteon|Jacinto||Perdóname, viejo amigo. Tardé doce años, pero hoy vengo a enmendarlo.|At a simple stone grave in a hilltop cemetery with a bunch of white flowers, Emiliano standing a few steps behind.
+GER34@Hacienda|Regina|Jimena|Esta noche te pondrás el vestido verde y sonreirás. No hay discusión.|In the emerald suit and pearls, cold, standing in the grand hall.
+OTS|Jimena|Regina|Mamá, ¿tú sabes qué firmó papá hace catorce años? ¿O también callas?|Arms crossed, steady.
+CU|Regina|Jimena|Hay preguntas que destruyen familias, Jimena. Esta casa se sostiene por no hacerlas.|Rigid, her voice tight.
+CU|Jimena|Regina|Entonces esta noche tu casa se va a mover, mamá. Perdóname.|Calm and sad.
+CU@Hacienda|Hernan|Regina|Mantén a tu hija callada, Regina. Recuerda lo que firmaste y lo que cobraste.|Speaking low in a corridor of the hacienda, a polished smile, looking over his shoulder.
+CU|Regina|Hernan|Estoy cansada de recordarlo, Hernán. Esta noche todo se mide.|Tense, clutching her pearls.
+CU@Hacienda|Jimena|Emiliano|Si esta noche pierdo el control, no me detengas. Necesito que ese hombre me escuche.|In the garden of the hacienda at dusk, in the green dress, hands tight.
+CU|Emiliano|Jimena|No pienso detenerla. Solo estaré cerca, por si el piso se mueve.|Calm, standing near the door in his grey shirt and vest.
+ECU||||A gold place card on a porcelain plate at an elegant dining table, soft candlelight, nothing readable.
+GER34@Comedor|Hernan|Jacinto|Jacinto, viejo amigo, qué honor cenar contigo antes de la gran boda.|Seated at the table, Sebastián at his side, wine glasses poured.
+OTS|Jacinto|Hernan|Hernán, conoce a mi nuevo chofer: Emiliano Orozco, hijo de Ramiro.|Gesturing toward Emiliano standing near the door in his grey shirt and vest.
+REA|Hernan|||The smile drops from his face.
+CU|Hernan|Emiliano|Tu padre era talentoso. Qué lástima que prefirió robar a trabajar.|Cold, pretending to be polite.
+CU|Emiliano|Hernan|Mi padre murió debiendo una honra que otros le quitaron. Vengo a devolvérsela.|Calm, not raising his voice.
+CU|Sebastian|Emiliano|Un chofer no habla en esta mesa. Toma tus llaves y espera afuera.|Arrogant, pointing at the door.
+CU|Jimena|Sebastian|Habla porque yo lo invité. Y aquí nadie echa a mis invitados.|Standing, eyes blazing.
+CU|Sebastian|Jimena|Siéntate, amor. Los chismes de barrio no valen este escándalo.|Smiling to the guests, pulling out her chair.
+ACAO|Hernan|||He slowly stands and lifts his crystal glass to make a toast; the whole table falls silent.
+CU|Regina|Jimena|La boda será este sábado, y quien no esté de acuerdo se va de mi casa.|Standing at the table, voice sharp.
+CU|Jacinto|Regina|Regina, no decidas por tu hija. Todavía no he dicho que acepto.|Raising his cane slightly off the floor, tired voice.
+CU|Regina|Jacinto|Tú aceptaste hace años, Jacinto. Cuando dejaste que Hernán guardara los papeles.|Without looking at him.
+CU|Jimena|Regina|Entonces me voy, mamá. Pero algún día me dirás qué ocultas.|Putting her napkin on the table.
+ACAO|Jimena|||She walks out of the dining room without looking back, her heels echoing in the hall.
+SOLO@Hacienda|Hernan|Emiliano|Tienes hasta el sábado para olvidar ese apellido. Tu hermana y tu madre pagarán si no.|On the dark terrace, speaking low and close, a cold smile.
+CU|Emiliano|Hernan|El sábado, señor, usted va a desear haberse quedado callado.|Calm, looking straight at him without blinking.
