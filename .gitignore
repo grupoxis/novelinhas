@@ -9,3 +9,4 @@ dp_key
 *.wav
 canais/**/*.jpg
 canais/**/*.png
+canais/**/thumbs_state.json

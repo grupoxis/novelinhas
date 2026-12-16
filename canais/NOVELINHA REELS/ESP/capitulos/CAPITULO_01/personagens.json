@@ -1,0 +1,94 @@
+{
+ "base_url": "http://127.0.0.1:7812",
+ "project_id": 15,
+ "out": "capitulos/CAPITULO_01/referencias",
+ "altura_label": "Altura",
+ "chars": [
+  {
+   "tag": "Jimena",
+   "label": "JIMENA",
+   "altura": "1,64 m",
+   "desc": "ordinary unknown 28-year-old adult Mexican woman, unique everyday face not resembling any public figure, long wavy black hair, warm brown eyes, light brown skin, small beauty mark on the cheek; terracotta-orange long-sleeve knit top, dark blue jeans, brown leather ankle boots"
+  },
+  {
+   "tag": "Emiliano",
+   "label": "EMILIANO",
+   "altura": "1,80 m",
+   "desc": "ordinary unknown 34-year-old adult Mexican man, unique everyday face not resembling any public figure, short dark hair, neatly trimmed short beard, tired kind dark eyes, medium brown skin, lean build; grey button shirt with sleeves rolled to the elbows, dark vest, dark trousers, worn black shoes"
+  },
+  {
+   "tag": "Sebastian",
+   "label": "SEBASTIAN",
+   "altura": "1,78 m",
+   "desc": "ordinary unknown 32-year-old adult Mexican man, unique everyday face not resembling any public figure, slicked-back light-brown hair, clean-shaven, confident smile, athletic build; light grey blazer over a white shirt with no tie, navy trousers, brown leather shoes"
+  },
+  {
+   "tag": "Regina",
+   "label": "REGINA",
+   "altura": "1,68 m",
+   "desc": "ordinary unknown 56-year-old elegant slim Mexican woman, unique everyday face not resembling any public figure, black hair with silver streaks pulled into a tight low bun, sharp cheekbones, dark eyes, discreet make-up; emerald-green skirt suit, white blouse, long pearl necklace, black heels"
+  },
+  {
+   "tag": "Jacinto",
+   "label": "DON JACINTO",
+   "altura": "1,72 m",
+   "desc": "ordinary unknown 72-year-old Mexican man, unique everyday face not resembling any public figure, thick white hair, short white beard, deep-set kind eyes, weathered skin; charcoal cardigan over a cream shirt, grey trousers, brown shoes, carrying a wooden cane"
+  },
+  {
+   "tag": "Amparo",
+   "label": "DOÑA AMPARO",
+   "altura": "1,55 m",
+   "desc": "ordinary unknown 74-year-old Mexican grandmother, unique everyday face not resembling any public figure, long grey braid over one shoulder, round glasses, kind wrinkled smile, small build; lilac blouse with colorful embroidery, cream apron, long dark skirt, flat shoes"
+  },
+  {
+   "tag": "Meche",
+   "label": "MECHE",
+   "altura": "1,60 m",
+   "desc": "ordinary unknown 45-year-old Mexican woman, unique everyday face not resembling any public figure, short curly dark hair, big gold hoop earrings, cheerful round face, sturdy build; fuchsia blouse, denim apron, dark trousers, sneakers"
+  }
+ ],
+ "flash": [
+  {
+   "tag": "EmilianoTraje",
+   "label": "EMILIANO (TRAJE)",
+   "altura": "1,80 m",
+   "base": "Emiliano",
+   "desc": "the same 34-year-old adult man as in the reference image, same face, same short dark hair and trimmed short beard, now wearing a well-tailored charcoal three-piece suit, white shirt, no tie, black polished shoes"
+  }
+ ],
+ "locs": [
+  {
+   "tag": "Taller",
+   "desc": "rustic talavera pottery workshop in Cholula, Puebla, in the morning: whitewashed brick walls, wooden shelves full of hand-painted cobalt-blue and white ceramic plates and jars, a potter's wheel, clay-stained wooden table, sunlight through a small window, no signs, no lettering"
+  },
+  {
+   "tag": "Patio",
+   "desc": "sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering"
+  },
+  {
+   "tag": "Taxi",
+   "desc": "interior of an old white sedan taxi in a Mexican town in the afternoon: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text"
+  },
+  {
+   "tag": "Calle",
+   "desc": "colonial cobblestone street in Cholula, Puebla, in the late afternoon: colorful low houses in yellow and terracotta, wrought-iron balconies, a white sedan taxi parked at the curb, church towers in the distance, no signs, no lettering"
+  },
+  {
+   "tag": "Hacienda",
+   "desc": "grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering"
+  },
+  {
+   "tag": "Despacho",
+   "desc": "private study of a wealthy hacienda owner: dark wood desk, leather armchairs, bookshelves, a green banker's lamp, a framed old photograph of a young couple without text, evening light, no lettering"
+  },
+  {
+   "tag": "Mirador",
+   "desc": "viewpoint at golden hour over Cholula, Puebla: a small stone terrace with a low wall, a yellow-domed church on a hill in the distance, a snow-capped volcano far away, warm orange sky, no people, no lettering"
+  },
+  {
+   "tag": "Cafe",
+   "desc": "cozy traditional cafe on a colonial plaza in Puebla in the morning: small wooden tables, clay cups, bread basket, arches with potted plants, soft light, no signs, no lettering"
+  }
+ ],
+ "loc_aspect": "9:16"
+}

@@ -1,0 +1,54 @@
+{
+ "project_id": 15,
+ "projeto": "REELS ESP - SERIE AZUL VILLASENOR - CAP 01",
+ "pacote": "REELS ESP SERIE 01",
+ "arquivo": "CAPITULO_01",
+ "titulo": "",
+ "idioma": "Spanish from Mexico (español de México) with a natural native Mexican accent",
+ "style": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting.",
+ "vozes": {
+  "Jimena": [
+   "kore",
+   "young adult female"
+  ],
+  "Emiliano": [
+   "fenrir",
+   "young adult male, calm warm voice"
+  ],
+  "Sebastian": [
+   "orus",
+   "young adult male, smooth"
+  ],
+  "Regina": [
+   "erinome",
+   "cold elegant mature female"
+  ],
+  "Jacinto": [
+   "rasalgethi",
+   "deep older male"
+  ],
+  "Amparo": [
+   "vindemiatrix",
+   "warm elderly female"
+  ],
+  "Meche": [
+   "sulafat",
+   "cheerful middle-aged female"
+  ]
+ },
+ "elenco": {
+  "Jimena": "[Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans)",
+  "Emiliano": "[Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver)",
+  "EmilianoTraje": "[EmilianoTraje] (Emiliano, 34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, charcoal three-piece suit, white shirt, no tie)",
+  "Sebastian": "[Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie)",
+  "Regina": "[Regina] (56-year-old elegant Mexican woman, black hair with silver streaks pulled into a tight low bun, emerald-green skirt suit, long pearl necklace)",
+  "Jacinto": "[Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane)",
+  "Amparo": "[Amparo] (74-year-old Mexican grandmother, long grey braid over one shoulder, round glasses, lilac embroidered blouse, cream apron)",
+  "Meche": "[Meche] (45-year-old Mexican woman, short curly dark hair, big gold hoop earrings, fuchsia blouse, denim apron)"
+ },
+ "figurino": [],
+ "locais": {},
+ "fixi": {},
+ "ovr": {},
+ "aspecto": "9:16"
+}
