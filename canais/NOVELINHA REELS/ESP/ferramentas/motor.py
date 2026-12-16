@@ -142,9 +142,10 @@ CAM = {
  "TRIO": ("Medium-wide shot of three people, 35mm lens, eye level", STILL), "2S": ("Medium two-shot, 50mm lens, balanced composition", STILL),
  "LOW": ("Subtle low-angle medium shot looking slightly upward, 50mm lens", PUSH), "HIGH": ("Subtle high-angle close-up looking slightly downward, 85mm lens", STILL),
  "MS+DO": ("Wide-medium shot, 35mm lens", "Very slow dolly-out revealing the room"),
- "CAR-EXT": ("Exterior wide shot, 35mm lens", STILL), "CAR-T": ("Two-shot from the back seat, 35mm lens", "Static camera inside the truck, gentle road vibration only"),
- "CAR-M": ("Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile", "Static camera inside the truck, gentle road vibration only"),
- "CAR-P": ("Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile", "Static camera inside the truck, gentle road vibration only"),
+ "ECU": ("Extreme close-up detail shot of the object, 85mm macro-style focus, shallow depth of field", STILL),
+ "CAR-EXT": ("Exterior wide shot, 35mm lens", STILL), "CAR-T": ("Two-shot from the back seat, 35mm lens", "Static camera inside the car, gentle road vibration only"),
+ "CAR-M": ("Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile", "Static camera inside the car, gentle road vibration only"),
+ "CAR-P": ("Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile", "Static camera inside the car, gentle road vibration only"),
 }
 RULES = ("Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. "
          "No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. "
@@ -279,6 +280,7 @@ def vid_submit(only=None):
         prm = {"prompt": vprompt(p), "quality": "relaxed", "start_image_id": im[k]["media_id"], "aspect_ratio": ASPECT,
                "duration": min(8, max(6, p["dur"]) + (2 if tries >= 2 else 0)) if p["text"] else p["dur"]}
         if p["text"]: prm["voice"] = VOICE[p["who"]][0]
+        if os.environ.get("VID_MODEL"): prm["quality"] = os.environ["VID_MODEL"]
         r = api("POST", f"/api/projects/{PID}/jobs", json={"type": "video", "params": prm}, timeout=30)
         if r.status_code >= 400: print("ERRO", k, r.status_code, r.text[:160]); continue
         s.setdefault(k, {"tries": []}); s[k]["tries"].append({"job": r.json()["job_id"], "dur": prm["duration"]}); s[k]["status"] = "pending"; save(VID_ST, s); print("enviado", k, flush=True)

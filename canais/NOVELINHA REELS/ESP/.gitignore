@@ -1,0 +1,10 @@
+dp_key
+*.mp4
+*.jpg
+*.png
+imagens/
+videos/
+referencias/
+montagem/
+*_state.json
+state.json

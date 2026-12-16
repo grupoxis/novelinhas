@@ -44,10 +44,21 @@
   "Regina": "[Regina] (56-year-old elegant Mexican woman, black hair with silver streaks pulled into a tight low bun, emerald-green skirt suit, long pearl necklace)",
   "Jacinto": "[Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane)",
   "Amparo": "[Amparo] (74-year-old Mexican grandmother, long grey braid over one shoulder, round glasses, lilac embroidered blouse, cream apron)",
-  "Meche": "[Meche] (45-year-old Mexican woman, short curly dark hair, big gold hoop earrings, fuchsia blouse, denim apron)"
+  "Meche": "[Meche] (45-year-old Mexican woman, short curly dark hair, big gold hoop earrings, fuchsia blouse, denim apron)",
+  "JimenaNovia": "[JimenaNovia] (Jimena, 28-year-old adult Mexican woman, long wavy black hair pinned up under a short veil, warm brown eyes, modest elegant long-sleeve white wedding dress with a high neckline and long skirt)"
  },
  "figurino": [],
- "locais": {},
+ "locais": {
+  "Taller": "[Taller] rustic talavera pottery workshop in Cholula, Puebla,: whitewashed brick walls, wooden shelves full of hand-painted cobalt-blue and white ceramic plates and jars, a potter's wheel, clay-stained wooden table, sunlight through a small window, no signs, no lettering",
+  "Patio": "[Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering",
+  "Taxi": "[Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text",
+  "Calle": "[Calle] colonial cobblestone street in Cholula, Puebla,: colorful low houses in yellow and terracotta, wrought-iron balconies, a white sedan taxi parked at the curb, church towers in the distance, no signs, no lettering",
+  "Hacienda": "[Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering",
+  "Despacho": "[Despacho] private study of a wealthy hacienda owner: dark wood desk, leather armchairs, bookshelves, a green banker's lamp, a framed old photograph of a young couple without text, no lettering",
+  "Mirador": "[Mirador] viewpoint over Cholula, Puebla: a small stone terrace with a low wall, a yellow-domed church on a hill in the distance, a snow-capped volcano far away, warm orange sky, no people, no lettering",
+  "Cafe": "[Cafe] cozy traditional cafe on a colonial plaza in Puebla: small wooden tables, clay cups, bread basket, arches with potted plants, soft light, no signs, no lettering",
+  "Aeropuerto": "[Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering"
+ },
  "fixi": {},
  "ovr": {},
  "aspecto": "9:16"

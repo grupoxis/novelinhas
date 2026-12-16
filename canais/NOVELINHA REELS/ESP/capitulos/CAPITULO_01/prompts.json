@@ -1,0 +1,1243 @@
+[
+ {
+  "n": 1,
+  "ch": 1,
+  "tit": "Dígame su precio",
+  "code": "SOLO",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall of a rich house",
+  "who": "Jacinto",
+  "vis0": [
+   "Jacinto"
+  ],
+  "back": [],
+  "text": "Todo el mundo tiene un precio, joven. Dígame el suyo.",
+  "act": "Standing in the hall with his wooden cane, cold and amused.",
+  "dur": 6,
+  "vis": [
+   "Jacinto"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall of a rich house. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jacinto is completely ALONE in the frame; no other person, not even a partial body or shoulder at the edges. Camera slightly to the left of the face. Standing in the hall with his wooden cane, cold and amused. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 2,
+  "ch": 1,
+  "tit": "Dígame su precio",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall of a rich house",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [],
+  "text": "Que su hija sepa que no le robé. Ese es mi precio.",
+  "act": "Standing in the hall holding nothing, calm, eyes straight ahead.",
+  "dur": 6,
+  "vis": [
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall of a rich house. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is completely ALONE in the frame; no other person, not even a partial body or shoulder at the edges. Camera slightly to the right of the face. Standing in the hall holding nothing, calm, eyes straight ahead. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 3,
+  "ch": 1,
+  "tit": "Dígame su precio",
+  "code": "REA",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall of a rich house",
+  "who": null,
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [],
+  "text": null,
+  "act": "At the top of the stairs, she watches them, stunned.",
+  "dur": 4,
+  "vis": [
+   "Jimena"
+  ],
+  "shot": "Close-up reaction shot, 85mm portrait lens, shallow depth of field",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up reaction shot, 85mm portrait lens, shallow depth of field; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall of a rich house. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans). At the top of the stairs, she watches them, stunned.. Jimena is completely ALONE in the frame, mouth closed. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 4,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "AER",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": null,
+  "vis0": [],
+  "back": [],
+  "text": null,
+  "act": "The arrivals hall of a modern airport in the morning, travelers with suitcases, bright glass walls.",
+  "dur": 4,
+  "vis": [],
+  "shot": "Establishing wide shot from a slightly elevated angle, 24mm lens",
+  "move": "Very slow smooth forward drift",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Establishing wide shot from a slightly elevated angle, 24mm lens; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. No people in frame. The arrivals hall of a modern airport in the morning, travelers with suitcases, bright glass walls.. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 5,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "GER34",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Perdón, no lo vi. Venía discutiendo con mi mamá por mensajes.",
+  "act": "Pushing a cart with five suitcases, phone in hand, having just bumped into him.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Wide three-quarter shot, 35mm lens, eye level, both bodies visible from head to at least the knees",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Wide three-quarter shot, 35mm lens, eye level, both bodies visible from head to at least the knees; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Pushing a cart with five suitcases, phone in hand, having just bumped into him. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 6,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "OTS",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Tranquila, el café era malísimo. Con cinco maletas, ¿se viene a mudar?",
+  "act": "A spilled paper coffee cup in his hand, a friendly half smile.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Over-the-shoulder medium shot, 50mm lens",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Over-the-shoulder medium shot, 50mm lens; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side of the frame. In the foreground at the RIGHT edge, [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is seen ONLY FROM BEHIND: blurred back of the head and one shoulder, face not visible, listening. Only these two people. A spilled paper coffee cup in his hand, a friendly half smile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 7,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "SOLO",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Dos semanas nada más, aunque mi mamá cree que es para siempre.",
+  "act": "Putting the phone in her pocket, tired and almost laughing.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Putting the phone in her pocket, tired and almost laughing. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 8,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Lleva el bolso abierto, señorita. Aquí cualquiera se lo vacía.",
+  "act": "Pointing politely at her open leather bag, friendly.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Pointing politely at her open leather bag, friendly. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 9,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Gracias. No es común que alguien se fije. ¿Cómo se llama?",
+  "act": "Closing the bag, a small surprised smile.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Closing the bag, a small surprised smile. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 10,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Emiliano, para servirle. Y no se preocupe por el café.",
+  "act": "A small warm smile.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. A small warm smile. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 11,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "SOLO",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Sebastian",
+  "vis0": [
+   "Sebastian"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Bienvenida, Jimena. Te esperé un año entero, contando los días.",
+  "act": "Walking toward the camera with a bouquet of roses, a smooth polished smile.",
+  "dur": 6,
+  "vis": [
+   "Sebastian",
+   "Jimena"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Sebastian is on the RIGHT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Walking toward the camera with a bouquet of roses, a smooth polished smile. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 12,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "REA",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": null,
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [],
+  "text": null,
+  "act": "Her smile disappears, she takes a step back.",
+  "dur": 4,
+  "vis": [
+   "Jimena"
+  ],
+  "shot": "Close-up reaction shot, 85mm portrait lens, shallow depth of field",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up reaction shot, 85mm portrait lens, shallow depth of field; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans). Her smile disappears, she takes a step back.. Jimena is completely ALONE in the frame, mouth closed. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 13,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "OTS",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Sebastian"
+  ],
+  "text": "Sebastián, qué sorpresa. Nadie me dijo que vendrías al aeropuerto.",
+  "act": "Stiff and polite.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Sebastian"
+  ],
+  "shot": "Over-the-shoulder medium shot, 50mm lens",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Over-the-shoulder medium shot, 50mm lens; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side of the frame. In the foreground at the LEFT edge, [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) is seen ONLY FROM BEHIND: blurred back of the head and one shoulder, face not visible, listening. Only these two people. Stiff and polite. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 14,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Sebastian",
+  "vis0": [
+   "Sebastian"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Tu mamá organizó una cena esta noche. Mis papás, los tuyos, nosotros.",
+  "act": "Pleased with himself.",
+  "dur": 6,
+  "vis": [
+   "Sebastian",
+   "Jimena"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Sebastian is on the LEFT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Pleased with himself. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 15,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Sebastian"
+  ],
+  "text": "Las familias no se casan, Sebastián. Las personas sí, y yo no.",
+  "act": "Firm.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Sebastian"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Firm. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 16,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "LOW",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Sebastian",
+  "vis0": [
+   "Sebastian"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "¿Este taxista te molesta? Lárgate, tu lata de doce años estorba.",
+  "act": "Pointing at Emiliano with the roses, arrogant.",
+  "dur": 6,
+  "vis": [
+   "Sebastian",
+   "Emiliano"
+  ],
+  "shot": "Subtle low-angle medium shot looking slightly upward, 50mm lens",
+  "move": "Slow, almost imperceptible dolly-in, steady tripod feel, sharp facial focus throughout",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Subtle low-angle medium shot looking slightly upward, 50mm lens; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Sebastian is on the LEFT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Pointing at Emiliano with the roses, arrogant. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 17,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Sebastian"
+  ],
+  "text": "Arranca todos los días, joven. Nunca me ha dejado tirado.",
+  "act": "Calm and polite, not angry.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Sebastian"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the RIGHT side. [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Calm and polite, not angry. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 18,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "CU",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Sebastian"
+  ],
+  "text": "Ya basta, Sebastián. Solo me ayudó con las maletas.",
+  "act": "Turning her back to Sebastián.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Sebastian"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the LEFT side. [Sebastian] (32-year-old adult Mexican man, slicked-back light-brown hair, clean-shaven, light grey blazer over a white shirt, no tie) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Turning her back to Sebastián. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 19,
+  "ch": 2,
+  "tit": "Doce horas antes",
+  "code": "ACAO",
+  "loc": "Aeropuerto",
+  "tm": "MORNING, bright daylight through the glass walls, travelers moving",
+  "who": null,
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [],
+  "text": null,
+  "act": "She walks briskly toward the exit pushing the cart, and Emiliano follows carrying two suitcases.",
+  "dur": 6,
+  "vis": [
+   "Jimena"
+  ],
+  "shot": "Medium-wide shot, 35mm lens, eye level",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium-wide shot, 35mm lens, eye level; shallow depth of field. Location: [Aeropuerto] arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering, MORNING, bright daylight through the glass walls, travelers moving. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans). She walks briskly toward the exit pushing the cart, and Emiliano follows carrying two suitcases.. Jimena is completely ALONE in the frame, mouth closed. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 20,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-EXT",
+  "loc": "Calle",
+  "tm": null,
+  "who": null,
+  "vis0": [],
+  "back": [],
+  "text": null,
+  "act": "The white taxi drives along a colonial avenue under the midday sun, church towers in the distance.",
+  "dur": 4,
+  "vis": [],
+  "shot": "Exterior wide shot, 35mm lens",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Exterior wide shot, 35mm lens; shallow depth of field. Location: [Calle] colonial cobblestone street in Cholula, Puebla,: colorful low houses in yellow and terracotta, wrought-iron balconies, a white sedan taxi parked at the curb, church towers in the distance, no signs, no lettering. No people in frame. The white taxi drives along a colonial avenue under the midday sun, church towers in the distance.. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 21,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-P",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Suba por la avenida del parque y no hable, por favor.",
+  "act": "Sitting in the back seat, looking out the window, tense.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Sitting in the back seat, looking out the window, tense. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 22,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-M",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Como usted diga, señorita. El silencio sale gratis aquí.",
+  "act": "Eyes on the road, a calm smile.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Eyes on the road, a calm smile. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 23,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-P",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "¿Quién pone forros de lana en los asientos de un taxi?",
+  "act": "Touching the woolen seat cover, curious.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Touching the woolen seat cover, curious. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 24,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-M",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Los tejió mi mamá. Dice que un taxi limpio se respeta.",
+  "act": "Proud.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Proud. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 25,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-M",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Mi teléfono suena: es el dueño del cuarto. Le debo un mes.",
+  "act": "A tired smile.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the RIGHT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. A tired smile. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 26,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-P",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Quédese con el cambio. Usted lo necesita más que yo.",
+  "act": "Taking out a few bills.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the LEFT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Taking out a few bills. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 27,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "CAR-M",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Lo justo es lo justo, señorita. Lo que sobra no es mío.",
+  "act": "Gently pushing the bills away.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile",
+  "move": "Static camera inside the car, gentle road vibration only",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium close-up, FRONTAL view of the face, camera mounted on top of the dashboard right in front of the person and pointing back at them, both eyes and both cheeks visible, seat headrest and dark rear window behind the head, NOT a side profile; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the RIGHT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Gently pushing the bills away. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 28,
+  "ch": 3,
+  "tit": "Una carrera tranquila",
+  "code": "ECU",
+  "loc": "Taxi",
+  "tm": "MIDDAY, sun through the windshield, a colonial avenue passing",
+  "who": null,
+  "vis0": [],
+  "back": [],
+  "text": null,
+  "act": "The leather bag left on the back seat as the taxi door closes, a gold ring glinting inside.",
+  "dur": 4,
+  "vis": [],
+  "shot": "Extreme close-up detail shot of the object, 85mm macro-style focus, shallow depth of field",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Extreme close-up detail shot of the object, 85mm macro-style focus, shallow depth of field; shallow depth of field. Location: [Taxi] interior of an old white sedan taxi in a Mexican town: back seat view toward the front, simple dashboard with a small rosary hanging from the mirror, windshield showing a colonial street, warm light; clean and tidy, no lettering, no meter text, MIDDAY, sun through the windshield, a colonial avenue passing. No people in frame. The leather bag left on the back seat as the taxi door closes, a gold ring glinting inside.. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 29,
+  "ch": 4,
+  "tit": "La bolsa olvidada",
+  "code": "GER34",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Regina",
+  "vis0": [
+   "Regina"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Un año sin verte y dejas plantado a Sebastián en el aeropuerto.",
+  "act": "Standing in the hall in the emerald suit and pearls, cold.",
+  "dur": 6,
+  "vis": [
+   "Regina",
+   "Jimena"
+  ],
+  "shot": "Wide three-quarter shot, 35mm lens, eye level, both bodies visible from head to at least the knees",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Wide three-quarter shot, 35mm lens, eye level, both bodies visible from head to at least the knees; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Regina] (56-year-old elegant Mexican woman, black hair with silver streaks pulled into a tight low bun, emerald-green skirt suit, long pearl necklace) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Regina is on the RIGHT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Standing in the hall in the emerald suit and pearls, cold. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 30,
+  "ch": 4,
+  "tit": "La bolsa olvidada",
+  "code": "OTS",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Regina"
+  ],
+  "text": "No voy a fingir un compromiso, mamá. Vine solo dos semanas.",
+  "act": "Standing with her arms crossed, steady.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Regina"
+  ],
+  "shot": "Over-the-shoulder medium shot, 50mm lens",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Over-the-shoulder medium shot, 50mm lens; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the LEFT side of the frame. In the foreground at the RIGHT edge, [Regina] (56-year-old elegant Mexican woman, black hair with silver streaks pulled into a tight low bun, emerald-green skirt suit, long pearl necklace) is seen ONLY FROM BEHIND: blurred back of the head and one shoulder, face not visible, listening. Only these two people. Standing with her arms crossed, steady. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 31,
+  "ch": 4,
+  "tit": "La bolsa olvidada",
+  "code": "SOLO",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Regina"
+  ],
+  "text": "Mi bolso se quedó en el taxi, con el pasaporte y los anillos.",
+  "act": "Searching her pockets, alarmed.",
+  "dur": 8,
+  "vis": [
+   "Jimena",
+   "Regina"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the RIGHT side. [Regina] (56-year-old elegant Mexican woman, black hair with silver streaks pulled into a tight low bun, emerald-green skirt suit, long pearl necklace) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Searching her pockets, alarmed. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 32,
+  "ch": 4,
+  "tit": "La bolsa olvidada",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Regina",
+  "vis0": [
+   "Regina"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "Hija, esa gente no devuelve nada. Olvídate de ese bolso.",
+  "act": "A cold look.",
+  "dur": 6,
+  "vis": [
+   "Regina",
+   "Jimena"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Regina] (56-year-old elegant Mexican woman, black hair with silver streaks pulled into a tight low bun, emerald-green skirt suit, long pearl necklace) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Regina is on the LEFT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. A cold look. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 33,
+  "ch": 4,
+  "tit": "La bolsa olvidada",
+  "code": "ACAO",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": null,
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [],
+  "text": null,
+  "act": "At the heavy wooden door of the hall, Emiliano stands holding the leather bag in both hands.",
+  "dur": 6,
+  "vis": [
+   "Emiliano"
+  ],
+  "shot": "Medium-wide shot, 35mm lens, eye level",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium-wide shot, 35mm lens, eye level; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver). At the heavy wooden door of the hall, Emiliano stands holding the leather bag in both hands.. Emiliano is completely ALONE in the frame, mouth closed. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 34,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "GER34",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jacinto"
+  ],
+  "text": "Buenas noches, señor. Su hija olvidó esto hoy en mi taxi.",
+  "act": "Holding out the leather bag, respectful.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jacinto"
+  ],
+  "shot": "Wide three-quarter shot, 35mm lens, eye level, both bodies visible from head to at least the knees",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Wide three-quarter shot, 35mm lens, eye level, both bodies visible from head to at least the knees; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Holding out the leather bag, respectful. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 35,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "OTS",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jacinto",
+  "vis0": [
+   "Jacinto"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "¿Y cómo supo dónde vivimos? Esta casa no sale en ningún mapa.",
+  "act": "Looking at the bag, then at him.",
+  "dur": 6,
+  "vis": [
+   "Jacinto",
+   "Emiliano"
+  ],
+  "shot": "Over-the-shoulder medium shot, 50mm lens",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Over-the-shoulder medium shot, 50mm lens; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jacinto is on the RIGHT side of the frame. In the foreground at the LEFT edge, [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is seen ONLY FROM BEHIND: blurred back of the head and one shoulder, face not visible, listening. Only these two people. Looking at the bag, then at him. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 36,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "SOLO",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jacinto"
+  ],
+  "text": "La dejé en este portón esta mañana. Me pagó de más.",
+  "act": "Calm.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jacinto"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Calm. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 37,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jacinto",
+  "vis0": [
+   "Jacinto"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Dinero y joyas de familia. ¿Sabe cuántos lo habrían devuelto?",
+  "act": "Curious, studying him.",
+  "dur": 6,
+  "vis": [
+   "Jacinto",
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jacinto is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Curious, studying him. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 38,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jacinto"
+  ],
+  "text": "No sé de los demás, señor. Yo no habría podido dormir.",
+  "act": "Honest.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jacinto"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Honest. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 39,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jacinto",
+  "vis0": [
+   "Jacinto"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Tome algo por la molestia. Nadie trabaja gratis en este mundo.",
+  "act": "Taking out his wallet.",
+  "dur": 6,
+  "vis": [
+   "Jacinto",
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jacinto is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Taking out his wallet. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 40,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jacinto"
+  ],
+  "text": "Ya le dije que no, señor. Gracias.",
+  "act": "A small respectful nod.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jacinto"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. A small respectful nod. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 41,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "SOLO",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jacinto",
+  "vis0": [
+   "Jacinto"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Dígame su nombre completo. Quiero saber con quién hablo.",
+  "act": "Leaning on his cane.",
+  "dur": 6,
+  "vis": [
+   "Jacinto",
+   "Emiliano"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jacinto is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Leaning on his cane. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 42,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jacinto"
+  ],
+  "text": "Mi nombre es Emiliano Cruz, señor. Manejo taxi hace dos años.",
+  "act": "A tiny pause before the surname.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jacinto"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the LEFT side. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. A tiny pause before the surname. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 43,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jacinto",
+  "vis0": [
+   "Jacinto"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Habla como alguien que estudió. Que su hermana me mande su currículum.",
+  "act": "Warm for the first time.",
+  "dur": 6,
+  "vis": [
+   "Jacinto",
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jacinto] (72-year-old Mexican man, thick white hair, short white beard, charcoal cardigan over a cream shirt, wooden cane) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jacinto is on the RIGHT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Warm for the first time. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 44,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Espere, Emiliano. Quiero darle las gracias yo misma.",
+  "act": "Coming down the stairs holding the bag against her chest.",
+  "dur": 6,
+  "vis": [
+   "Jimena",
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is on the LEFT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Coming down the stairs holding the bag against her chest. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 45,
+  "ch": 5,
+  "tit": "La devolución",
+  "code": "CU+DI",
+  "loc": "Hacienda",
+  "tm": "EVENING, warm lamplight, the grand hall",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Jimena"
+  ],
+  "text": "No hay de qué. Solo quería que supiera que no soy ladrón.",
+  "act": "Quiet, looking at her.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Jimena"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Slow, almost imperceptible dolly-in, steady tripod feel, sharp facial focus throughout",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Hacienda] grand reception hall of an elegant old Puebla hacienda: high wooden-beam ceiling, polished stone floor, long dark wooden dining table, tall arched windows with warm light, large hand-painted talavera vases, heavy carved wooden doors; immaculate and expensive, no lettering, EVENING, warm lamplight, the grand hall. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the RIGHT side. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Quiet, looking at her. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 46,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "AER",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": null,
+  "vis0": [],
+  "back": [],
+  "text": null,
+  "act": "A modest courtyard in a working-class neighborhood at night, one lamp lit, a clothesline, an old white taxi parked outside.",
+  "dur": 4,
+  "vis": [],
+  "shot": "Establishing wide shot from a slightly elevated angle, 24mm lens",
+  "move": "Very slow smooth forward drift",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Establishing wide shot from a slightly elevated angle, 24mm lens; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. No people in frame. A modest courtyard in a working-class neighborhood at night, one lamp lit, a clothesline, an old white taxi parked outside.. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 47,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "SOLO",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [
+   "Meche"
+  ],
+  "text": "Mamá, su dueño me ofreció trabajo para Renata, en el grupo Lazcano.",
+  "act": "Sitting on the bench, taking off his cap.",
+  "dur": 6,
+  "vis": [
+   "Emiliano",
+   "Meche"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is on the RIGHT side. [Meche] (45-year-old Mexican woman, short curly dark hair, big gold hoop earrings, fuchsia blouse, denim apron) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Sitting on the bench, taking off his cap. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 48,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "LOW",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": "Meche",
+  "vis0": [
+   "Meche"
+  ],
+  "back": [
+   "Emiliano"
+  ],
+  "text": "Ningún hijo mío trabaja para Lazcano. Tu padre firmó y lo perdimos todo.",
+  "act": "Standing in the doorway in the fuchsia blouse and denim apron, furious and wounded.",
+  "dur": 8,
+  "vis": [
+   "Meche",
+   "Emiliano"
+  ],
+  "shot": "Subtle low-angle medium shot looking slightly upward, 50mm lens",
+  "move": "Slow, almost imperceptible dolly-in, steady tripod feel, sharp facial focus throughout",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Subtle low-angle medium shot looking slightly upward, 50mm lens; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. [Meche] (45-year-old Mexican woman, short curly dark hair, big gold hoop earrings, fuchsia blouse, denim apron) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Meche is on the LEFT side. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) on the RIGHT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Standing in the doorway in the fuchsia blouse and denim apron, furious and wounded. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 49,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "SOLO",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": "Amparo",
+  "vis0": [
+   "Amparo"
+  ],
+  "back": [
+   "Meche"
+  ],
+  "text": "Hay historias con más de una firma, hijo. Pero no esta noche.",
+  "act": "Appearing at the kitchen door in her lilac blouse, calm.",
+  "dur": 6,
+  "vis": [
+   "Amparo",
+   "Meche"
+  ],
+  "shot": "Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Medium shot from the chest up, 50mm lens, eye level, the location clearly visible behind; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. [Amparo] (74-year-old Mexican grandmother, long grey braid over one shoulder, round glasses, lilac embroidered blouse, cream apron) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Amparo is on the RIGHT side. [Meche] (45-year-old Mexican woman, short curly dark hair, big gold hoop earrings, fuchsia blouse, denim apron) on the LEFT side, turned away from the camera in three-quarter back view, listening silently. Exactly 2 people. Appearing at the kitchen door in her lilac blouse, calm. VERY IMPORTANT: the camera is placed behind the listener, so the listener is nearer to the camera with the back fully turned to it, and the speaker stands farther away facing STRAIGHT toward the camera: full frontal face, both eyes visible, NOT a side profile. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 50,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "ECU",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": null,
+  "vis0": [],
+  "back": [],
+  "text": null,
+  "act": "An old photograph in a worn wooden drawer: two men shaking hands, one of them with a wooden cane.",
+  "dur": 4,
+  "vis": [],
+  "shot": "Extreme close-up detail shot of the object, 85mm macro-style focus, shallow depth of field",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Extreme close-up detail shot of the object, 85mm macro-style focus, shallow depth of field; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. No people in frame. An old photograph in a worn wooden drawer: two men shaking hands, one of them with a wooden cane.. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 51,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "CU",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": "Emiliano",
+  "vis0": [
+   "Emiliano"
+  ],
+  "back": [],
+  "text": "Todavía no, papá. Primero debo saber cuál firma fue falsa.",
+  "act": "Alone under the lamp, holding the photograph, a whisper.",
+  "dur": 6,
+  "vis": [
+   "Emiliano"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Locked-off static camera, cinema tripod stability, zero jitter",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. [Emiliano] (34-year-old adult Mexican man, short dark hair, neatly trimmed short beard, grey button shirt with sleeves rolled to the elbows, dark vest, taxi driver) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Emiliano is completely ALONE in the frame; no other person, not even a partial body or shoulder at the edges. Camera slightly to the left of the face. Alone under the lamp, holding the photograph, a whisper. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ },
+ {
+  "n": 52,
+  "ch": 6,
+  "tit": "El apellido",
+  "code": "CU+DI",
+  "loc": "Patio",
+  "tm": "NIGHT, a single warm lamp, a modest courtyard house",
+  "who": "Jimena",
+  "vis0": [
+   "Jimena"
+  ],
+  "back": [],
+  "text": "Emiliano Orozco, ¿verdad? Mi padre guarda una carta con tu apellido.",
+  "act": "At the courtyard gate at night, holding a small envelope, serious.",
+  "dur": 6,
+  "vis": [
+   "Jimena"
+  ],
+  "shot": "Close-up of the face, 85mm portrait lens, creamy bokeh background",
+  "move": "Slow, almost imperceptible dolly-in, steady tripod feel, sharp facial focus throughout",
+  "img_prompt": "Photorealistic cinematic vertical 9:16 film still, natural skin texture, like a high-end Mexican streaming drama series, warm golden light, Puebla colonial setting. Close-up of the face, 85mm portrait lens, creamy bokeh background; shallow depth of field. Location: [Patio] sunny courtyard of a modest old house in Cholula, Puebla: terracotta floor, clay pots of geraniums and herbs, a worn wooden bench, a lemon tree, colorful painted wall, a clothesline, no people, no lettering, NIGHT, a single warm lamp, a modest courtyard house. [Jimena] (28-year-old adult Mexican woman, long wavy black hair, warm brown eyes, terracotta-orange knit long-sleeve top, dark blue jeans) is the main subject, in sharp focus, face clearly visible and turned toward the camera, speaking, mouth slightly open mid-sentence, looking just past the lens. Jimena is completely ALONE in the frame; no other person, not even a partial body or shoulder at the edges. Camera slightly to the right of the face. At the courtyard gate at night, holding a small envelope, serious. Everyone is fully and modestly dressed, adults keep a respectful distance and nobody touches anybody. ONE single cinematic still, not a reference sheet, no split panels. Correct human anatomy: every person has exactly two arms and two hands attached to their own body; no extra or detached limbs. No subtitles, no captions, no on-screen text, no watermark, no letters, numbers or words written anywhere in the frame; papers and signs stay blank or unreadable. No particles, dust, sparkles or visual effects."
+ }
+]

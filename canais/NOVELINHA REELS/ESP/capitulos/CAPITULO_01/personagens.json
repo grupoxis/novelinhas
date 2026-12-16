@@ -54,6 +54,13 @@
    "altura": "1,80 m",
    "base": "Emiliano",
    "desc": "the same 34-year-old adult man as in the reference image, same face, same short dark hair and trimmed short beard, now wearing a well-tailored charcoal three-piece suit, white shirt, no tie, black polished shoes"
+  },
+  {
+   "tag": "JimenaNovia",
+   "label": "JIMENA (NOVIA)",
+   "altura": "1,64 m",
+   "base": "Jimena",
+   "desc": "the same 28-year-old adult woman as in the reference image, same face and long wavy black hair now pinned up under a short veil, wearing a modest elegant long-sleeve white wedding dress with a high closed neckline and a long skirt, white low-heeled shoes"
   }
  ],
  "locs": [
@@ -88,6 +95,10 @@
   {
    "tag": "Cafe",
    "desc": "cozy traditional cafe on a colonial plaza in Puebla in the morning: small wooden tables, clay cups, bread basket, arches with potted plants, soft light, no signs, no lettering"
+  },
+  {
+   "tag": "Aeropuerto",
+   "desc": "arrivals hall of a modern airport in a Mexican city in daylight: bright glass walls, polished floor, luggage carts, blurred travelers far in the background, no signs, no screens, no lettering"
   }
  ],
  "loc_aspect": "9:16"

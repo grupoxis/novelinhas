@@ -1,0 +1,58 @@
+# 1 | Dígame su precio | Hacienda | EVENING, warm lamplight, the grand hall of a rich house
+SOLO|Jacinto||Todo el mundo tiene un precio, joven. Dígame el suyo.|Standing in the hall with his wooden cane, cold and amused.
+CU|Emiliano||Que su hija sepa que no le robé. Ese es mi precio.|Standing in the hall holding nothing, calm, eyes straight ahead.
+REA|Jimena|||At the top of the stairs, she watches them, stunned.
+# 2 | Doce horas antes | Aeropuerto | MORNING, bright daylight through the glass walls, travelers moving
+AER||||The arrivals hall of a modern airport in the morning, travelers with suitcases, bright glass walls.
+GER34|Jimena|Emiliano|Perdón, no lo vi. Venía discutiendo con mi mamá por mensajes.|Pushing a cart with five suitcases, phone in hand, having just bumped into him.
+OTS|Emiliano|Jimena|Tranquila, el café era malísimo. Con cinco maletas, ¿se viene a mudar?|A spilled paper coffee cup in his hand, a friendly half smile.
+SOLO|Jimena|Emiliano|Dos semanas nada más, aunque mi mamá cree que es para siempre.|Putting the phone in her pocket, tired and almost laughing.
+CU|Emiliano|Jimena|Lleva el bolso abierto, señorita. Aquí cualquiera se lo vacía.|Pointing politely at her open leather bag, friendly.
+CU|Jimena|Emiliano|Gracias. No es común que alguien se fije. ¿Cómo se llama?|Closing the bag, a small surprised smile.
+CU|Emiliano|Jimena|Emiliano, para servirle. Y no se preocupe por el café.|A small warm smile.
+SOLO|Sebastian|Jimena|Bienvenida, Jimena. Te esperé un año entero, contando los días.|Walking toward the camera with a bouquet of roses, a smooth polished smile.
+REA|Jimena|||Her smile disappears, she takes a step back.
+OTS|Jimena|Sebastian|Sebastián, qué sorpresa. Nadie me dijo que vendrías al aeropuerto.|Stiff and polite.
+CU|Sebastian|Jimena|Tu mamá organizó una cena esta noche. Mis papás, los tuyos, nosotros.|Pleased with himself.
+CU|Jimena|Sebastian|Las familias no se casan, Sebastián. Las personas sí, y yo no.|Firm.
+LOW|Sebastian|Emiliano|¿Este taxista te molesta? Lárgate, tu lata de doce años estorba.|Pointing at Emiliano with the roses, arrogant.
+CU|Emiliano|Sebastian|Arranca todos los días, joven. Nunca me ha dejado tirado.|Calm and polite, not angry.
+CU|Jimena|Sebastian|Ya basta, Sebastián. Solo me ayudó con las maletas.|Turning her back to Sebastián.
+ACAO|Jimena|||She walks briskly toward the exit pushing the cart, and Emiliano follows carrying two suitcases.
+# 3 | Una carrera tranquila | Taxi | MIDDAY, sun through the windshield, a colonial avenue passing
+CAR-EXT@Calle||||The white taxi drives along a colonial avenue under the midday sun, church towers in the distance.
+CAR-P|Jimena|Emiliano|Suba por la avenida del parque y no hable, por favor.|Sitting in the back seat, looking out the window, tense.
+CAR-M|Emiliano|Jimena|Como usted diga, señorita. El silencio sale gratis aquí.|Eyes on the road, a calm smile.
+CAR-P|Jimena|Emiliano|¿Quién pone forros de lana en los asientos de un taxi?|Touching the woolen seat cover, curious.
+CAR-M|Emiliano|Jimena|Los tejió mi mamá. Dice que un taxi limpio se respeta.|Proud.
+CAR-M|Emiliano|Jimena|Mi teléfono suena: es el dueño del cuarto. Le debo un mes.|A tired smile.
+CAR-P|Jimena|Emiliano|Quédese con el cambio. Usted lo necesita más que yo.|Taking out a few bills.
+CAR-M|Emiliano|Jimena|Lo justo es lo justo, señorita. Lo que sobra no es mío.|Gently pushing the bills away.
+ECU||||The leather bag left on the back seat as the taxi door closes, a gold ring glinting inside.
+# 4 | La bolsa olvidada | Hacienda | EVENING, warm lamplight, the grand hall
+GER34|Regina|Jimena|Un año sin verte y dejas plantado a Sebastián en el aeropuerto.|Standing in the hall in the emerald suit and pearls, cold.
+OTS|Jimena|Regina|No voy a fingir un compromiso, mamá. Vine solo dos semanas.|Standing with her arms crossed, steady.
+SOLO|Jimena|Regina|Mi bolso se quedó en el taxi, con el pasaporte y los anillos.|Searching her pockets, alarmed.
+CU|Regina|Jimena|Hija, esa gente no devuelve nada. Olvídate de ese bolso.|A cold look.
+ACAO|Emiliano|||At the heavy wooden door of the hall, Emiliano stands holding the leather bag in both hands.
+# 5 | La devolución | Hacienda | EVENING, warm lamplight, the grand hall
+GER34|Emiliano|Jacinto|Buenas noches, señor. Su hija olvidó esto hoy en mi taxi.|Holding out the leather bag, respectful.
+OTS|Jacinto|Emiliano|¿Y cómo supo dónde vivimos? Esta casa no sale en ningún mapa.|Looking at the bag, then at him.
+SOLO|Emiliano|Jacinto|La dejé en este portón esta mañana. Me pagó de más.|Calm.
+CU|Jacinto|Emiliano|Dinero y joyas de familia. ¿Sabe cuántos lo habrían devuelto?|Curious, studying him.
+CU|Emiliano|Jacinto|No sé de los demás, señor. Yo no habría podido dormir.|Honest.
+CU|Jacinto|Emiliano|Tome algo por la molestia. Nadie trabaja gratis en este mundo.|Taking out his wallet.
+CU|Emiliano|Jacinto|Ya le dije que no, señor. Gracias.|A small respectful nod.
+SOLO|Jacinto|Emiliano|Dígame su nombre completo. Quiero saber con quién hablo.|Leaning on his cane.
+CU|Emiliano|Jacinto|Mi nombre es Emiliano Cruz, señor. Manejo taxi hace dos años.|A tiny pause before the surname.
+CU|Jacinto|Emiliano|Habla como alguien que estudió. Que su hermana me mande su currículum.|Warm for the first time.
+CU|Jimena|Emiliano|Espere, Emiliano. Quiero darle las gracias yo misma.|Coming down the stairs holding the bag against her chest.
+CU+DI|Emiliano|Jimena|No hay de qué. Solo quería que supiera que no soy ladrón.|Quiet, looking at her.
+# 6 | El apellido | Patio | NIGHT, a single warm lamp, a modest courtyard house
+AER||||A modest courtyard in a working-class neighborhood at night, one lamp lit, a clothesline, an old white taxi parked outside.
+SOLO|Emiliano|Meche|Mamá, su dueño me ofreció trabajo para Renata, en el grupo Lazcano.|Sitting on the bench, taking off his cap.
+LOW|Meche|Emiliano|Ningún hijo mío trabaja para Lazcano. Tu padre firmó y lo perdimos todo.|Standing in the doorway in the fuchsia blouse and denim apron, furious and wounded.
+SOLO|Amparo|Meche|Hay historias con más de una firma, hijo. Pero no esta noche.|Appearing at the kitchen door in her lilac blouse, calm.
+ECU||||An old photograph in a worn wooden drawer: two men shaking hands, one of them with a wooden cane.
+CU|Emiliano||Todavía no, papá. Primero debo saber cuál firma fue falsa.|Alone under the lamp, holding the photograph, a whisper.
+CU+DI|Jimena||Emiliano Orozco, ¿verdad? Mi padre guarda una carta con tu apellido.|At the courtyard gate at night, holding a small envelope, serious.
