@@ -1,0 +1,74 @@
+# 1 | La acusación | Oficina | cold grey morning
+GER34|Leonel|Fernanda|Revisen su bolsa. La mesera se está llevando los papeles de la empresa.|pointing toward the camera, cold and sure
+MCU|Fernanda||Ábrela tú, Alonso. Pero si la abres, me pierdes hoy mismo.|holding a canvas bag against her chest, eyes blazing
+CU+DI|Alonso||Necesito verlo con mis propios ojos, Fernanda. Entrégame la bolsa.|torn, slowly extending his hand
+ACAO|Fernanda||| she drops the canvas bag on the walnut desk and coins and a folded napkin spill out
+# 2 | La servilleta | Fonda | bright morning, three weeks earlier
+AER@Plaza|||| the quiet cobblestone plaza with its fountain on a sunny morning
+SOLO|Fernanda||¿Cómo que no puedes, Rubio? La boda es mañana y ya confirmé dos.|phone on her ear behind the counter, furious
+MCU|Fernanda||Mi tía cree que tengo novio formal desde hace ocho meses.|pacing with a tray
+CU|Fernanda||Necesito uno para mañana. Alto, educado y que mienta bonito.|half joking, desperate, to the ceiling
+GER34|Alonso|Fernanda|Yo soy alto, soy educado y mañana no tengo absolutamente nada.|rising from a small table with a clay mug
+OTS|Fernanda|Alonso|¿Y desde cuándo los clientes escuchan conversaciones que no les importan?|hand on hip, chin up
+CU|Alonso||Desde que usted grita. Me llamo Alonso y puedo ayudarla.|dry, adjusting his glasses
+MCU|Fernanda||¿Ayudarme? Las cosas gratis salen caras. ¿Qué quiere a cambio?|suspicious, narrowing her eyes
+LOW|Alonso||Un día donde nadie me pida dinero ni me diga que sí.|serious, hands in pockets
+CU|Fernanda||Trato hecho, pero se firma. Aquí no confiamos en palabras.|slapping a paper napkin on the counter
+2S|Alonso|Fernanda|Cláusula única: ninguno de los dos se enamora. ¿Está de acuerdo?|writing on the napkin with a pen
+CU|Fernanda||Firme tranquilo, licenciado. Usted ni siquiera es mi tipo.|taking the napkin, mischievous smile
+# 3 | La boda | Boda | bright afternoon on the lake
+ACAO|FernandaGala,Alonso||| the couple walks arm in arm along the wooden deck under the white flower arch
+GER34|Eloisa|Alonso|Con que usted existe. ¿Y qué le vio a mi sobrina?|snapping her folding fan
+OTS|Alonso|Eloisa|Que me regañó antes de saber mi nombre, señora. Eso vale oro.|calm, small bow of the head
+CU|Eloisa||Me gusta usted. Los otros salían corriendo con su carácter.|pleased, fanning herself
+LOW|Adrian||¿Este es el nuevo, Fer? Se ve que no le conoces las deudas.|smug, glass of lemonade in hand
+CU|FernandaGala||Las pago trabajando, Adrián. Tú todavía le debes a mi tía.|sharp proud smile
+SOLO|Melissa||Qué raro, prima. Ni una sola foto juntos en ocho meses.|tilting her head, phone in hand
+CU|Alonso||Las buenas me las quedo yo. No todo se presume.|smooth, not blinking
+ACAO|FernandaGala,Alonso||| they dance slowly on the deck, she steps on his shoe and both laugh
+CUOTS|Alonso|FernandaGala|Bailas como si estuvieras peleando. Y me está gustando perder.|close to her ear, amused
+CU|FernandaGala||Cuidado, Alonso. Firmaste una servilleta y yo la traigo guardada.|warning, but blushing
+# 4 | El muelle | Muelle | blue hour with lanterns
+2S|FernandaGala|Alonso|Mi hermano Iker estudia medicina. Por eso doblo turnos, no por gusto.|sitting at the end of the pier, shoes off
+CU|Alonso||En mi casa todos comen juntos y nadie se mira.|staring at the water
+CU+DI|FernandaGala||Entonces no tienes familia, tienes juntas con comida. Qué triste.|soft honest compassion
+MCU|Alonso||Nadie me había dicho algo así sin pedirme un favor después.|moved, taking off his glasses
+# 5 | El apellido | Boda | late golden afternoon
+SOLO|Melissa||¡Miren la revista! Su novio es Alonso Berlanga, el de los bancos.|showing the phone screen to the guests, excited
+CU|Eloisa||¿Berlanga? Siéntate aquí conmigo, hijito, que te sirvo primero.|suddenly sweet, pulling out a chair
+LOW|Adrian||Lo alquiló, tía. Una mesera no consigue un hombre así.|bitter, arms crossed
+CU|Alonso||Me ofrecí yo. Y tuve que insistir para que aceptara.|firm, jaw tight
+MCU|FernandaGala||Hace un minuto era una mentirosa y ahora soy el orgullo.|bitter laugh, wet eyes
+CU|FernandaGala||Y tú, callado todo el día. ¿Te divertía verme contar monedas?|hurt and angry, facing him
+REA|Alonso||| he lowers his eyes, unable to answer, the lake behind him
+# 6 | Los ojos del barrio | Oficina | bright morning, days later
+GER34|Alonso|Fernanda|No te ofrezco dinero. Te ofrezco leer lo que mi gente no lee.|sliding a thick folder across the desk
+OTS|Fernanda|Alonso|¿Y qué va a ver una mesera que no vean tus licenciados?|arms crossed, doubtful
+CU|Alonso||Personas. Ellos solamente ven números, y yo también me acostumbré.|earnest
+LOW|Isidro||Fer, mija, el banco dice que mi casita ya no es mía.|trembling, showing a paper
+SOLO|Fernanda||Aquí dice que si se atrasa una vez, pierde todo, don Isidro.|reading with a finger on the line, alarmed
+CU+DI|Fernanda||Y arriba está el nombre de la empresa de Alonso. No puede ser.|stunned, the paper shaking
+MCU|Fernanda||Alonso, esto lo firmaron cuarenta vecinos míos. ¿Tú lo sabías?|placing the paper on the desk
+CUOTS|Leonel|Fernanda|Termina tu café y vete, niña. Hay cosas que no entiendes.|leaning in, icy smile
+CU|Fernanda||Entiendo perfecto. Usted les vendió una trampa con letra chiquita.|unafraid, chin raised
+# 7 | La bolsa | Oficina | cold grey morning
+MCU|Alonso||Dentro no hay papeles. Solo monedas y nuestra servilleta.|holding the napkin, ashamed
+CU|Fernanda||Se rompió la única cláusula, Alonso. Yo sí me enamoré. Lástima.|tears, voice steady
+ACAO|Fernanda||| she walks out through the glass door without taking the bag
+SOLO|Jazmin||La copia la traía yo. Don Isidro me la dio anoche.|storming in, waving a paper
+LOW|Alonso||Leonel, hoy se cancelan los cuarenta contratos y usted se va.|standing tall behind the desk, furious and cold
+CU|Leonel||Vas a perder millones por una mesera y unos viejos.|scornful, gathering his briefcase
+CU+DI|Alonso||Ya perdí lo único que no sabía cómo comprar.|quiet, looking at the napkin
+# 8 | La cena | Patio | warm evening
+GER34|Melissa|Fernanda|¿Y tu banquero, prima? ¿Ya se le venció el alquiler?|seated at the long table, mocking
+OTS|Fernanda|Melissa|Se acabó, Melissa. Y prefiero sola que fingiendo contigo.|standing, calm and dignified
+CU|Eloisa||Yo te cambié de silla por un apellido. Perdóname, hija.|closing her fan, ashamed
+MCU|Fernanda||La quiero igual, tía. Pero mañana usted lava los platos.|tearful smile
+# 9 | Con cláusula nueva | Fonda | sunny morning, one year later
+AER@Plaza|||| the cobblestone plaza full of flowers on a bright morning, one year later
+SOLO|Isidro||Un año sin deudas, mija. Y el café de hoy lo pago yo.|raising a clay mug, happy
+GER34|Alonso|Fernanda|Vengo a pedir trabajo. Dicen que la dueña es de carácter.|standing at the door holding a mustard apron, no blazer
+OTS|Fernanda|Alonso|La dueña no contrata hombres que dudan de ella, señor Berlanga.|wiping the counter, not smiling
+CU+DI|Alonso||Dudé un minuto y lo he pagado cada mañana de este año.|sincere, holding the old folded napkin
+CU|Fernanda||Entonces firme otra vez. Cláusula única: aquí sí se vale enamorarse.|radiant smile, offering a new napkin
+REA|Alonso||| he smiles with wet eyes and takes the pen

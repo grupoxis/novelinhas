@@ -1,0 +1,68 @@
+# 1 | La amenaza | Corredor | night, warm lantern light
+CU|Fermin||Vuelve a ver al hijo de Cordero, Alma, y dejas de ser mi hija.|furious, jaw tight, pointing with one finger
+CU+DI|Alma||Pues mírelo bien, papá, porque ese hombre va a ser mi marido.|chin raised, eyes shining, not a step back
+REA|Fermin||| the father stares, speechless and pale
+# 2 | La yegua blanca | Roble | bright afternoon
+ACAO|Alma||| the young woman gallops on a white mare across the open plain toward a giant oak tree
+LOW|Damian||Esta yegua saltó mi cerca, señorita. En mis tierras, lo que entra se queda.|holding the reins of the white mare, teasing half smile
+OTS|Alma|Damian|Suelte esa rienda, vaquero, o le enseño a caerse de su propio caballo.|hands on hips, sharp and fearless
+CU|Damian||Qué carácter. ¿Y cómo piensa hacerlo, si ni siquiera me alcanza?|amused, raising one eyebrow
+CUOTS|Alma|Damian|Una carrera hasta el roble. Si gano, me llevo mi yegua y su orgullo.|challenging smile, stepping closer
+ACAO|Alma||| the young woman rides the white mare at full speed, hair and pink dress flying, the oak tree ahead
+2S|Damian|Alma|Me ganó limpio. Dígame al menos cómo se llama, señorita.|out of breath, smiling, holding his black hat
+CU|Alma||Mi nombre no se regala, vaquero. Vuelva mañana y gáneselo.|flirty, proud, looking back over her shoulder
+# 3 | El nombre prohibido | Cocina | morning light
+GER34|Chayo|Alma|Niña, ¿ese vaquero suyo viste de negro y monta un caballo negro?|worried, drying a clay cup with a cloth
+OTS|Alma|Chayo|Sí, Nana. ¿Y por qué se le puso la cara tan blanca?|smile fading
+CU+DI|Chayo||Porque es Damián Cordero. El hijo del hombre que su padre más odia.|grave, low voice
+REA|Alma||| she slowly lowers a wild flower she was holding, stunned
+# 4 | Bajo el roble | Roble | golden sunset
+OTS|Alma|Damian|Ya sé quién es usted. Y aun así vine, Damián Cordero.|firm, eyes wet
+CU|Damian||Y usted es la hija de don Fermín. Esto es imposible, Alma.|troubled, shaking his head
+CUOTS|Alma|Damian|Imposible es que yo obedezca. Dígame que no siente nada y me voy.|daring him, very close
+CU|Damian||Lo siento todo. Y no hay cerca que me aparte de usted.|sincere, intense
+ACAO|Evaristo||| a man hidden behind a mesquite bush watches them with narrowed eyes
+# 5 | La traición | Corredor | evening, lantern light
+SOLO|Evaristo||Patrón, la niña Alma se ve a escondidas con el muchacho de Cordero.|holding his hat, false humble face
+CU|Fermin||Veinte años cuidando mi casa de esa gente, y mi propia hija les abre.|hurt and angry
+OTS|Alma|Fermin|Nunca me ha dicho por qué lo odia, papá. Ni una sola vez.|standing firm, arms at her sides
+LOW|Fermin||Porque Rogelio Cordero me robó el dinero de todo nuestro ganado.|bitter, hitting his own chest
+CU+DI|Alma||¿Nuestro ganado? ¿Entonces ustedes dos eran socios, papá?|realizing, lips parted
+# 6 | La otra casa | Estudio | night, oil lamp
+GER34|Damian|Rogelio|Padre, ¿es verdad que usted y don Fermín fueron como hermanos?|serious, standing before the desk
+CU|Rogelio||Fuimos. Hasta que él se quedó con el dinero y me llamó ladrón.|old pain, looking at the lamp
+OTS|Damian|Rogelio|¿Y si ninguno de los dos lo tomó, padre? ¿Lo pensó alguna vez?|leaning forward
+REA|Rogelio||| the old man freezes, the question hits him
+# 7 | La hoja arrancada | Establo | morning, sun beams through the boards
+2S|Toño|Pili|En el baúl de su patrón debe haber algo, señorita Pili. Búsquelo.|whispering, urgent
+SOLO|Pili||Mire, un recibo. El dinero completo lo recibió el capataz, don Rufino.|holding an old yellow paper, amazed
+CU|Alma||Rufino era el padre de Evaristo. Ahora entiendo por qué me vigila.|cold, sharp eyes, holding the old paper
+OTS|Damian|Alma|Un papel viejo no basta. Ellos necesitan oírlo de su propia boca.|thoughtful
+CUOTS|Alma|Damian|Entonces corremos la carrera. Y en la meta, ese hombre habla.|determined, confident smile
+CU|Damian||Lleve su listón rosado en mi rienda. Así corro con usted.|tender, holding a pink ribbon
+# 8 | La silla | Establo | early morning, cold light
+SOLO|Evaristo||Una hebilla floja, y esa muchachita no llega a preguntar nada.|sinister whisper, looking over his shoulder
+ACAO|Evaristo||| close view of the man hands loosening the leather strap buckle of a saddle on the white mare
+MCU|Chayo||Que la Virgen la acompañe, mi niña. Algo me dice que tenga cuidado.|making a blessing gesture, anxious
+MCU|Alma||Quien debe tener cuidado es el que ha mentido veinte años, Nana.|putting on her riding gloves, fierce
+# 9 | La carrera | Pista | bright noon, festive flags
+AER|||| riders on horses galloping across a wide dirt track toward a giant oak, dust rising, colorful flags
+CU|Toño||¡Patrón, aflojaron la silla de la niña Alma! Yo lo vi.|desperate, shouting
+CU|Fermin||¡Mi hija! Rogelio, por lo que más quieras, que tu muchacho la alcance.|terrified, all pride gone
+CU|Alma||Damián, la silla se me va. ¡No me deje caer!|frightened but holding on, riding
+CU|Damian||Deme la mano, Alma. La carrera no me importa, usted sí.|reaching out his hand while riding, intense
+ACAO|Damian,Alma||| both ride together on the black horse, she sits sideways in front of him, the horse trots calmly toward the oak
+# 10 | La confesión | Roble | late afternoon
+OTS|Alma|Evaristo|Mírame a los ojos, Evaristo. Tu padre se quedó con ese dinero.|holding up the old paper, unstoppable
+CU|Evaristo||Sí. Él lo guardó, y yo arranqué la hoja para que nadie supiera.|cornered, sweating, looking down
+MCU|Rogelio||Veinte años odiando a mi hermano por una mentira de otro.|broken voice, removing his hat
+CU|Fermin||Perdóname, Rogelio. Te llamé ladrón delante de todo el valle.|tears in his eyes
+2S|Rogelio|Fermin|Perdóname tú a mí, compadre. Fuimos dos viejos muy tercos.|offering his hand, emotional
+CU|Fermin||Muchacho, salvaste a mi hija. Eso no se paga con nada.|grateful, softened
+CU|Damian||No quiero pago, don Fermín. Quiero su permiso para casarme con ella.|respectful, hat in hand
+CU+DI|Alma||El permiso lo doy yo, vaquero. Y la respuesta es sí.|radiant proud smile, tears of joy
+ACAO|Fermin,Rogelio||| the two old men pull down a section of the wooden fence together and laugh
+CUOTS|Damian|Alma|Ya no hay cerca, Alma. ¿Y ahora hasta dónde quiere llegar?|warm smile
+CU|Alma||Hasta donde se acabe el llano. Pero esta vez, alcánceme si puede.|playful, wicked smile, gathering the reins
+ACAO|Alma||| she gallops away on her white mare across the golden plain, the oak behind
+REA|Damian||| he laughs, puts on his black hat and turns toward his horse

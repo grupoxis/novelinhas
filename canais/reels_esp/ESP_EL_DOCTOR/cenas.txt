@@ -1,0 +1,42 @@
+# 1 | El café | Corredor | bright morning
+CU|Efrain||¡Suelta esa taza! Ese café es para el doctor, no para un mugroso.|furious, pointing at the clay mug in front of him
+OTS|Barragan|Efrain|Disculpe, joven. Vine caminando desde la central, nomás espero a alguien.|calm, lowering the clay mug
+LOW|Efrain||¿Esperando a quién? Esto es un rancho, no parada de camiones.|hands on his silver belt buckle
+CU|Nayeli||No le haga caso, señor. Tome este pan, está calientito.|offering a sweet bread roll with a shy smile
+MCU|Barragan||Dios se lo pague, muchacha. Salí de madrugada y sin comer nada.|grateful, holding the sweet bread
+GER34|Efrain|Nayeli|¡Nayeli! Ese pan es de la mesa de mi mamá.|shouting, red with anger
+OTS|Nayeli|Efrain|Es mío, don Efraín. Yo lo traje desde mi casa.|clutching her apron, firm but scared
+CU|Efrain||¿Es tuyo? Pues ahora es de las gallinas, por igualada.|snatching the bread with a mean smile
+ACAO|Efrain||| he tosses the sweet bread roll down onto the dirt yard
+SOLO|Efrain||Hoy llega el mejor doctor del estado a ver a mi madre.|proud, straightening his collar
+CU|Efrain||Así que no quiero lodo en mi corredor. ¡Fuera de aquí!|pointing to the road
+MCU|Barragan||No hace falta gritar, joven. Yo espero allá en el portón.|quiet dignity, adjusting his satchel
+# 2 | El portón | Porton | late morning
+CUOTS|Nayeli|Barragan|Le traje otro café, señor. Este nadie se lo va a quitar.|holding out a clay mug with both hands
+CU|Barragan||Te va a costar caro, hija. Ese patrón no perdona.|worried, receiving the mug
+OTS|Nayeli|Barragan|Que me descuente el día. ¿Y tanto lodo? ¿Se cayó?|tilting her head, curious
+SOLO|Barragan||No me caí. Ayudé a un señor con su carreta atorada.|smiling, brushing his muddy sleeve
+CU|Nayeli||¿Carreta de elotes, con un burrito blanco? ¡Es mi papá!|eyes wide, hand on her chest
+2S|Barragan|Nayeli|Tu papá se detuvo tres veces para agarrar aire. ¿Duerme acostado?|serious, leaning on the wooden gate
+CU|Nayeli||Duerme sentado. Dice que acostado le falta el aire.|sad, looking down
+CU+DI|Barragan||¿Y se le hinchan los pies en la tarde? Es el corazón cansado.|intent professional gaze
+OTS|Nayeli|Barragan|Lleva un año esperando consulta, señor. ¿Usted es enfermero?|hopeful and confused
+CU|Barragan||Llevo veinte años viendo corazones. Tu papá va a estar bien.|kind confident smile
+MCU|Nayeli||Oiga, usted habla igualito que el doctor que están esperando.|squinting, half smiling
+# 3 | La llamada | Corredor | noon
+SOLO|Rocio||Efraín, ¿dónde está el doctor Barragán? Mamá pregunta desde temprano.|coming out of the house, anxious
+MCU|Efrain||Se le hizo tarde, hermana. Esos doctores llegan en carrazo.|leaning on a wooden column, relaxed
+OTS|Rocio|Efrain|Viene en autobús, Efraín. ¿No mandaste a recogerlo a la central?|hands on hips, scolding
+CU|Efrain||¡Híjole, se me olvidó! Ahorita mismo le marco.|slapping his forehead, phone in hand
+SOLO|Efrain||Doctor Barragán, habla Efraín, del rancho. ¿Todavía viene muy lejos?|on the phone, sweet polite voice
+CU@Porton|Barragan||No, Efraín. Estoy sentado aquí mismo, en su portón.|on the phone, calm, looking at the camera
+CU+DI|Efrain||¿El doctor es usted? ¿El señor del lodo?|the phone lowering from his ear, face pale
+MCU@Porton|Barragan||El mismo que corriste de tu corredor hace un rato.|standing slowly, steady eyes
+# 4 | El café nuevo | Corredor | noon
+LOW|Efrain||Doctor, por lo que más quiera, perdóneme. Mi madre lo espera.|hat in hands, begging
+OTS|Barragan|Efrain|La voy a atender. Tu madre no tiene la culpa del hijo.|cold and composed
+CU|Barragan||Nayeli, ve por tu papá. Hoy atiendo a los dos aquí.|warm, turning to the side
+REA|Nayeli||| her eyes fill with happy tears and she covers her mouth
+ACAO@Porton|Melquiades,Nayeli||| the girl with the braid walks arm in arm with her elderly father through the wooden gate
+CU|Barragan||Y tú, Efraín, pon café nuevo. Ahora es para su papá.|slight smile, pointing at the clay coffee pot
+REA|Efrain||| he stares at the coffee pot, humiliated, and slowly picks it up

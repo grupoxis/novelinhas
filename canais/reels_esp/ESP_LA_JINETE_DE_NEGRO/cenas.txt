@@ -1,0 +1,81 @@
+# 1 | La caída del pañuelo | Sierra | late golden sunset, long shadows
+CU|Gael||La ladrona más buscada de la sierra tiene la cara de mi novia muerta.|shocked, eyes wide, completely frozen, his hand still half raised
+CU|Catalina||Enterraste una caja vacía, Gael. Y ni siquiera te atreviste a abrirla.|chin raised, defiant half smile, the black bandana lowered around her neck
+OTS|Gael|Catalina|Yo te lloré cinco años, Catalina. Cinco años enteros frente a tu tumba.|voice breaking, eyes wet
+CU+DI|Catalina|Gael|Y mientras llorabas, trabajabas para el hombre que me quiso enterrar viva.|cold fierce stare
+REA|Gael||| the man takes a slow step back, stunned, lips parted
+GER34|Catalina|Gael|La mina no se cayó sola. Don Baltasar mandó ponerle la pólvora.|standing tall, hands on her belt
+OTS|Gael|Catalina|Don Baltasar es mi patrón. Lo que dices es muy grave.|frowning, shaking his head
+LOW|Catalina|Gael|Grave es que treinta mineros sigan ahí abajo y él siga brindando.|intense, pointing at herself then down to the ground
+ACAO|Rufino||| the man sits mounted on a dark brown horse, riding slowly into view on the rocky ridge, looking down with a sly grin; he is clearly on horseback, never on foot
+# 2 | Dos ladrones | Sierra | dusk, orange sky
+LOW|Rufino||Miren nada más. El capitán del patrón platicando muy a gusto con la ladrona.|mocking smile from his horse
+OTS|Gael|Rufino|Espera, Rufino. Esto no es lo que tú estás pensando.|raising an open hand
+CU|Rufino||Lo que yo piense no importa. Hoy los dos son ladrones.|cruel grin
+CUOTS|Catalina|Gael|Tienes dos caminos, capitán. Me entregas o aprendes a seguirme.|sharp, already turning to leave
+CU|Gael||¿Seguirte a dónde, si aquí no hay más que piedra?|confused, tense
+SOLO|Catalina||A mí la sierra me crió cinco años. Camina y no estorbes.|confident, commanding, small smirk
+AER|||| two riders in the distance galloping on a narrow mountain trail at dusk, dust rising
+# 3 | Los carteles | Estudio | night, warm oil lamp light
+SOLO|Rufino||Es Catalina Arriaga, patrón. Está viva, y el capitán se fue con ella.|out of breath, holding his hat
+CU+DI|Baltasar||Entonces esa muchacha salió de la tierra para venir a cobrarme.|slow, dark, gripping a glass of water
+LOW|Baltasar||Que todo el pueblo crea que los dos robaron la plata. Mil pesos por cabeza.|authoritative, calm menace
+REA|Leonor||| an elegant woman listens hidden behind the half-open door, hand on her chest
+# 4 | La hermana | Fonda | early morning, soft light
+ACAO|Catalina||| the woman in black steps quietly through the back door of the small coffee house
+CU|Maite||A mi hermana la mató la mina. Usted no puede ser ella.|trembling, holding a clay coffee pot
+OTS|Catalina|Maite|Te sigues mordiendo el labio cuando tienes miedo, mi niña.|tender for the first time, soft eyes
+2S|Maite|Catalina|Cinco años, Catalina. Cinco años creyendo que yo estaba sola.|crying and angry at once
+CU|Catalina||Perdóname. Si volvía antes, también iban a venir por ti.|holding back tears, firm
+SOLO|Maite||Ayer pusieron tu cara en la plaza, junto a la del capitán.|worried
+MCU|Catalina||Pues me dibujaron muy seria. Yo sonrío cuando le quito algo a un ratero.|ironic smile, lifting one eyebrow
+ACAO|Rufino||| the camera is outdoors in a cobbled village plaza: the man stands on the street behind a whitewashed adobe wall, peeking sideways toward a small wooden window of the coffee house, exterior shot
+# 5 | La cueva | Cueva | night, small campfire light
+GER34|Gael|Catalina|Ese cofre es plata robada. Mi deber sigue siendo entregarte.|serious, looking at a small wooden chest
+OTS|Catalina|Gael|Esa plata es de las viudas. Baltasar jamás les pagó un centavo.|fierce, hand resting on the chest
+CU|Gael||Para hundirlo necesitamos pruebas, no un cofre lleno de monedas.|firm but gentle
+CUOTS|Catalina|Gael|Hablas como si por fin estuvieras de mi lado, capitán.|teasing, looking through her lashes
+CU|Gael||Nunca estuve en otro lado. Me quedé ahí para saber qué te pasó.|vulnerable, sincere
+CU+DI|Catalina||Cuando salí del túnel pensé en ti. Luego te vi cuidando su plata y te odié.|eyes filling with tears, jaw tight
+REA|Gael||| he lowers his eyes toward the fire, hurt, silent
+2S|Gael|Catalina|Entonces ódiame mañana. Esta noche déjame hacer guardia.|soft, tired smile
+# 6 | El cazarrecompensas | Rio | grey morning
+LOW|Lazaro||Qué bonita pareja. Lástima que valgan mil pesos cada uno.|amused, coiling a rope in his hands
+OTS|Catalina|Lazaro|¿Mil pesos? Qué barato te vendes para un hombre tan presumido.|unafraid, hands on hips
+CU|Lazaro||Yo no pregunto quién es inocente, señorita. Yo pregunto quién paga.|shrugging
+SOLO|Catalina||El que paga es el verdadero ratero. Y los rateros nunca le pagan a sus testigos.|sharp, persuasive, stepping forward
+REA|Lazaro||| he stops coiling the rope and narrows his eyes, thinking
+CU|Lazaro||Si usted me está mintiendo, mañana cobro por partida doble.|suspicious, half convinced
+# 7 | La prueba | Mina | afternoon, harsh sunlight
+ACAO|Eusebio||| an old man with a white beard slowly walks out from behind the sealed mine entrance carrying a burnt wooden lid
+CU|Eusebio||Niña Catalina. En el pueblo juraban que usted no había salido.|astonished, emotional
+GER34|Eusebio|Gael|Yo estaba ahí, capitán. Vi a la gente de Rufino cargar la pólvora.|holding the burnt wooden lid
+OTS|Gael|Eusebio|¿Y por qué se quedó callado cinco años, don Eusebio?|serious, not harsh
+CU|Eusebio||Porque tenía miedo. Esta tapa salió de la bodega de don Baltasar.|ashamed, then firm
+MCU|Catalina||Se le acabó el miedo, don Eusebio. Hoy habla usted y tiembla él.|strong, encouraging, hand on the lid
+# 8 | La señora | Fonda | night, candle light
+TRIO|Leonor|Catalina,Maite|Mi marido se va mañana al mediodía, en el tren, con toda la plata.|nervous but determined
+OTS|Catalina|Leonor|¿Y por qué una señora como usted vendría a ayudar a una ladrona?|distrustful, arms crossed
+CU+DI|Leonor||Porque yo lo escuché, Catalina. Callar me hizo su cómplice.|tears held, dignified
+2S|Maite|Catalina|No vayas sola otra vez. Esta vez no te suelto.|holding her sister's hand
+CU|Catalina||Sola no voy. Tengo una hermana, un testigo y un capitán desempleado.|confident grin
+CU|Gael||Desempleado, sí. Pero todavía sé detener un tren sin lastimar a nadie.|dry humor, raised eyebrow
+# 9 | El tren | Puente | bright noon
+AER|||| an old steam train slowing down as it approaches an iron bridge over a deep canyon, a red cloth signal waving beside the track
+LOW|Baltasar||¿Quién detuvo mi tren? Sigan adelante ahora mismo.|furious, leaning on the rear wagon rail
+LOW|Catalina||Lo detuve yo. La muerta, don Baltasar. ¿No me va a saludar?|standing on the track, chin up, fearless smile
+CU|Baltasar||Nadie le va a creer a una ladrona. No tienes ninguna prueba.|contemptuous
+OTS|Eusebio|Baltasar|Tiene esta tapa, patrón, y me tiene a mí.|holding against his chest with both hands a flat square lid made of charred blackened wooden planks, clearly wood, never a pan or a metal object
+CU+DI|Leonor||Y tiene los recibos de la pólvora, con tu letra, Baltasar.|calm, holding a bundle of folded papers
+REA|Baltasar||| his face falls, he grips the rail, speechless
+SOLO|Lazaro||Esta vez cobro por el otro, patrón. Bájese despacio.|satisfied smirk
+SOLO|Gael||Baltasar Urrutia, queda detenido por los treinta hombres de La Esperanza.|solemn, firm
+# 10 | Lo que se debe | Mina | golden sunset
+ACAO|Maite||| the young woman kneels and gently places several small cloth money pouches in a row at the foot of the wooden cross
+CU|Catalina||Aquí está lo de sus hombres. Tarde, pero completo, hasta el último peso.|moved, solemn
+OTS|Gael|Catalina|Ya limpiaron tu nombre. Ya no tienes que esconderte de nadie.|warm smile, holding a torn blank paper poster
+CUOTS|Catalina|Gael|¿Y tú qué vas a hacer sin patrón y sin uniforme?|playful challenge
+CU|Gael||Lo que debí hacer hace cinco años. Irme contigo.|sincere, hopeful
+CU+DI|Catalina||A mí nadie me lleva, capitán. Si me quiere, va a tener que alcanzarme.|tying the black bandana at her neck, wicked beautiful smile
+MS+DO|Catalina||| she rides away on her black horse along the mountain ridge at sunset
+REA|Gael||| he laughs, puts on his hat and hurries toward his horse

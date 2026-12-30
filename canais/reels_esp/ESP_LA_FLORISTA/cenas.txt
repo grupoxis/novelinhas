@@ -1,0 +1,78 @@
+# 1 | El nombre falso | Calle | rainy grey afternoon
+CU|Yaretzi||¿Nico? ¿O debo llamarlo señor Luján, como todos sus empleados?|soaked, hurt and furious, eyes full of tears
+CU+DI|JulTraje||Mentí en mi nombre, Yaretzi. Nunca mentí cuando la miraba.|in the rain in his suit, devastated
+# 2 | La flor de mamá | Casa | morning light
+GER34|Leo|JulTraje|Papá, mira, dibujé la flor que le gustaba a mi mamá.|holding up a crayon drawing of a sunflower
+CU|JulTraje||Muy bonito, campeón. Luego lo veo, tengo que firmar esto.|not looking up from a stack of papers
+MCU|Leo||Siempre dices luego, papá. Y luego nunca llega.|quiet and sad, lowering the drawing
+OTS|Ximena|JulTraje|Firma tranquilo, mi amor. Son solo trámites del terreno vacío.|sweet fake smile, placing a document
+CU|Paola||Señora Ximena, ese terreno es toda la calle de las flores.|whispering nervously, holding a folder
+CU+DI|Ximena||Tú no viste nada, Paola. Después de la boda, el niño se va interno.|cold, very low voice
+CU|Leo||Papá, si no tuviéramos esta casa, ¿alguien nos querría?|hugging his drawing
+SOLO|JulTraje||Ojalá lo supiera, hijo. Creo que voy a averiguarlo.|struck by the question, putting down the pen
+# 3 | El mendigo | Calle | rainy grey afternoon
+ACAO|Julian||| the man in the worn grey hooded jacket walks slowly in the pouring rain along the wet street
+SOLO|Ximena||Quítese, por favor. Gente como usted da muy mala imagen.|under a black umbrella, disgusted, not recognizing him
+CU|Julian||Me miró a la cara y no me reconoció.|soaked, stunned, speaking to himself
+2S|Yaretzi|Julian|Señor, se está mojando. Venga, aquí debajo cabemos los dos.|holding a yellow umbrella over him, open smile
+OTS|Yaretzi|Julian|Tengo café y pan caliente. Ande, tómese la mitad grande.|offering bread and a clay cup at the shop door
+CU|Julian||Usted no me conoce de nada. ¿Por qué hace esto?|moved, holding the cup
+LOW|Yaretzi||Porque llovía. Mi mamá decía que nadie debe mojarse solo.|simple and sincere
+CU|Julian||Me llamo Nico. Tengo un hijo en casa con tos desde ayer.|lowering his eyes
+OTS|Yaretzi|Julian|Entonces llévele este girasol y esta miel, de parte de una amiga.|wrapping a sunflower with twine
+ACAO|Yaretzi||| close view of her hands tying the twine around the sunflower stem with a small hidden inner knot
+# 4 | El secreto | Floreria | morning light
+SOLO|Hilario||El viernes vence la renta, muchacha, y no perdono ni un día.|tapping his folder, stern
+CU|Tencha||¿Regalaste el dinero de la renta, niña? Ay, qué corazón tan bruto.|hands on her face
+# 5 | Sábados | Floreria | bright saturday morning
+GER34|Julian|Yaretzi|Vengo a pagarle la flor. Mi hijo durmió abrazado a ella.|standing at the door with the boy's drawing
+CU|Yaretzi||Aquí no se paga con lástima. Cárgueme esas macetas, Nico.|pointing, playful and bossy
+MCU|Leo||¿Usted es la señora del girasol? Yo le debo un lazo.|shy, holding up in his hands a small loose ribbon knot made of garden twine tied around a flower stem, no weapon, no archery bow
+OTS|Yaretzi|Leo|Este lazo lleva un nudo secreto adentro. Lo que sujeta no se ve.|kneeling, showing him the twine
+CU|Leo||¡Me salió! Papá, mira, ahora sí me salió el nudo.|bright huge smile
+SOLO|Tencha||Si usted la hace llorar, señor, lo meto en mi horno.|pointing a wooden baker peel, comic
+2S|Julian|Yaretzi|¿A qué le tiene usted más miedo en la vida?|sitting among flower buckets, quiet
+CU|Yaretzi||A fallarle a quien confió en mí. ¿Y usted, Nico?|looking at him softly
+CU+DI|Julian||A que mi hijo crezca creyendo que está solo en el mundo.|voice breaking
+# 6 | La trampa | Calle | bright noon
+MCU|Paola||Señora, ese hombre de la sudadera es el señor Julián Luján.|hiding behind a corner, whispering into a phone
+CU|Ximena||Mi prometido juega a ser pobre. Veamos cuánto aguanta la florista.|icy smile, lowering her sunglasses
+OTS|Ximena|Yaretzi|Necesito trescientos ramos para mañana, bonita. Confío en usted.|sweet poisonous smile at the shop door
+CU|Yaretzi||¿Trescientos? Claro que sí, con esto salvo mi tienda.|overwhelmed with joy
+# 7 | El pedido | Floreria | early morning
+ACAO|Yaretzi||| the shop is filled with hundreds of bouquets, the young woman sleeps with her head on the work table
+OTS|Ximena|Yaretzi|Son flores de barrio. No las quiero. Conozca su lugar.|turning her back, disdainful
+CU|Yaretzi||Señora, no dormí y gasté hasta el último peso en esas flores.|exhausted, desperate
+LOW|Ximena||Si ese mendigo sigue viniendo, lo pierde todo. Piénselo bien.|leaning close, cold
+# 8 | La renta | Calle | grey afternoon
+LOW|Hilario||Se acabó, muchacha. Ni una semana ni una hora más.|ordering, shutting the shop metal gate
+CU|Yaretzi||Quíteme la tienda si quiere, pero a este hombre lo respeta.|fierce, standing between them
+CU+DI|Julian||Deje esa maceta donde estaba, don Hilario. Es de ella.|sudden commanding voice, very serious
+CU|Yaretzi||Nico, quédese conmigo, por favor. Hoy no quiero estar sola.|pleading, tears
+MCU|Julian||Perdóneme, Yaretzi. Tengo que irme. Mañana lo entenderá.|tortured, stepping back
+# 9 | Ya no hay disfraz | Casa | night, warm lamps
+OTS|JulTraje|Ximena|¿Recuerdas a un hombre bajo la lluvia? Era yo, Ximena.|standing firm, holding the document
+CU|Ximena||Amor, estabas empapado. ¿Cómo iba yo a reconocerte así?|nervous fake laugh
+SOLO|JulTraje||Metiste la calle entera entre mis papeles. Se acabó la boda.|cold and controlled
+CU|Leo||Papá, ¿la señora del girasol perdió su tienda por mi culpa?|small voice, hugging the sunflower
+LOW|JulTraje||No, hijo. La culpa es mía, y la voy a arreglar.|kneeling, emotional
+# 10 | La cena | Salon | elegant evening
+SOLO|Yaretzi||Trescientos ramos, señor Luján. Qué pequeño es el mundo, ¿verdad?|delivering flowers, stiff and proud
+CU|Ximena||¡Mi broche de diamantes! Solo entró una persona nueva esta noche.|loud accusing voice, hand on her chest
+CU+DI|Ximena||¿Y esto qué es? La lluvia, el pan, el niño. Qué buen negocio.|holding up a diamond brooch, triumphant
+CU|Yaretzi||Dígales que no es verdad, Julián. Dígaselo a todos ahora.|looking straight at him, pleading
+REA|JulTraje||| he hesitates one long second, frozen, looking at the brooch
+CU|Yaretzi||Ese segundo me lo dijo todo. No me busque nunca.|broken, a single tear, turning away
+# 11 | El nudo | Salon | elegant evening
+MCU|Leo||Ese ramo no tiene el nudo escondido, papá. Ella no lo ató.|pointing at the bouquet where the brooch was
+2S|Paola|Ximena|Fue la señora Ximena. Ella metió el broche. Yo lo vi todo.|trembling but brave
+CU|JulTraje||La calle se queda como está. Eso firmé, y esta vez leyendo.|tearing a document in two
+SOLO|JulTraje||Dudé un segundo, Yaretzi. No me lo voy a perdonar.|humble, in front of everyone
+CU|Yaretzi||Hoy le creo. Volver a confiar va a tardar más.|serious, guarded eyes
+# 12 | Aquí debajo | Calle | rainy golden evening
+2S|Julian|Yaretzi|Señorita, se está mojando. Venga, aquí debajo cabemos los dos.|standing very close to her, HE is the one holding the handle of the yellow umbrella in his hand, the umbrella covering both heads
+CU|Yaretzi||Doce sábados cargando macetas. No está mal para un millonario.|smiling through tears
+CU+DI|Julian||Sin firmas y sin disfraces, Yaretzi. ¿Se casa conmigo?|holding a twine bow with a ring tied in it
+CU|Yaretzi||Digo que sí. Contigo sí, con lluvia o sin ella.|radiant, laughing and crying
+LOW|Leo||Está lloviendo, papá. Aquí debajo cabemos los tres.|close to the camera, smiling, a large open yellow umbrella directly above his head held by an adult hand from the side
+REA|Tencha||| the baker woman at her door wipes her tears with her apron and laughs

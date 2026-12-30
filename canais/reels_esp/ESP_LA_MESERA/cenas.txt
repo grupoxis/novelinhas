@@ -1,0 +1,76 @@
+# 1 | La humillación | Boda | golden evening, string lights
+CU|Pamela||¡Es un novio de alquiler! Mi prima le pagó para engañarnos a todos.|raising a glass, triumphant in front of guests
+CU+DI|DafneGala||Sí, mentí, porque estaba cansada de que me midan por un hombre.|eyes full of tears, chin raised
+REA|Andres||| he stares at her, motionless, moved
+# 2 | La llamada | Cafe | morning light
+SOLO|Dafne||Me prometió acompañarme, Karla, y hoy tiene un viaje de trabajo.|whispering into her phone behind the counter
+CU|Dafne||La boda es mañana y mi tía cree que tengo novio serio.|desperate, covering her forehead
+MCU|Dafne||Necesito a alguien alto, presentable y capaz de fingir que me quiere.|serious, staring at the ceiling
+GER34|Andres|Dafne|Disculpe, escuché su llamada. Mañana estoy libre y tengo varios trajes.|standing up from his table holding a coffee cup
+OTS|Dafne|Andres|Señor, eso era privado, y esto no tiene ninguna gracia.|arms crossed, offended
+CU|Andres||No es broma. Me llamo Andrés y sé fingir que me divierto.|calm, the hint of a smile
+MCU|Dafne||¿Y por qué haría algo así por una desconocida?|narrowing her eyes
+LOW|Andres||Porque mi vida es muy aburrida. Es la verdad completa.|hands in his pockets, honest
+CU|Dafne||Acepto, pero sin limosnas. Y quiero conocer al hombre que me acompaña.|chin up, extending her hand
+ACAO|Karla||| the woman in the yellow blouse peeks from the kitchen door and covers her mouth, delighted
+# 3 | El ensayo | Calle | dusk
+2S|Andres|Dafne|Nos conocimos en una cena benéfica y llevamos dos meses juntos.|leaning on the parked car taking notes
+CU|Dafne||Si vamos a mentir, tutéame. Y deja de tomar notas.|snatching the small notebook
+SOLO|Andres||¿Comida favorita? Un abogado serio debe saber eso de su novia.|serious as in a business meeting
+OTS|Dafne|Andres|Tortilla de huevo con cebolla. Y con cebolla te va a gustar.|teasing, pointing at him
+CU|Andres||Primera pelea de pareja, y ya la perdí.|resigned amused smile
+CUOTS|Dafne|Andres|Si mi tía pregunta por qué me quieres, ¿qué vas a decirle?|softer, looking up at him
+CU+DI|Andres||Que te fijas en la gente y no te burlas de nadie.|sincere, looking into her eyes
+CU|Dafne||Eso suena peligrosamente sincero. Nada de besos, ni para dar efecto.|flustered, stepping back
+# 4 | La tía | Boda | golden evening, string lights
+ACAO|DafneGala,Andres||| the couple arrives arm in arm under a stone arch, lights around them
+GER34|Rosaura|Andres|Así que este es el famoso abogado. ¿Y por qué se fijó en ella?|inspecting him over her glasses
+OTS|Andres|Rosaura|Todos querían parecer importantes, señora. Dafne era de verdad.|calm, hands together
+CU|Rosaura||Bueno, eso me gusta. ¿Y cuándo piensan casarse ustedes dos?|softening but insistent
+SOLO|Andres||Cuando ella quiera. No quiero que su vida sea otra fecha límite.|warm, glancing sideways
+LOW|Mauro||Qué rápido me olvidaste, Dafne. ¿Todavía sirves cafés?|smug, drink in hand
+CU|DafneGala||Tú cancelaste por un viaje, Mauro. Y sí, sirvo cafés.|cool proud smile
+2S|DafneGala|Andres|Bailas cuando limpias las mesas. Te vi muchas veces.|whispering while dancing slowly
+CU|DafneGala||¿Cuando dijiste que soy de verdad, estabas actuando?|vulnerable, very close
+CU+DI|Andres||No. Este año cené solo el día de mi cumpleaños.|lowering his eyes
+REA|DafneGala||| she looks at him with sudden tenderness, lights reflected in her eyes
+# 5 | El secreto | Boda | night, string lights
+SOLO|Pamela||No existe ningún abogado llamado Andrés en toda la ciudad.|holding up her phone
+CU|Rosaura||Dafne, dime ahora mismo que eso no es verdad.|shocked, hand on her chest
+MCU|Gustavo||¿Andrés Villaseñor, el dueño del fondo? Llevo meses pidiéndole una cita.|pushing forward, amazed
+CU|Andres||Hoy no hablo de negocios. Hoy vine solamente con ella.|firm, turning his back to him
+MCU|DafneGala||Hace un minuto era mentirosa, y ahora me llaman cariño.|bitter, a tear rolling
+CU|DafneGala||Llévame a casa, por favor. Se acabó nuestro trato.|quiet, hurt, looking away
+# 6 | Los miércoles | Oficina | bright morning
+GER34|Andres|Dafne|Escribimos papeles que nadie entiende. Léelos tú cada miércoles.|handing her a folder
+OTS|Dafne|Andres|Soy mesera, Andrés. No sé nada de inversiones.|holding the folder doubtfully
+CU|Andres||Por eso mismo. Nada de fingir, solamente la verdad.|earnest
+LOW|Lencho||Me dijeron que era seguro, muchacha, como una libreta de ahorro.|worried, turning his straw hat
+SOLO|Dafne||Aquí dice que su dinero queda bloqueado muchos años, don Lencho.|reading a paper with a finger on the line
+CU|Gustavo||Tu mesera se lleva documentos del fondo para su familia.|showing a photo on his phone, cold
+CU+DI|Andres||Dafne, ¿sacaste papeles de esta oficina?|doubt on his face
+CU|Dafne||¿De verdad me lo preguntas? Yo no estoy en venta.|wounded and furious
+ACAO|Dafne||| she leaves her visitor badge on the dark desk and walks out without looking back
+# 7 | La verdad | Oficina | grey afternoon
+SOLO|Karla||Fue Pamela. Ella mandó esa foto y ese mensaje mentiroso.|brave, showing a phone
+LOW|Andres||Ella vio lo que usted escondía, Gustavo. Ya no es mi socio.|cold, standing over the desk
+CU|Lencho||¿Entonces mis ahorros regresan, señor? Es todo lo que tengo.|hopeful, eyes wet
+MCU|Andres||Todo regresa hoy. Pídale las gracias a ella, que sí escuchó.|humble
+# 8 | La cena | Casa | evening, hanging lamp
+GER34|Pamela|Dafne|Vaya, viniste sola. ¿Ya te dejó tu millonario, prima?|seated at the table, mocking
+OTS|Dafne|Pamela|Vine a decirlo de frente: tú mandaste esa mentira.|standing, placing the phone on the table
+CU|Rosaura||Pamela, pide perdón. Y yo también te debo una disculpa.|ashamed, removing her glasses
+SOLO|Dafne||No me pidan perdón por su dinero. Pídanlo por lo que pensaron.|dignified, voice trembling
+# 9 | La despedida | Calle | dusk
+CUOTS|Andres|Dafne|Me voy un año fuera del país. Mi avión sale mañana.|not able to look at her
+CU|Dafne||¿Y me lo dices hoy? Pues buen viaje, Andrés.|holding back tears
+LOW|Andres||Perdóname por dudar. Ese segundo me persigue todavía.|broken
+ACAO|Andres||| he walks to the dark car, stops, looks back once and gets in
+# 10 | Sin guion | Cafe | morning light
+AER@Calle|||| the quiet street in front of the coffee shop on a bright morning, one year later
+SOLO|Karla||Otra vez el café del cliente anónimo. Un año entero pagándolo.|smiling, placing a cup on the counter
+GER34|Andres|Dafne|Un año entre gente perfecta. Fue insoportable sin mis miércoles.|standing at the door without a suit jacket
+OTS|Dafne|Andres|¿Vuelves con otro contrato o con otra historia falsa?|wiping the counter, pretending indifference; the man in front of her wears ONLY a white shirt, absolutely no jacket
+CU+DI|Andres||Sin contrato y sin mentiras. Solo quiero un café contigo.|open smile, nervous, wearing ONLY his white shirt with rolled sleeves, absolutely no jacket, no blazer
+CU|Dafne||Termino mi turno a las seis. Y la tortilla lleva cebolla.|radiant smile, tears
+REA|Karla||| the woman in the yellow blouse claps silently behind the counter

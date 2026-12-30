@@ -1,0 +1,21 @@
+{"nome":"ESP LA PANADERA","arquivo":"LA_PANADERA","titulo":"LA PANADERA 🥖 | La Panadera más brava del pueblo y el Molinero que se Rió de su Furia","style":"like a high-end Mexican romantic comedy drama series set in a mountain village around 1950",
+"P":{
+"Candela":["CANDELA","1,65 m","kore","strong fiery young female","26-year-old adult Mexican woman baker, dark hair in a thick bun with loose curls, fierce brown eyes, terracotta-red blouse with rolled sleeves, cream linen apron dusted with flour, long dark brown skirt"],
+"Leandro":["LEANDRO","1,82 m","iapetus","warm playful young adult male","29-year-old adult Mexican miller, curly dark-brown hair, clean-shaven with a dimpled smile, sky-blue work shirt, brown suspenders, khaki trousers, brown boots"],
+"Dulce":["DULCE","1,60 m","leda","sweet bright young female","22-year-old adult Mexican woman, light-brown hair in two braids, round face, pale yellow cotton dress with small white flowers"],
+"Chema":["DON CHEMA","1,70 m","algieba","gentle elderly male","68-year-old Mexican man, white hair, white mustache, kind tired eyes, grey knit cardigan over a white shirt, dark trousers"],
+"Porfirio":["PORFIRIO","1,76 m","charon","oily deep older male","55-year-old adult Mexican man, black hair slicked back with grey temples, thick black mustache, round belly, plum-purple vest over a striped shirt, pocket watch"],
+"Marisol":["MARISOL","1,66 m","erinome","quiet brave young female","24-year-old adult Mexican woman, black hair tied with a kerchief, serious dark eyes, olive-green work dress, canvas apron"],
+"Petra":["DOÑA PETRA","1,58 m","vindemiatrix","gossipy older female","60-year-old Mexican woman, short curly grey hair, round glasses, bright purple knit shawl over a floral dress"],
+"Beto":["BETO","1,74 m","orus","shy young adult male","21-year-old adult Mexican man, short black hair, thin mustache, rust-orange work shirt, flour-dusted grey trousers, flat cap"]
+},
+"LOCS":{
+"Panaderia":"small old village bakery in Mexico: brick wood-fired oven, wooden counter with baskets of sweet bread, shelves, warm light, no signs, no lettering",
+"Molino":"interior of an old water flour mill: large round millstone on a wooden frame, flour sacks, wooden beams, sun beams with flour dust, no lettering",
+"MolinoRival":"yard of a rival flour mill: rough sacks of flour stacked on a cart, adobe building, wooden door, cloudy sky, no lettering",
+"Campo":"wheat fields in a mountain valley with hills behind, a dirt road, no people",
+"Camino":"narrow dirt mountain road with pine trees and a wooden cart pulled by two mules, far valley, no people",
+"Rio":"shallow rocky river crossing with round stones and clear running water, pine trees on the banks, no people",
+"Puente":"small old stone bridge over a river at a village entrance, two wooden logs blocking it, mountains behind, no lettering",
+"Plaza":"Mexican village plaza during a patron saint festival: colorful papel picado, long tables with baskets of bread, church facade behind, no people, no lettering"
+}}

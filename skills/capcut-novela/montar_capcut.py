@@ -1,5 +1,6 @@
 """Monta o projeto do CapCut de uma novelinha: todos os clipes em ordem (001..N) numa trilha só, sem cortes nem transições.
-Uso: python montar_capcut.py "<pasta do roteiro>" NOME_DO_PROJETO [--parcial]
+Uso: python montar_capcut.py "<pasta do roteiro>" NOME_DO_PROJETO [--parcial] [--aparar]
+--aparar: só nas novelinhas NOVAS (corta o silêncio depois da fala). Não usar nos capítulos já prontos.
 A pasta do roteiro precisa de videos_state.json e imagens/001.jpg.
 Nunca fecha o CapCut: aberto, ele costuma listar o projeto sozinho; se não listar em 3 min, espera o usuário fechar, registra e abre de novo."""
 import json, os, sys, copy, uuid, shutil, subprocess, time, glob
@@ -26,13 +27,19 @@ DST = f"{ROOT}/{NAME}"
 st = ler(R + "/videos_state.json"); faltam = [k for k, v in sorted(st.items()) if v["status"] != "ok"]
 total = len(glob.glob(R + "/imagens/[0-9][0-9][0-9].jpg"))
 if (faltam or len(st) != total) and not PARCIAL: sys.exit(f"Incompleto: {len(st)} vídeos de {total}; não prontos: {faltam}. Termine antes ou use --parcial.")
-MON = R + ("/montagem" if NAME == base else "/montagem_" + NAME[len(base) + 1:]); os.makedirs(MON, exist_ok=True); files = []
+MON = R + "/montagem_" + NAME; os.makedirs(MON, exist_ok=True); files = []   # uma pasta por projeto: o CapCut aberto segura os arquivos da anterior
+APARAR = "--aparar" in sys.argv   # SÓ para novelinhas novas: corta cada clipe logo depois da última palavra falada
+if APARAR:
+    sys.path.insert(0, AQUI); from aparar_fala import aparar
+    _i = ler(R + "/config.json").get("idioma", "").lower(); IDI = "es" if "spanish" in _i else "el" if "greek" in _i else "hr" if "croatian" in _i else "en" if "english" in _i else "ro" if "romanian" in _i else None
 for k in sorted(st):
     if k in faltam: continue
     src, out = st[k]["tries"][-1]["file"], f"{MON}/{k}.mp4"
     if os.path.exists(out): os.remove(out)
-    try: os.link(src, out)
-    except OSError: shutil.copyfile(src, out)
+    if APARAR and st[k].get("audio_db"): a0, a1 = aparar(src, out, IDI); print(f"  {k}: {a0:.1f}s -> {a1:.1f}s", flush=True)
+    else:
+        try: os.link(src, out)
+        except OSError: shutil.copyfile(src, out)
     files.append(out)
 
 # 2. rascunho a partir do molde
@@ -50,10 +57,11 @@ for f in files:
         cl = copy.deepcopy(m); cl["id"] = U(); c["materials"][key].append(cl); s["extra_material_refs"].append(cl["id"])
     segs.append(s); T += d
 c["tracks"] = [dict(c["tracks"][0], id=U(), segments=segs)]; c["duration"] = T; c["name"] = NAME
+if h > w: c["canvas_config"].update(ratio="9:16", width=1080, height=1920)  # clipes verticais (Reels): tela vertical
 shutil.copytree(MOLDE, DST)
 for b in (DST, f"{DST}/Timelines/{TL}"):
     for a in ("draft_content.json", "draft_content.json.bak", "template-2.tmp"): gravar(f"{b}/{a}", c)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", R + "/imagens/001.jpg", "-vf", "scale=640:360", b + "/draft_cover.jpg"], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", R + "/imagens/001.jpg", "-vf", "scale=640:360" if w >= h else "scale=360:640", b + "/draft_cover.jpg"], check=True)
 
 # 3. metadados
 now = int(time.time() * 1e6); did = U(); tam = sum(os.path.getsize(f) for f in files)

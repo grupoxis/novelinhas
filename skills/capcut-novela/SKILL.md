@@ -31,3 +31,9 @@ python "C:/Users/italo/.claude-conta-2/skills/capcut-novela/montar_capcut.py" "<
 - `molde/` veio de um projeto salvo no CapCut 9.5. Se uma versão nova não abrir, salvar um projeto simples nela e trocar o molde.
 - Avisar no fim: nome do projeto, quantidade de clipes e duração.
 - Depois de montado, conferir `root_meta_info.json` e o número de segmentos antes de trocar ou apagar qualquer coisa: o usuário pode já estar editando.
+
+## Só depois da correção (usuário, 16/12/2026)
+- Montar o CapCut apenas depois de gerar tudo, conferir as falas e corrigir os clipes errados. Uma única montagem, nunca uma versão preliminar.
+
+## Corte no fim da fala (usuário, 16/12/2026) — só novelinhas NOVAS
+- Ao montar o CapCut de uma novelinha nova, usar `--aparar` (corta cada clipe 0,45 s depois da última palavra). Não usar nos capítulos já prontos.

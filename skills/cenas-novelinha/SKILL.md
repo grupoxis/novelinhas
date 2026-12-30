@@ -92,3 +92,9 @@ Plano → câmera parada → ação curta → `{Nome}, the person facing the cam
 | Imagem se funde com outra cena | trocar afastamento de câmera (MS+DO) por câmera parada |
 
 Erro novo corrigido pelo usuário: acrescentar aqui e na tabela da `enquadramento-low-priority`.
+
+## Gancho e roteiro (usuário, 30/12/2026)
+Antes de escrever qualquer roteiro novo, ler `MODELO_GANCHO_VIRAL.md` nesta pasta e seguir a estrutura.
+
+## Capa
+Toda novelinha: gerar a capa 9:16 e entregar o prompt no chat (ver seção Capa em `MODELO_GANCHO_VIRAL.md`).

@@ -1,0 +1,19 @@
+{"nome":"ESP LA MESERA","arquivo":"LA_MESERA","titulo":"¡Necesito un Novio Antes de Mañana! – Un Millonario Escucha Sin Querer a la Mesera… y Hizo Esto","style":"like a high-end Mexican romantic comedy drama series set in modern Mexico City and a country hacienda wedding",
+"P":{
+"Dafne":["DAFNE","1,65 m","kore","witty strong-willed young female","27-year-old adult Mexican woman, chestnut hair in a high ponytail with loose strands, bright dark eyes, white blouse, burgundy cafe apron, black trousers"],
+"DafneGala":["DAFNE","1,65 m","kore","witty strong-willed young female","27-year-old adult Mexican woman, chestnut hair in soft loose waves, bright dark eyes, elegant emerald-green satin midi dress, small gold earrings"],
+"Andres":["ANDRÉS","1,83 m","iapetus","calm dry-humored young adult male","34-year-old adult Mexican man, short black hair neatly combed, clean-shaven, grey-blue eyes, charcoal grey tailored suit, white shirt, no tie"],
+"Rosaura":["TÍA ROSAURA","1,60 m","vindemiatrix","sharp bossy older female","62-year-old Mexican woman, styled auburn hair, reading glasses on a chain, lilac lace formal dress, pearl necklace"],
+"Karla":["KARLA","1,66 m","leda","cheerful young female","26-year-old adult Mexican woman, short curly black hair, round face, sunny yellow blouse, denim skirt"],
+"Pamela":["PAMELA","1,70 m","erinome","sweetly venomous young female","29-year-old adult Mexican woman, long straight caramel hair, heavy eyeliner, hot-pink fitted dress, large earrings"],
+"Mauro":["MAURO","1,78 m","orus","smug young adult male","31-year-old adult Mexican man, gelled brown hair, thin beard, tan linen suit, open collar"],
+"Gustavo":["GUSTAVO","1,80 m","charon","slick older male","48-year-old adult Mexican businessman, slicked grey-streaked hair, goatee, navy pinstripe suit, red tie"],
+"Lencho":["DON LENCHO","1,68 m","algieba","humble gentle elderly male","70-year-old Mexican man, white hair, grey mustache, brown cardigan, checked shirt, holding a small straw hat"]
+},
+"LOCS":{
+"Cafe":"cozy corner coffee shop in Mexico City: wooden counter, espresso machine, small tables, big window to the street, no signs, no lettering",
+"Boda":"elegant hacienda garden wedding reception at golden hour: string lights, white tables with flowers, stone arches, no people, no lettering",
+"Oficina":"modern glass corporate office high above the city, long dark desk, leather chairs, city view, no lettering",
+"Casa":"warm traditional Mexican dining room with a long set table, talavera tiles, hanging lamp, no lettering",
+"Calle":"quiet city street at dusk in front of a coffee shop, warm window light, a parked dark car, no signs, no lettering"
+}}

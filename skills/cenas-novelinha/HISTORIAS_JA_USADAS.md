@@ -78,3 +78,95 @@ Detalhes por canal: `roteiros/REGISTRO_ANTI_REPETICAO.txt`.
 - **Segredo:** a segunda folha de um contrato de 14 anos atrás foi falsificada com a assinatura de Ramiro Orozco; o original está com o notário Hernán Ibarra; Regina foi testemunha e recebeu sociedade na Cantera Azul para calar
 - **Objetos:** bolsa de couro esquecida no táxi, carta lacrada "Familia Orozco" escrita por Jacinto e nunca enviada, livro de testemunhas do escrivão, recibo da clínica, traje do pai de Emiliano, vestido de noiva
 - **Frases:** "Todo el mundo tiene un precio, joven" · "Que su hija sepa que no le robé" · "Las familias no se casan, las personas sí" · "Mi padre guarda una carta con tu apellido" · "Si esta carta llega, busca el original en la notaría" · "Yo conozco uno, padre. Y trae la firma de los testigos"
+
+## CHUBBY03 "Open Valve" (publicado em 16/12/2026)
+- **Título:** She Was 21 and Obese, He Was a 74-Year-Old Millionaire — They Wed That Night, Her Reaction Broke Him
+- **Nomes:** Delia Prewitt, Hap Whitlock, Garrett Voss, juíza Odessa Pike, Clay Mercer, June (esposa falecida, só citada) · **Lugares:** Cinder Mesa e Cinder Well (Texas), Double Anvil Ranch, Well Two, Piedmont Water
+- **Abertura:** ligação às 23h48 numa balança de gado: "I need to marry you tonight, before sunrise."
+- **Motivo e profissão:** pesadora de caminhões no leilão de gado; casamento no papel de 30 dias para a assinatura dela valer na votação da água
+- **Segredo:** há 30 anos Hap fechou a válvula do poço da família dela por 9 dias; ela já sabia; o perdão é a "reação"
+- **Vilão e traidor:** negociador da Piedmont (Voss) e o capataz Clay, que abria o portão do Well Two toda quinta e vendia água à noite
+- **Descoberta:** 112 tíquetes de pesagem de caminhões-pipa listados como "equipamento vazio"; log do portão; confissão do capataz na audiência
+- **Desfecho:** conselho recusa a Piedmont; anulação amigável; ela gira a roda da válvula e chove; domingo à mesa
+- **Objetos e frases:** roda de latão da válvula, tíquetes de pesagem, cadeira de June · "Numbers don't lie. People do." · "Water belongs to whoever opens the valve" · "Anger is easy. Forgiveness is heavier."
+
+## ES03 "Dios tenía otros planes" (em produção, 18/12/2026)
+- **Título:** Se rieron de ella por estar soltera a los 36 años… pero Dios tenía otros planes
+- **Nomes:** Paloma (Echeverría), Casilda (Montes), Tomás Gallardo, Matías (neto de Tomás), Dolores (Zárate), Lorena, Fabián, padre Benito, Chela · **Lugares:** Pátzcuaro (Michoacán), Tucson, Morelia, igreja La Compañía, lago
+- **Abertura:** "Brindo por las novias que se casan, y por las que solo les cosen el vestido." (brinde de zombaria no jantar de noivado)
+- **Motivo e profissão:** costureira de vestidos de noiva, 36 anos, 112 vestidos e nenhum dela; solteira e alvo de piadas
+- **Segredo / mecanismo:** a vizinha de 82 anos, plantada no altar há 50 anos, pede para arrumar o vestido e diz que casa no sábado; cartão-postal de Tucson "sábado, cuatro diez, La Compañía"; os dois foram enganados pela fofoca do povo (um deslizamento bloqueou a estrada, ele chegou 6 dias tarde)
+- **Vilã:** futura sogra da irmã, dona da língua do povo, cancela o vestido e quer impedir "o espetáculo"
+- **Descoberta:** lenço bordado com ponto deshilado de Pátzcuaro leva o neto do noivo à costureira
+- **Desfecho:** Tomás chega 4:40, casam, a sogra pede perdão, irmã se casa com o vestido de Paloma; epílogo de um ano: Paloma noiva com a renda que sobrou, Matías (relojoeiro) e o relógio parado que volta a andar
+- **Papéis e objetos:** relojoeiro tímido, padre firme, vizinha fofoqueira que muda; lenço bordado, postal do deserto, relógio parado, vestido de 50 anos, renda sobrada, bengala
+- **Frases:** "Esperar no es perder el tiempo. Es elegir con quién gastarlo" · "Dios no llega tarde. Llega a su hora" · "Dios solo estaba terminando de coser su vestido" · "Hoy me quedo"
+
+## ES04 "La esposa barrendera" (es-MX, Querétaro)
+Adela Montalvo (barrendera), Gerardo Montalvo (marido, subdirector Grupo Quiroga), Camila (11), don Neto = Ernesto Quiroga (dueño disfrazado), Brenda Cortina, Octavio Lozano, Chuy (portero), Doña Aurora (madre de Gerardo). Vergüenza del trabajo de la esposa; fiesta de empresa; primera escoba en vitrina; vestido verde esmeralda; Fundación Quiroga; Gerardo barre con ella un lunes 5 am.
+
+## RO01 "Scaunul gol" (ro, Mediaș/Sibiu, Reels 9:16, 20/12/2026)
+- **Origem:** adaptação pedida pelo usuário do reel do Facebook 1672274504294897 ("cadeira de rodas vazia no altar"). É a exceção de mesma história em outro idioma.
+- **Nomes:** Ioana Dobre, Andrei Voinescu ("ologul Voineștilor"), Mirela (madrasta), Bianca (meia-irmã e ex-noiva), Costel (pai), Nelu (motorista), Viorica (mãe), asistenta, părintele.
+- **Lugares:** igreja ortodoxa de Mediaș, Spitalul Municipal, casarão nas vinhas dos Târnave, primărie, notariat, carro preto.
+- **Mecanismo:** noiva pobre casa para pagar a operação da mãe; no altar há só a cadeira de rodas vazia; ele finge ser paraplégico para testar quem fica; jaqueta deixada no hospital; pulseira azul de visitante.
+- **Desfecho:** no notário ele se levanta, rasga a anulação e cobra a dívida da madrasta; na chuva põe a jaqueta nos ombros dela.
+- **Frases:** "Până și ologul a fugit de tine" · "Banii îi primesc doar de la soția mea" · "De data asta sunt trează. Și te las."
+
+## RO02 "Mireasa din taxi" (ro, Brașov/Râșnov, Reels 9:16, 20/12/2026)
+- **Nomes:** Vera (taxista, 47), Sorina Albu (noiva, 24), Tudor Barbu (noivo), Elvira (mãe dele), Lia (advogada), Preotul. **Lugares:** Brașov, Râșnov, igreja ortodoxa, escritório de advocacia, pensão de madeira.
+- **Abertura:** noiva de vestido e descalça pula no táxi às 5h40: "Dacă mă prinde Tudor, azi nu mai ies din casa aceea."
+- **Mecanismo:** procura falsa do terreno do pai dela; donação escondida entre os papéis do casamento; a câmera do painel do táxi gravou a ligação do noivo; Vera toca a gravação na igreja.
+- **Desfecho:** padre encerra a nuntă; terreno fica dela; um ano depois, pensão no terreno e Vera como amiga. **Frases:** "Adevărul are nevoie de un martor."
+
+## ENG01 "The Five Dollar Boyfriend" (en-US, Reels 9:16, 5 capítulos, 27/12/2026)
+- **Origem:** adaptação de roteiro fornecido pelo usuário. Pasta E:\NOVELINHAS REELS\ENG_FIVE_DOLLAR_BOYFRIEND.
+- **Nomes:** Nora Ellis, Benji Ellis (10), Ethan Caldwell ("Eli", jardineiro), Tessa Vaughn, Camille Prescott, Dottie (governanta), Gordon (mordomo), Lily (irmã falecida de Ethan), Dr. Hayes, Dr. Shaw.
+- **Mecanismo:** menino paga 5 dólares a um estranho humilhado para conhecer a irmã; o estranho é bilionário disfarçado.
+- **Desfecho:** cirurgia do menino, dívida no papel, pedido de casamento no jardim. **Frase:** "Keep the five dollars, Eli. Weddings are really expensive."
+
+## ESP "La jinete de negro" (es-MX, Reels 9:16, história única ~5 min, 28/12/2026)
+- **Origem:** adaptação de roteiro fornecido pelo usuário. Pasta E:\NOVELINHAS REELS\ESP_LA_JINETE_DE_NEGRO.
+- **Nomes:** Catalina Arriaga, capitão Gael, don Baltasar Urrutia, Rufino, Maite, don Eusebio, doña Leonor, Lázaro (caçador de recompensa); mina La Esperanza.
+- **Abertura:** capitão descobre o rosto da ladra: é a noiva "morta".
+- **Mecanismo:** patrão explodiu a mina; ela fugiu pelo túnel; cartazes; tampa de caixa de pólvora; esposa entrega o trem.
+- **Desfecho:** trem parado na ponte, prisão, prata às viúvas. **Frase final:** "Si me quiere, va a tener que alcanzarme."
+
+## ESP "La hija del enemigo" (es-MX, Reels 9:16, história única ~5 min, 28/12/2026)
+- **Origem:** roteiro fornecido pelo usuário. Pasta E:\NOVELINHAS REELS\ESP_LA_HIJA_DEL_ENEMIGO.
+- **Nomes:** Alma, Damián Cordero, don Fermín, don Rogelio, Evaristo, Rufino, Chayo, Toño, Pili.
+- **Mecanismo:** duas fazendas em guerra; recibo prova que o capataz ficou com o dinheiro; sela afrouxada na corrida.
+- **Desfecho:** pais derrubam a cerca juntos. **Frase final:** "alcánceme si puede".
+
+## ESP "La panadera" (es-MX, Reels 9:16, história única ~5 min, 28/12/2026)
+- **Origem:** roteiro fornecido pelo usuário. Pasta E:\NOVELINHAS REELS\ESP_LA_PANADERA.
+- **Nomes:** Candela, Leandro, Dulce, don Chema, Porfirio, Marisol, doña Petra, Beto.
+- **Mecanismo:** padeira brava e moleiro que riu da fúria dela; moinho rival.
+
+## ESP "El domador que no hablaba" (es-MX, Reels 9:16, história única ~5 min, 28/12/2026)
+- **Origem:** roteiro fornecido pelo usuário. Pasta E:\NOVELINHAS REELS\ESP_EL_DOMADOR.
+- **Nomes:** Itzel, Bruno, don Lucio, Graciela, Chente, Vanessa.
+- **Mecanismo:** domador mudo por culpa de um acidente de corrida; a moça falante é a amazona que caiu; foi uma onda.
+- **Desfecho:** ele volta a correr e a pede para ficar.
+
+## ESP "La florista" (es-MX, Reels 9:16, ~5 min, 29/12/2026)
+- **Origem:** roteiro do usuário. Pasta E:\NOVELINHAS REELS\ESP_LA_FLORISTA.
+- **Nomes:** Yaretzi, Julián Luján ("Nico"), Leo, Ximena, Paola, doña Tencha, don Hilario.
+- **Mecanismo:** milionário se disfarça; guarda-chuva amarelo; nó escondido no laço prova a armação do broche.
+
+## ESP "La mesera" (es-MX, Reels 9:16, ~5 min, 29/12/2026)
+- **Origem:** roteiro do usuário. Pasta E:\NOVELINHAS REELS\ESP_LA_MESERA.
+- **Nomes:** Dafne, Andrés Villaseñor, tía Rosaura, Karla, Pamela, Mauro, Gustavo, don Lencho.
+- **Mecanismo:** namorado de mentira no casamento; papéis de investimento; café anônimo.
+
+## ESP "Corazón de piedra" (es-MX, Reels 9:16, ~5 min, 29/12/2026)
+- **Origem:** roteiro do usuário. Pasta E:\NOVELINHAS REELS\ESP_CORAZON_DE_PIEDRA.
+- **Nomes:** Rebeca, Ulises, doña Herminia, Osvaldo, Mireya, don Macario, don Pancho, doña Lichita.
+- **Mecanismo:** administradora expulsa; cavalinho de madeira; assinatura sem ler; recibo.
+
+## ESP "La mesera" V2 (es-MX, Reels 9:16, ~5 min, 30/12/2026)
+- **Origem:** mesmo roteiro do usuário, segunda versão pedida por ele. Pasta E:\NOVELINHAS REELS\ESP_LA_MESERA_V2.
+- **Nomes:** Fernanda Robles, Alonso Berlanga, tía Eloísa, Jazmín, Melissa, Adrián, Leonel, don Isidro, Iker, "Rubio". Lugares: Coyoacán, Valle de Bravo.
+- **Abertura:** "Revisen su bolsa" (acusação no escritório, depois volta três semanas).
+- **Mecanismo:** contrato de namoro num guardanapo; contratos com letra pequena contra 40 vizinhos.
+- **Frase final:** "aquí sí se vale enamorarse".

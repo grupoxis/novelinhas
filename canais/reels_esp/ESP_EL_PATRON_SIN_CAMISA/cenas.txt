@@ -1,0 +1,44 @@
+# 1 | El insulto | Corral | harsh morning sun
+CU|Fabiola||¡Órale, encuerado! ¿Te dormiste parado? Ve por tu patrón ahorita.|snapping her fingers, disgusted
+OTS|Santiago|Fabiola|Buenos días, señorita. La que llegó tarde fue usted.|leaning on the post digger, calm smile
+CU|Fabiola||Mira nomás qué igualado me salió este peoncito.|looking him up and down over her nose
+MCU|Fabiola||Yo hablo con el que manda, no con quien apesta a corral.|waving her hand before her nose
+CUOTS|Santiago|Fabiola|¿Y quién le dijo a usted que yo no mando?|amused, tipping his straw hat
+LOW|Fabiola||¿Mandar en qué? ¿En ese palo de hacer hoyos?|mocking laugh
+CU|Fabiola||Escúchame bien, menso. Vengo por dos mil cabezas de ganado.|tapping her leather folder
+MCU|Santiago||¿Dos mil? Újule, son un montón de vacas, señorita.|pretending to be amazed
+OTS|Santiago|Fabiola|¿Y usted ya vio alguna vaquita de cerquita?|innocent teasing face
+CU|Fabiola||Estoy viendo un animal ahorita mismo. Y hasta habla.|icy smile
+# 2 | El vaso | Corral | harsh morning sun
+GER34|Fabiola|Santiago|Ten, tira este vaso. La basura es lo tuyo, ¿no?|holding out an empty disposable cup
+ACAO|Fabiola||| she lets the disposable cup fall to the dry earth at his feet
+CU|Santiago||Recoja su vaso, señorita. Mi tierra no es basurero de nadie.|no longer smiling, serious
+OTS|Fabiola|Santiago|¿Tu tierra? Si no tienes ni para una camisa, muerto de hambre.|scornful, arms crossed
+SOLO|Santiago||Camisa sí tengo. Lo que se me acaba es la paciencia.|hands on his belt, steady
+CU|Fabiola||Voy a hablar con tu patrón y no vuelves a pisar aquí.|threatening with her finger
+CUOTS|Santiago|Fabiola|Pues háblele. Anda loco por escucharla, se lo juro.|wide calm grin
+# 3 | La verdad | Camino | late morning
+SOLO|Fabiola||¡Hasta que veo un hombre vestido! ¿Usted es el dueño?|relieved, walking to the camera
+OTS|Rigo|Fabiola|¿Yo? Ojalá, señorita. Yo nomás llevo las cuentas.|laughing, adjusting his round glasses
+CU|Rigo||Usted es la licenciada Fabiola, la de las nueve, ¿verdad?|checking his notebook
+MCU|Fabiola||Soy yo. Corra a ese grosero y llámeme al dueño.|pointing back over her shoulder
+2S|Rigo|Fabiola|Ay, señorita. Es que ese grosero es el dueño.|whispering with a wince
+CU+DI|Fabiola||¿Ese? Me está vacilando, ¿verdad que sí?|her smile frozen, eyes widening
+SOLO|Rigo||Es don Santiago. Este rancho es suyo, y tiene otros siete.|proudly counting on his fingers
+REA|Fabiola||| she slowly turns around, horrified, clutching her folder
+# 4 | El trato | Corral | noon
+CU|Fabiola||Don Santiago, estaba nerviosa. Yo no soy así, se lo juro.|ashamed, lowering her sunglasses
+OTS|Santiago|Fabiola|¿Y si yo fuera peón, sí se valía insultarme?|serious, wiping his hands with a rag
+MCU|Fabiola||Claro que no. Olvidemos eso y hablemos del ganado.|forcing a smile, opening her folder
+CU|Santiago||Cierre su carpeta. A usted no le vendo ni un becerro.|firm, shaking his head
+CU+DI|Fabiola||Por favor, sin ese ganado mi empresa cierra las puertas.|voice breaking, eyes wet
+SOLO|Santiago||Y yo me levanté a las cinco a apartarle los mejores.|hurt, looking at the cattle
+LOW|Fabiola||Insúlteme usted, me lo merezco. Pero deme otra oportunidad.|head bowed, pleading
+CU|Santiago||Insultarla no. A mí sí me educaron bien en mi casa.|calm dignity
+# 5 | El adiós | Camino | noon
+MCU|Santiago||Don Chon, llévela en la camioneta antes que pise otra plasta.|pointing at the red pickup
+ACAO|Chon||| the old driver opens the door of the red pickup and waits
+OTS|Santiago|Fabiola|Y llévese su vaso. Fue la única basura que hallé hoy.|handing her the empty disposable cup
+CU|Fabiola||Fui una tonta con usted, ¿verdad, don Santiago?|small voice, holding the cup
+CU+DI|Santiago||Sí. Y mire, nomás bastaba con decir buenos días.|half smile, tipping his hat
+REA|Fabiola||| she stands alone holding the empty cup, watching him walk away

@@ -1,0 +1,68 @@
+# 1 | La harina en la cara | Molino | bright morning
+CU|Candela||¿Dos centavos más por su harina, molinero? Pues tómela toda de regreso.|furious, holding an empty paper flour bag, white flour on her fingers
+CU|Leandro||Primera clienta que me paga con mi propia harina, y todavía me gusta.|his face completely covered in white flour, wide amused grin
+CU+DI|Candela||Ríase bien, porque mañana le compro a su peor enemigo.|narrowed eyes, proud cold smile
+REA|Leandro||| flour on his face, his smile fades and he raises his eyebrows
+SOLO|Leandro||Espéreme, panadera. Ese hombre revuelve su harina con salvado.|worried, wiping flour from his cheek with a cloth
+# 2 | La que no fía | Panaderia | early morning, oven glow
+GER34|Dulce|Candela|Hermana, nunca te había visto tan colorada por un hombre.|teasing, holding a basket of bread
+OTS|Candela|Dulce|Es el calor del horno, Dulce. Y deja de inventar cosas.|flustered, kneading dough
+CU|Chema||Mija, yo fiaba a todo el pueblo, y no me arrepiento.|gentle, seated by the oven
+CU|Candela||Usted enfermó y nadie le pagó, papá. Yo amasé sola un año.|hurt, fierce, flour on her hands
+# 3 | El salvado | MolinoRival | grey midday
+2S|Porfirio|Candela|Para usted, preciosa, un centavo menos que el precio de siempre.|too friendly smile, patting a sack
+CU|Candela||Esta harina raspa. Está llena de salvado y usted lo sabe.|rubbing flour between her fingers
+CU|Porfirio||Ya volverá, panadera, cuando no quede otro grano en el valle.|smile gone, menacing calm
+REA|Marisol||| she looks down, ashamed, clutching her apron
+AER@Campo|||| a violent hailstorm falls over golden wheat fields, dark clouds, stalks flattened
+# 4 | Sin trigo | Panaderia | dim cold afternoon
+SOLO|Petra||¡Se perdió todo el trigo, y Porfirio compró lo poco que quedaba!|out of breath, hand on her chest
+CU|Chema||Cincuenta años de pan para la fiesta, y este año nada.|heartbroken
+OTS|Leandro|Candela|Al otro lado de la sierra no granizó. Yo tengo carreta y mulas.|standing at the door, holding his cap
+CU|Candela||Voy por el trigo, molinero. No por usted, que quede claro.|arms crossed, chin up
+CUOTS|Leandro|Candela|Clarísimo, panadera. Aunque se le acaba de escapar una sonrisa.|playful, leaning closer
+# 5 | La sierra | Camino | golden afternoon
+AER|||| a wooden cart full of sacks pulled by two mules slowly climbing the mountain road
+CU|Candela||Déjeme las riendas, que a este paso llegamos el año que viene.|impatient, holding leather reins
+OTS|Leandro|Candela|Las mulas tienen su paso, como usted tiene su genio.|smiling, sitting on the cart
+2S|Candela|Leandro|Si se ríe otra vez de mí, se regresa caminando.|trying not to laugh
+CU|Leandro||Sueño con una panadera brava aventándome harina. Y no quiero despertar.|tender, sincere
+REA|Candela||| she looks away toward the valley, fighting a smile, cheeks warm
+# 6 | El secreto del molinero | Rio | rainy grey evening
+CUOTS|Candela|Leandro|Ahora dígame la verdad. ¿Por qué subió la harina de golpe?|serious, shawl over her shoulders
+CU+DI|Leandro||La piedra de mi molino está rajada. Si no junto, se muere.|lowering his eyes, honest
+CU|Candela||¿Y por qué dejó que todo el pueblo lo llamara abusivo?|surprised, softened
+CU|Leandro||Porque quería que me compraran por mi harina, no por lástima.|proud, quiet
+ACAO|Leandro||| he wades knee-deep in the river, pushing the wheel of the wooden cart with both hands
+# 7 | La mano | Rio | morning sun after rain
+CU|Leandro||La corriente jala fuerte, panadera. No suelte las mulas.|straining, wet hair
+CU|Candela||Las mulas me dan igual, Leandro. A usted no lo suelto.|determined, reaching out her hand
+REA|Leandro||| wet and stunned, he breaks into a slow happy smile
+2S|Leandro|Candela|Me dijo Leandro. Eso ya no se me olvida nunca.|soaked, happy
+OTS|Candela|Leandro|Fue para que no se lo llevara el río. Nada más.|turning her face away, embarrassed
+# 8 | La piedra partida | Molino | afternoon
+ACAO@Molino|Beto||| the large millstone is cracked in two pieces, the young man stares at it holding his cap with both hands
+SOLO|Leandro||Se partió con el último costal. Sin piedra, me voy del pueblo.|defeated, sitting on a sack
+GER34|Candela|Leandro|Ahí están doscientos pesos. Cómprese una piedra y muela.|placing a small cloth money bag on the sack
+CU|Leandro||¿Usted me presta? ¿La que no le fía ni a su sombra?|stunned, eyes wet
+CU+DI|Candela||Sin papel y sin plazo. Y no lo ofrezco dos veces.|firm, voice trembling
+REA|Chema||| the old man at the door wipes a tear and smiles
+# 9 | La fiesta | Plaza | bright festive noon
+LOW|Porfirio||¡Ese pan lleva mi harina! La panadera les está mintiendo a todos.|shouting, pointing
+OTS|Candela|Porfirio|Mi pan es trigo de la sierra, molido con piedra nueva.|standing before a table full of bread, fearless
+CU|Porfirio||¿Y quién le cree a una mujer que no confía en nadie?|sneering
+SOLO|Marisol||Yo, padre. Y esta es su harina. Mírenla todos, puro salvado.|brave, opening a small sack and showing it
+REA|Porfirio||| his face collapses, he takes a step back
+MCU|Petra||¡Ay, Dios mío! Con razón a mí me dolía la panza.|scandalized, funny
+CU|Candela||Hoy el pan no se vende, don Porfirio. Hoy se reparte.|triumphant smile, holding a sweet bread
+# 10 | El fiado | Molino | golden sunset
+CU|Leandro||Aquí están sus doscientos pesos, con el primer dinero del molino.|offering the cloth money bag
+OTS|Candela|Leandro|Guárdelos. Por primera vez en mi vida voy a fiar, Leandro.|pushing the bag back gently
+CU|Leandro||¿Y qué me va a fiar, si ya me prestó todo?|confused, hopeful
+CU+DI|Candela||El corazón, molinero. Y juntamos su molino con mi panadería.|radiant, bold
+CU|Leandro||¿Me está pidiendo matrimonio usted a mí, panadera brava?|laughing in disbelief
+CUOTS|Candela|Leandro|¿Algún problema? En esta casa la que pregunta primero soy yo.|raising an eyebrow, hands on hips
+CU|Leandro||Ninguno. Pero cuando se enoje, me toca aventarle harina.|mischievous, a pinch of flour in his fingers
+CU|Candela||Atrévase, molinero. Yo aviento primero y aviento más fuerte.|wicked beautiful smile, a handful of flour ready
+ACAO|Candela,Leandro||| both laughing, faces and clothes dusted with white flour, beside the millstone
+REA|Petra||| peeking through the mill window with huge eyes, she covers her mouth and rushes away

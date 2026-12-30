@@ -1,0 +1,73 @@
+# 1 | Cinco años | Playa | stormy grey afternoon
+CU|Itzel||Yo soy la muchacha que le quitó la voz hace cinco años.|eyes full of tears, wind in her hair
+CU+DI|Bruno||Dilo otra vez, porque creo que no te escuché bien.|frozen, pale, lips barely moving
+REA|Itzel||| she holds an old crumpled cloth race number against her chest, trembling
+# 2 | La que habla mucho | Rancho | sunny morning
+GER34|Itzel|Bruno|Vengo por trabajo. Sé de caballos, de cocina, de cercas y de gallinas.|talking fast with her hands, big smile
+CU|Bruno||Aquí no contrato a nadie. Regrese por donde vino.|not looking at her, cold
+OTS|Itzel|Bruno|No cobro mucho, cocino, barro y además platico todo el día.|following him along the fence
+ACAO|Itzel||| a white mare walks up to the young woman and gently rests its forehead on her shoulder
+CU|Bruno||En cinco años esa yegua no se le acerca a nadie.|astonished, staring
+CU|Bruno||Mañana a las seis. Y aquí se habla poco.|reluctant, serious
+CU|Itzel||Uy, patrón, pues conmigo ya empezó usted muy mal.|delighted cheeky grin
+# 3 | El accidente | Establo | morning sun
+2S|Chente|Itzel|El patrón era el más alegre, señorita, hasta aquella carrera.|whispering, leaning on a saddle
+SOLO|Chente||Su yegua chocó, una muchacha cayó y él nunca volvió a hablar.|serious for once, holding his straw hat
+CU+DI|Itzel||¿Y de la muchacha que cayó nunca se supo nada?|forcing calm, eyes glassy
+CU|Chente||Se fue del pueblo. Nadie volvió a saber de ella.|shrugging sadly
+REA|Itzel||| she turns her face to the wall and closes her eyes in pain
+# 4 | Nueve palabras | Rancho | golden afternoon
+SOLO|Vanessa||Ese hombre era mi prometido. A ti no te va a durar.|arms crossed, cold smile
+OTS|Itzel|Vanessa|Pues hoy me dijo nueve palabras. Las conté una por una.|unbothered, bright sharp smile
+CU|Graciela||Silbas igual que alguien que yo escuché hace muchos años.|suspicious, narrowing her eyes
+CU|Itzel||Todos los silbidos se parecen, señora, hasta los de los pájaros.|nervous laugh
+LOW|Graciela||Voy a averiguar de dónde saliste, muchacha, y va a ser pronto.|chin raised, stern, unconvinced
+# 5 | El agua | Arroyo | bright noon
+ACAO|Itzel||| she walks backwards into the shallow stream, calmly leading the white mare by a rope
+CU|Itzel||Ven, bonita. Es solo agua, yo entro primero contigo.|soft and tender, water at her boots
+CU|Bruno||Cinco años sin cruzar el agua, y contigo la cruzó.|moved, quiet wonder
+SOLO|Itzel||Pues métase usted también, patrón. El agua no muerde a nadie.|laughing, splashing lightly, inviting him
+OTS|Itzel|Bruno|¿Por qué le tiene tanto miedo al mar, patrón?|sitting on a rock, gentle
+CU+DI|Bruno||Por ganar, le cerré el paso a una muchacha y cayó.|broken voice, looking at the water
+CU|Itzel||Usted no sabe si fue su culpa. Nadie lo sabe.|fighting tears
+CU|Bruno||Yo sí sé. Por eso me quedé sin palabras.|guilt, lowering his head
+REA|Itzel||| a tear runs down her cheek and she quickly wipes it away
+CUOTS|Bruno|Itzel|Es lo más que he hablado desde entonces. No sé por qué.|looking at her, vulnerable
+CU|Itzel||Porque yo hablo tanto que no le dejo otra salida.|teasing through tears
+# 6 | La lista | Rancho | morning
+2S|Chente|Bruno|Patrón, hoy cierran la lista de la carrera de la Virgen.|carefully, holding a saddle
+SOLO|Bruno||Apúntame. Voy a correr con la yegua blanca.|calm and decided, looking at the horizon
+CU|Vanessa||¿Vas a correr otra vez? ¿Por esa recién llegada?|shocked and jealous
+CUOTS|Bruno|Itzel|Sí. Por ella volví a tener ganas de algo.|soft smile, eyes on the young woman
+CU|Itzel||Ay, patrón, no diga eso. Usted no sabe quién soy.|happiness turning into fear
+# 7 | El número | Faro | night, oil lamp
+TRIO|Graciela|Itzel,Lucio|Encontré el número siete en tu baúl. Eras tú la jinete.|the woman in the sage-green blouse herself holds up the old crumpled cloth race number in her own raised hand, the old man sits with empty hands
+CU|Itzel||Volví nada más para verlo sano, señora. Se lo juro.|pleading, crying
+CU|Graciela||O se lo dices tú antes de la carrera, o se lo digo.|firm but not cruel
+OTS|Lucio|Itzel|Huir otra vez no te va a curar, hija. Ya lo intentaste.|gentle, hand on the table
+CU|Itzel||Tengo miedo, don Lucio. Si le digo, lo pierdo para siempre.|voice breaking, hugging the cloth number
+# 8 | La verdad | Playa | stormy grey afternoon
+OTS|Itzel|Bruno|Esa yegua era mía. Por eso me reconoció el primer día.|facing him, holding the cloth number
+CU|Itzel||Dígame algo, aunque sea que me vaya. Por favor, hábleme.|desperate
+CUOTS|Bruno|Itzel|¿Me viste sufrir todos estos días y no dijiste nada?|hurt, jaw tight, barely able to speak
+ACAO|Bruno||| he slowly turns his back and walks away along the wet sand without a word
+CU|Itzel||Se le fue la voz otra vez, bonita. Y fue por mí.|whispering to the white mare, crying
+# 9 | Nadie tuvo la culpa | Establo | dawn
+OTS|Vanessa|Bruno|Yo estaba en la orilla. No fuiste tú ni ella, fue la ola.|serious, honest at last
+CU|Bruno||¿Fue la ola? ¿Cinco años callado por algo que hizo el mar?|shaken, eyes wet
+CU|Vanessa||Esa muchacha te devolvió la voz. No la pierdas por orgullo.|resigned, sincere
+SOLO|Chente||Patrón, apúrese, que la señorita ya está haciendo la maleta.|running in out of breath, pointing outside
+ACAO|Bruno||| he saddles the white mare quickly with determined movements
+# 10 | La carrera | Playa | bright noon, festive flags
+AER|||| riders on horses galloping along the wet sand beside the sea, colorful flags, spray flying
+CU|Itzel||Vine con la maleta hecha, Bruno, pero no puedo dejar de mirar.|anxious, holding the handle of a small suitcase
+ACAO|Bruno||| he rides the white mare at full speed along the shore, far ahead of the other riders
+CU|Chente||¡Mírenlo! El patrón va volando igual que hace cinco años.|jumping, waving his straw hat on the beach
+CU|Graciela||¡Me devolvieron a mi hijo! Míralo cómo corre, Lucio.|crying with joy
+# 11 | Para siempre | Playa | golden sunset
+CU|Bruno||Itzel, ya no hay nada que perdonar. Fue el mar.|out of breath, holding the reins, warm
+CU|Itzel||Dijo mi nombre. Nunca, nunca había dicho mi nombre.|hand on her mouth, overwhelmed
+CUOTS|Bruno|Itzel|Quédate. Aunque hables todo el día, quiero escucharte toda la vida.|tender, close
+CU+DI|Itzel||Pues prepárese, patrón, porque ahora no me voy a callar nunca.|laughing and crying, radiant
+ACAO|Itzel,Bruno||| the two walk barefoot side by side along the shore leading the white mare at sunset
+REA|Lucio||| the old man at the foot of the lighthouse smiles and takes off his cap

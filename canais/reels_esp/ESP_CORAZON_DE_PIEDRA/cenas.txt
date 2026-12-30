@@ -1,0 +1,76 @@
+# 1 | La expulsión | Patio | harsh noon light
+CU|Ulises||Recoja sus cosas y váyase para siempre de mis tierras.|furious, pointing at the gate
+CU+DI|Rebeca||Me voy, patrón. Pero recuerde bien el día que me creyó ladrona.|holding her suitcase, eyes full of tears, head high
+REA|Herminia||| the old woman presses her hand to her chest, devastated
+# 2 | La llegada | Patio | morning light, months earlier
+ACAO|Rebeca||| the young woman walks through the big iron gate carrying a worn leather suitcase
+GER34|Ulises|Rebeca|Aquí no necesitamos a nadie. Vuelva por donde vino.|arms crossed on the portal steps
+OTS|Rebeca|Ulises|Me contrató su abuela, patrón, y no me voy a ir.|setting down her suitcase firmly
+CU|Herminia||Tienes un año para salvar esta casa, hija. Confío en ti.|taking her hands
+MCU|Ulises||Primera regla: usted nunca entra a mi despacho ni toca mis libros.|cold, very close
+LOW|Rebeca||No vine a pedirle permiso, señor. Vine a trabajar duro.|fearless
+CU|Ulises||Tiene hasta la cosecha para demostrarlo. Ni un solo día más.|jaw tight, turning on the portal steps
+# 3 | El ganado | Corral | bright hot day
+SOLO|Rebeca||Estas vacas beben puro lodo. Desde hoy todo cambia aquí.|giving orders, sleeves rolled
+CU|Pancho||Aquí solo mandan las órdenes del patrón, señorita.|skeptical, hands on the fence
+2S|Ulises|Rebeca|¿Quién le dio permiso de mover mi ganado sin avisarme?|riding up and dismounting, angry
+OTS|Rebeca|Ulises|Pues bájese a ver cómo sufren sus animales y luego me regaña.|pointing at the trough
+MCU|Pancho||Con su permiso, patrón, la señorita tiene toda la razón.|taking off his hat
+CU|Lichita||Antes cantaba en cada fiesta, hasta que su novia lo dejó plantado.|whispering over a coffee cup
+SOLO|Rebeca||Eso duele, doña Lichita, pero no es excusa para abandonar la tierra.|thoughtful, holding the clay cup
+# 4 | Las cuentas | Despacho | night, oil lamp
+LOW|Osvaldo||Esa mujer no puede ver los libros reales, don Macario.|locking the door, low voice
+CU|Macario||Si revisa bien esos números, se va a dar cuenta de todo.|sweating, clutching his ledger
+MCU|Rebeca||Doña Herminia, alguien de esta casa le está robando.|opening an old ledger from the chest
+CU+DI|Herminia||Lo sospeché durante años, hija. Por eso te traje.|whispering, grave
+# 5 | La milpa | Milpa | golden afternoon
+MCU|Pancho||Esa compuerta lleva años cerrada, patrona. No la mueve nadie.|shaking his head, holding his straw hat
+SOLO|Rebeca||El tallo sigue vivo. Solo falta que alguien abra el agua.|pushing hard at the old wooden gate
+2S|Ulises|Rebeca|Es usted la mujer más terca que he conocido.|putting both hands next to hers on the gate
+CU|Rebeca||Y usted empuja muy bien para no importarle nada.|playful, breathless
+ACAO|Ulises,Rebeca||| together they lift the wooden gate and water rushes into the corn field
+CU|Ulises||Mi padre decía que aquí está lo que de verdad importa.|looking at the water, softened
+# 6 | El caballito | Loma | sunset
+SOLO|Ulises||Cuando miro este valle, solo veo todo lo que perdí.|melancholic
+OTS|Rebeca|Ulises|Yo veo todo lo que todavía podemos salvar juntos.|beside him, gentle
+CU+DI|Ulises||Este caballito lo talló mi padre para alguien que no se rinde.|offering a small carved wooden horse
+CU|Rebeca||Lo voy a cuidar con toda el alma, Ulises.|holding it to her chest, moved
+# 7 | La intrusa | Patio | warm evening, fiesta lights
+GER34|Mireya|Rebeca|Volví solo por ti, mi amor. Nunca pude olvidarte.|arriving with a travel case, charming smile
+SOLO|Ulises||Cinco años sin una sola carta, Mireya. ¿A qué vienes?|stunned and cold
+CU|Rebeca||Aquí sobro yo. Los dejo hablar de su pasado.|forcing a smile, turning away
+SOLO|Osvaldo||Tú recuperas a tu novio y yo me quedo con la tierra.|whispering to Mireya behind a column
+CU|Mireya||Y esa administradora, ¿qué vamos a hacer con ella?|cold eyes
+MCU|Osvaldo||De ella me encargo yo. Mañana la echan como ladrona.|sinister little smile
+# 8 | La trampa | Patio | harsh noon light
+SOLO|Osvaldo||Miren todos. El dinero de la cosecha estaba en su maleta.|holding up an envelope over an open suitcase
+CU|Rebeca||Eso no es mío. Míreme a la cara y dígame que me cree.|pleading
+LOW|Ulises||Yo confié en usted. Conmigo nadie juega dos veces.|hurt, hard
+MCU|Lichita||Ay, Virgen santa, yo vi salir a alguien de ese cuarto.|frightened, hands twisting her apron
+OTS|Rebeca|Ulises|Le devuelvo su caballito. Usted es quien se rindió hoy.|placing the wooden horse in his hand
+ACAO|Rebeca||| she walks out through the iron gate with her suitcase, not looking back
+# 9 | La firma | Despacho | dim afternoon
+SOLO|Lichita||Patrona, don Osvaldo salió a escondidas del cuarto de Rebeca.|urgent, closing the door
+CU|Herminia||Corriste a la única mujer que nunca te mintió, hijo.|stern, facing her grandson
+MCU|Osvaldo||Firma rápido, primo. Es para pagarles a los peones.|sliding papers across the desk with a pen
+ACAO|Ulises||| distracted and sad, he signs the papers without reading them
+MCU|Macario||Que Dios me perdone por lo que acabo de permitir.|in the corner, hand over his mouth
+LOW|Osvaldo||Desde hoy la hacienda es mía, primo querido.|leaning back in the leather chair, triumphant
+CU+DI|Ulises||Ella tenía razón desde el primer día. Fui un ciego.|shattered
+# 10 | El perdón | Loma | golden sunset
+2S|Ulises|Rebeca|Vine a pedirle perdón. Usted nunca me engañó, Rebeca.|hat in hand, exhausted from riding
+CU|Rebeca||¿Y por qué decide creer en mi palabra justamente hoy?|guarded, hurt
+SOLO|Ulises||Porque desde que se fue, mi corazón volvió a ser piedra.|voice breaking
+CU|Rebeca||Entonces vamos a recuperar su casa. Traigo un recibo firmado.|showing a signed paper, determined
+# 11 | La verdad | Patio | bright noon
+SOLO|Rebeca||Aquí está la prueba. Yo entregué hasta el último peso.|holding the receipt high in front of everyone
+CU|Macario||Él me obligó a mentir. Estas hojas nunca se registraron.|trembling, then tearing the papers in two
+SOLO|Pancho||Aquí todos trabajamos para un solo patrón, don Osvaldo, y no es usted.|stepping forward with the workers
+CU|Osvaldo||Tú naciste dueño del valle y yo nunca tuve nada.|bitter, defeated
+LOW|Ulises||Tuviste una familia y la perdiste. Cruza ese portón y no vuelvas.|calm, firm, pointing at the gate
+ACAO|Osvaldo||| he walks alone out of the iron gate while the workers watch in silence
+# 12 | Aquí mando yo | Patio | warm evening, fiesta lights
+2S|Ulises|Rebeca|No quiero una administradora. Quiero que se quede conmigo para siempre.|holding out the carved wooden horse again
+CU|Rebeca||Acepto quedarme, pero recuerde que aquí mando yo.|taking the horse, wicked happy smile
+MCU|Ulises||Desde que cruzó ese portón, en mi vida manda usted.|laughing for the first time
+REA|Herminia||| the old woman wipes her tears and smiles up at the sky
