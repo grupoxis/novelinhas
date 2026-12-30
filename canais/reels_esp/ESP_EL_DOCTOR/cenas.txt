@@ -1,5 +1,5 @@
 # 1 | El café | Corredor | bright morning
-CU|Efrain||¡Suelta esa taza! Ese café es para el doctor, no para un mugroso.|furious, pointing at the clay mug in front of him
+CU|Efrain||¡Suelta esa taza! Ese café es para el doctor, no para un mugroso.|standing very close to the camera, face filling the frame, furious, mouth wide open shouting, index finger thrust toward the camera, chest-up tight close-up
 OTS|Barragan|Efrain|Disculpe, joven. Vine caminando desde la central, nomás espero a alguien.|calm, lowering the clay mug
 LOW|Efrain||¿Esperando a quién? Esto es un rancho, no parada de camiones.|hands on his silver belt buckle
 CU|Nayeli||No le haga caso, señor. Tome este pan, está calientito.|offering a sweet bread roll with a shy smile

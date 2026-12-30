@@ -170,3 +170,9 @@ Adela Montalvo (barrendera), Gerardo Montalvo (marido, subdirector Grupo Quiroga
 - **Abertura:** "Revisen su bolsa" (acusação no escritório, depois volta três semanas).
 - **Mecanismo:** contrato de namoro num guardanapo; contratos com letra pequena contra 40 vizinhos.
 - **Frase final:** "aquí sí se vale enamorarse".
+
+## ESP "El doctor del lodo" (es-MX, Reels 9:16, ~3 min, 30/12/2026)
+- **Origem:** roteiro do usuário (gancho 2). Nomes: doctor Barragán, Efraín, Nayeli, Rocío, don Melquíades. Objeto: café de olla e pão. Frase final: "pon café nuevo. Ahora es para su papá".
+
+## ESP "El peón de la cerca" (es-MX, Reels 9:16, ~3 min, 30/12/2026)
+- **Origem:** roteiro do usuário (gancho 3). Nomes: Santiago, Fabiola, contador Rigo, don Chon. Objeto: copo descartável. Frase final: "nomás bastaba con decir buenos días".

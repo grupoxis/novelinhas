@@ -4,9 +4,9 @@ OTS|Santiago|Fabiola|Buenos días, señorita. La que llegó tarde fue usted.|lea
 CU|Fabiola||Mira nomás qué igualado me salió este peoncito.|looking him up and down over her nose
 MCU|Fabiola||Yo hablo con el que manda, no con quien apesta a corral.|waving her hand before her nose
 CUOTS|Santiago|Fabiola|¿Y quién le dijo a usted que yo no mando?|amused, tipping his straw hat
-LOW|Fabiola||¿Mandar en qué? ¿En ese palo de hacer hoyos?|mocking laugh
+LOW|Fabiola||¿Mandar en qué? ¿En ese palo para escarbar la tierra?|mocking laugh
 CU|Fabiola||Escúchame bien, menso. Vengo por dos mil cabezas de ganado.|tapping her leather folder
-MCU|Santiago||¿Dos mil? Újule, son un montón de vacas, señorita.|pretending to be amazed
+MCU|Santiago||¿Dos mil? ¡Ay, caray! Son un montón de vacas, señorita.|pretending to be amazed
 OTS|Santiago|Fabiola|¿Y usted ya vio alguna vaquita de cerquita?|innocent teasing face
 CU|Fabiola||Estoy viendo un animal ahorita mismo. Y hasta habla.|icy smile
 # 2 | El vaso | Corral | harsh morning sun
@@ -23,7 +23,7 @@ OTS|Rigo|Fabiola|¿Yo? Ojalá, señorita. Yo nomás llevo las cuentas.|laughing,
 CU|Rigo||Usted es la licenciada Fabiola, la de las nueve, ¿verdad?|checking his notebook
 MCU|Fabiola||Soy yo. Corra a ese grosero y llámeme al dueño.|pointing back over her shoulder
 2S|Rigo|Fabiola|Ay, señorita. Es que ese grosero es el dueño.|whispering with a wince
-CU+DI|Fabiola||¿Ese? Me está vacilando, ¿verdad que sí?|her smile frozen, eyes widening
+CU+DI|Fabiola||Usted me está vacilando con ese señor, ¿verdad que sí?|her smile frozen, eyes widening
 SOLO|Rigo||Es don Santiago. Este rancho es suyo, y tiene otros siete.|proudly counting on his fingers
 REA|Fabiola||| she slowly turns around, horrified, clutching her folder
 # 4 | El trato | Corral | noon
