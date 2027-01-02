@@ -37,3 +37,6 @@ python "C:/Users/italo/.claude-conta-2/skills/capcut-novela/montar_capcut.py" "<
 
 ## Corte no fim da fala (usuário, 16/12/2026) — só novelinhas NOVAS
 - Ao montar o CapCut de uma novelinha nova, usar `--aparar` (corta cada clipe 0,45 s depois da última palavra). Não usar nos capítulos já prontos.
+
+## Juntar varios rascunhos em um (5 em 5) - usuario, 02/01/2027
+`python juntar_capcut.py NOME_DO_LOTE PROJ1 PROJ2 ...` cria um projeto NOVO com cada rascunho em uma faixa (todas a partir de 0:00; a primeira fica embaixo). Copia faixas, velocidade, transicoes e clipe composto como o usuario deixou; nao altera os rascunhos de origem nem fecha o CapCut; usa os mesmos arquivos `montagem_*/NNN.mp4`. O audio das faixas toca junto: ao editar, silenciar as que nao estiver usando.
