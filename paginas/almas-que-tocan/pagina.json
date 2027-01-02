@@ -1,0 +1,39 @@
+{
+  "pagina": "Almas Que Tocan",
+  "plataforma": "Facebook Reels",
+  "formato": "9:16 (1080x1920)",
+  "idioma_falas": "es-MX",
+  "idioma_whisper": "es",
+  "pais_cenario": "México (ou mexicanos nos EUA)",
+  "temas": "novelinha de humilhação com virada: rancho, fronteira, trabalho, machismo, preconceito de classe",
+  "marca_dagua": {
+    "texto": "Almas Que Tocan",
+    "opacidade_branco": 42,
+    "opacidade_sombra": 22,
+    "periodo_segundos": 9,
+    "y": 1080,
+    "ondulacao_y": 50,
+    "tamanho": 62
+  },
+  "nome_personagem": {
+    "ativo": true,
+    "segundos": 2.5,
+    "x": 50,
+    "y": 170,
+    "tamanho": 58
+  },
+  "legenda": {
+    "ativo": true,
+    "estilo": "fade_por_palavra",
+    "fade_ms": 260,
+    "tamanho": 66,
+    "contorno": 7,
+    "margem_inferior": 270
+  },
+  "velocidade": 1.0,
+  "transicoes": [],
+  "transicao_segundos": 0.3,
+  "fonte": "C:/Windows/Fonts/Montserrat-ExtraBold.ttf",
+  "fonte_nome_ass": "Montserrat ExtraBold",
+  "observacao": "Para videos NOVOS desta pagina usar velocidade 1.2 e transicoes [fade, fadeblack, fadegrays, hblur]. Os 23 videos antigos foram editados so com nome, legenda e marca d'agua (velocidade 1.0, sem transicoes)."
+}

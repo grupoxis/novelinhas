@@ -1,0 +1,44 @@
+{
+  "pagina": "NOME DA PAGINA",
+  "plataforma": "Facebook Reels",
+  "formato": "9:16 (1080x1920)",
+  "idioma_falas": "ex.: pt-BR, en-US, es-MX, hr, el",
+  "idioma_whisper": "ex.: pt, en, es, hr, el",
+  "pais_cenario": "pais e cenarios desta pagina",
+  "temas": "temas desta pagina",
+  "marca_dagua": {
+    "texto": "NOME DA PAGINA",
+    "opacidade_branco": 42,
+    "opacidade_sombra": 22,
+    "periodo_segundos": 9,
+    "y": 1080,
+    "ondulacao_y": 50,
+    "tamanho": 62
+  },
+  "nome_personagem": {
+    "ativo": true,
+    "segundos": 2.5,
+    "x": 50,
+    "y": 170,
+    "tamanho": 58
+  },
+  "legenda": {
+    "ativo": true,
+    "estilo": "fade_por_palavra",
+    "fade_ms": 260,
+    "tamanho": 66,
+    "contorno": 7,
+    "margem_inferior": 270
+  },
+  "velocidade": 1.2,
+  "transicoes": [
+    "fade",
+    "fadeblack",
+    "fadegrays",
+    "hblur"
+  ],
+  "transicao_segundos": 0.3,
+  "fonte": "C:/Windows/Fonts/Montserrat-ExtraBold.ttf",
+  "fonte_nome_ass": "Montserrat ExtraBold",
+  "observacao": "Copiar esta pasta para paginas/<nome-da-pagina>/ e trocar so o que muda: nome, marca d'agua, idioma, pais, temas. Edicao (nome do personagem, legenda, velocidade, transicoes) permanece igual."
+}

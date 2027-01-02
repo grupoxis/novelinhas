@@ -6,6 +6,8 @@ Projeto de novelinhas dramatizadas para o YouTube (melodrama familiar), produzid
 1. [skills/roteiro-seguro-novela/SKILL.md](skills/roteiro-seguro-novela/SKILL.md): roteiro, falas, narração, título e thumbnail dentro da política do YouTube ("Conteúdo Chocante e Desagradável"). Vale para **todo** roteiro novo e toda revisão.
 2. [skills/enquadramento-low-priority/SKILL.md](skills/enquadramento-low-priority/SKILL.md): enquadramento de cada plano para o vídeo, baseado no canal Novelas MDE.
 
+3. [skills/editar-novelinha/SKILL.md](skills/editar-novelinha/SKILL.md): edicao final por pagina (nome do personagem, legenda por palavra, marca d'agua, 1.2x e transicoes nos videos novos). Config de cada pagina em `paginas/<pagina>/pagina.json` (modelo em `paginas/_MODELO/`); pagina atual: Almas Que Tocan.
+
 Para instalar as skills numa máquina nova, copie as pastas de `skills/` para `~/.claude/skills/`.
 
 ## Regras de geração (Dark Planner)

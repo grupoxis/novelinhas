@@ -176,3 +176,94 @@ Adela Montalvo (barrendera), Gerardo Montalvo (marido, subdirector Grupo Quiroga
 
 ## ESP "El peón de la cerca" (es-MX, Reels 9:16, ~3 min, 30/12/2026)
 - **Origem:** roteiro do usuário (gancho 3). Nomes: Santiago, Fabiola, contador Rigo, don Chon. Objeto: copo descartável. Frase final: "nomás bastaba con decir buenos días".
+
+## ESP lote de 31/12/2026 (es-MX, Reels 9:16, ~3min30, ideias próprias aprovadas pelo usuário)
+- **"La abuela de los huaraches"** (concessionária em Michoacán): Remedios, Brayan, Arely, licenciado Ordoñez, Hortensia; cooperativa compra 12 camionetas; cebolas no chão. Fim: "Yo sí doy limosna."
+- **"La veterinaria en bicicleta"** (rancho de cavalos em Jalisco): Heriberto, Citlali Robledo, Cirilo, Panchita, señor Walker; égua com cólica, ração podre desviada. Fim: "con la puerta abierta y agua fresca."
+- **"El mariachi de la cuerda rota"** (casamento em Morelos): don Eleuterio, Rey Alcántara, Adriana, doña Consuelo, Tavo; canção "Luna de Morelos", estrofe nunca gravada revela o avô da noiva. Fim: "no me vaya a desafinar."
+- **"El albañil que no sabía leer"** (obra em Puebla): don Cipriano, ingeniero Mauricio, Güicho, arquitecta Silvia, Norma; cimento desviado. Fim: "tráete dos cucharas... invita al inge."
+
+## ESP lote FRONTEIRA 31/12/2026 (es-MX, Reels 9:16, ~3min30 a 4min)
+- **"El deportado de los tacos"** (Tijuana): Cristóbal, Grecia (Gris), doña Otilia, Arnulfo; pulseira vermelha, renda dobrada. Fim: "Los platos de hoy siguen sucios."
+- **"Los burritos del puente"** (Juárez): Alexis, Dayana, doña Luz, señor Becker; mãe escondida cozinha os burritos (piloncillo).
+- **"La chamarra de la paca"** (Tijuana): Leonardo, Yesenia, Paulina, doña Nena; dólares na jaqueta, noiva ia fugir.
+- **"La voz del radio"** (Nuevo Laredo): Maximiliano (Faro), Ariadna (Luciérnaga), don Ruperto, Lalo.
+- **"El gringo de la maquila"** (Reynosa): Esteban, Karely Reyes, mister Miller, doña Tere; suporte com iniciais.
+- Ideias ainda NÃO produzidas (usuário viu o resumo em 31/12): la nuera de las maletas, el novio de las botas, el viejo del corral (gêmeo), la tierra de las piedras, el que volvió del norte.
+- **"La mecánica de Piedras Negras"** (Coahuila): Joaquín, Miranda, don Baltazar, doña Refugio, Chuy, Gaspar; foto de menina na porta da troca, llave del doce, recibos desviados. Fim: "mañana el piso te toca otra vez."
+- **"La casa de los dólares"** (Agua Prieta): Darío, Frida, Néstor, don Lencho, doña Cuca; remessas desviadas, tamales, cuaderno de blocos. Fim: "los tamales no se envuelven solos."
+- **"La cajera del billete falso"** (San Luis Río Colorado): Diego, Berenice, don Severo, Nacho; marca de tinta azul nos billetes, cofre verde, maletín. Fim: "no pienso soltarla ni un centavo."
+
+## La dentista de Nogales (9:16 ESP, 31/12/2026)
+- **Nomes:** Héctor (contratista de Los Angeles), Liliana (dentista), doctor Leopoldo Bastida, Priscila.
+- **Enredo:** implante caro que nunca foi colocado (raiz com coroa colada); clínica do pai da noiva; dentista demitida por não assinar prontuários falsos; cartão com número de série repetido; caderno como prova.
+- **Frases:** "sacamuelas de frontera"; "Abra la boca, señor, y esta vez sin opinar".
+
+## El novio de la línea (9:16 ESP, 31/12/2026)
+- **Nomes:** Rubén (Brownsville), Tamara (florista de Matamoros), Gilberto (primo), licenciada Nieves, doña Eulalia (avó).
+- **Enredo:** casamento com prazo por testamento; o noivo administra a herança e já renunciou a tudo; primo forja a dúvida; segundo envelope da avó dispensa o casamento.
+- **Frases:** "¿O tu orgullo come?"; "Cinco mil flores, y una cada día".
+
+## La novia del otro lado (9:16 ESP, 01/01/2027)
+- **Nomes:** Saúl Barrientos (soldador), Noemí (cartório de Del Río), Leticia (noiva), Ciro (padrinho).
+- **Enredo:** casamento interrompido por duas certidões; padrinho usava os documentos do noivo; canhoto x destro e o "L" invertido como prova.
+- **Frases:** "¡Antes de decir que sí, cuéntale de tus otros dos hijos!"; "Yo sí pregunto".
+
+## El cuarto que se renta (9:16 ESP, 01/01/2027)
+- **Nomes:** Emmanuel (enfermeiro em San Diego), Yadira (dona da pensão), Fausto (irmão), doña Socorro, Imelda Sánchez (mãe internada).
+- **Enredo:** inquilino sem pagar usa o salário na terapia da mãe da dona; irmão embolsa envelopes; gerânios como prova.
+- **Frases:** "¡A dormir con los perros!"; "Ese cuarto ya no se renta".
+
+## La que perdió la visa / La carta falsa (9:16 ESP, 01/01/2027)
+- **Nomes:** Fabricio (eletricista), Ivonne (aguas frescas, Mexicali), doña Ofelia (mãe), Ruth (irmã).
+- **Enredo:** mãe copia a letra da ex e denuncia o próprio filho; costureiro com as folhas de treino; carta verdadeira dizia "quédate".
+- **Frases:** "¿De limón o de jamaica?"; "¡El menso fui yo!".
+
+## El perro de la garita (9:16 ESP, 01/01/2027)
+- **Nomes:** Nadia (empresária), oficial Gonzalo (K9), Germán Ledesma (noivo), cão Frijol/Rayo.
+- **Enredo:** noivo entregou o filhote no abrigo e disse que morreu; cão a reconhece (patinha duas vezes); atraso faz ela ler o papel que tirava o nome dela da empresa.
+- **Frases:** "Tu muerto me acaba de dar la patita"; "Mírame mandar".
+
+## La partera del desierto (9:16 ESP, 01/01/2027)
+- **Nomes:** Álvaro (traumatologista), Marcela (irmã grávida), Jacinta (parteira), doña Yolanda (mãe que criou), Celeste (mãe de sangue, padeira).
+- **Enredo:** tempestade de areia; lunar em meia-lua; metade de cobertor azul com pássaro; patroa fechou a porta à empregada que voltou pelo filho; pão guardado todo aniversário.
+- **Frases:** "Vigile hirviendo agua"; "Usted no me dejó, le cerraron".
+
+## La mesa de la patrona (9:16 ESP rural, 01/01/2027)
+- **Nomes:** Antonella (patroa), Jerónimo (vaqueiro), don Augusto (vizinho), doña Clemencia (mãe dele).
+- **Enredo:** expulsa o vaqueiro da mesa; seca; manancial escondido; escritura da mãe dele (presente do pai dela); cabeceira da mesa no final.
+- **Frases:** "¿O le da asco mi silla?"; "La patrona ya huele a lodo".
+
+## La olla de la feria (9:16 ESP rural, 01/01/2027)
+- **Nomes:** Rosalba (cozinheira), Ezequiel (dono da fazenda), doña Prudencia (cozinheira dele), don Honorio (jurado).
+- **Enredo:** expulsa a panela da festa; concurso às cegas; cozinheira comprava o jantar dela há um ano desde o luto dele; ele carrega a panela.
+- **Frases:** "El pobre modal es suyo"; "viejito enfermo"; "lava la olla".
+
+## La señorita de la mula (9:16 ESP rural, 01/01/2027)
+- **Nomes:** Matilde (arriera), Rodolfo (fazendeiro), doña Bernarda (tia), Constanza (noiva verdadeira).
+- **Enredo:** arriera se passa por noiva; testamento com prazo; tira pedra do casco do cavalo; ele sabia pelo retrato (pecas); noiva quer um professor; sociedade com os peões.
+- **Frases:** "Perfume de viaje, viene con orejas"; "Usted tiene pecas"; "la mula va primero".
+
+- **"Catorce capataces"** (Coahuila): Amanda, Nicanor, tío Wenceslao, doña Chole; patrona que demite capatazes, aposta até sexta, vacas ordenhadas às 4h, 286 reses de 300, cerca cortada, tio paga os capatazes para irem embora, envelope com os 14 nomes assinados. Fim: "Al quince pienso quedármelo."
+
+- **"El hombre del derrumbe"** (Califórnia): Lucero, Salvador, don Eulogio Barrera, Ubaldo Saldaña; moça puxa do barro o cobrador arrogante, dívida de 40 mil do avô, morangos, caixa de lata com papel assinado pelo pai dele (primeira caminhonete), enchente no estábulo, volta por ela. Fim: "esta vez tóqueme usted primero."
+
+- **"La abejera"** (Michoacán, 01/01/2027): Azucena, Valentín, don Tiburcio, licenciado Olegario; apicultora expulsa da horta de abacate, sem abelhas a flor não amarra, contrato de cem toneladas com a horta como garantia, lista de datas de fumigação, libreta das caixas mortas, véu do pai. Fim: "Ellas ya lo perdonaron. Yo todavía lo estoy pensando."
+
+- **"El piloto descalzo"** (Sinaloa, 01/01/2027): Araceli, Temo (capitán Cuauhtémoc Lizárraga), don Bernabé, Montemayor; patroa humilha homem sem botas (perdidas salvando o bezerro dela), praga do tomate, voos cobrados e nunca feitos, bitácora molhada, botas número nove. Fim: "Aunque sospecho que lo va a pisar a propósito."
+
+- **"La herradora"** (Los Altos de Jalisco, 01/01/2027): Tania (hija de Anselmo), Arcadio, Goyo, don Norberto; "vete a lavar trastes", cavalo Relámpago, aposta do rancho, cravo torto posto pelo ferrador do compadre, confissão por soltar a língua, castigo de lavar louça um mês. Fim: ela entrega o pano de prato.
+
+- **"La jueza de la charreada"** (Aguascalientes, 01/01/2027): doña Herlinda, Rafa, Montserrat, don Heliodoro; campeão expulsa velha com sacola de cilantro do palco, ela é a juíza, folha de pontos preenchida antes, envelope recusado, ele exige competir limpo, terceiro lugar. Fim: ele carrega a sacola de cilantro.
+
+- **"El de la grúa"** (Phoenix, 01/01/2027): Alejandra, Elías Montaño, doña Trini, Amadeo Cuevas; carro fervendo, "muerto de hambre", intermediário falso aluga terreno alheio, firma do recibo de guincho não bate com a do contrato, 14 loncheras. Fim: ele cobra a grua em um taco por dia porque "soy un muerto de hambre, usted lo dijo".
+
+- **"El señor del costal"** (Guanajuato, 02/01/2027): don Fidencio Arrieta, licenciado Rubalcaba, Marisela, Joel; gerente de banco corre velho com saco de milho por cheirar a curral, o prédio é dele e o aluguel vence hoje, caixa divide a torta, idosos atendidos sentados. Fim: "Fórmese afuera, licenciado, que ya empieza a oler a susto."
+
+- **"El de la luz"** (Cuauhtémoc, Chihuahua, 02/01/2027): Perla, Aarón, tío Lauro, Gamaliel; eletricista chamado de chalán, cartão pisado, 40 toneladas de maçã sem frio, vizinho rouba energia por um cabo e oferece comprar barato. Fim: ela chama por um foco queimado; "Los perros ya lo quieren. Falta que adivine quién más."
+
+- **"La quesera"** (Zacatecas, 02/01/2027): Eréndira, Baldomero, Axel, doña Pina; balde de queijo expulso da loja fina, comprador do Texas atrás do queijo com marquinha de dedal, loja vendia imitação com o nome dela. Fim: "El queso se exporta. La quesera se visita los domingos."
+
+- **"El viejo de los injertos"** (Colima, 02/01/2027): ingeniera Aranza, don Eleazar Villalobos, Lisandro; ela manda o velho varrer, limoeiros afogados pela irrigação, raiz podre, o livro que ela estudou é dele. Fim: "Sosténgala. Pero callado, y aprendiendo, como mandan aquí."
+
+- **"La brigadista"** (Durango, 02/01/2027): Estrella, Horacio, don Plácido, vaca Comadre; ranchero fecha o portão para a chefe de brigada, o vento vira e o incêndio ameaça 300 cabeças, saída pela cañada de pedra, informe de três meses usado como calço da mesa. Fim: "Me quedo. Pero primero lee el informe, y en voz alta."

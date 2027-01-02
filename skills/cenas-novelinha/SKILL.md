@@ -98,3 +98,10 @@ Antes de escrever qualquer roteiro novo, ler `MODELO_GANCHO_VIRAL.md` nesta past
 
 ## Capa
 Toda novelinha: gerar a capa 9:16 e entregar o prompt no chat (ver seção Capa em `MODELO_GANCHO_VIRAL.md`).
+
+## Elenco: galã e atriz de novela (usuário, 31/12/2026) — vale para TODA novelinha
+- Homens: **galã de novela mexicana**: bonito e produzido, cabelo com movimento (ondulado, médio ou comprido, para trás), mandíbula marcada, barba rala cuidada, olhar intenso. Vilões e coadjuvantes com o mesmo acabamento de ator; idosos como ator veterano.
+- Texto base no prompt do personagem: `strikingly handsome telenovela leading-man looks, camera-ready actor face with a defined jawline and intense eyes, well-groomed, original face not resembling any real person`.
+- Mulheres: **atriz de novela mexicana**: cabelo longo com volume (ondas soltas ou liso brilhante), castanho, preto ou com luzes mel/acobreadas, sobrancelhas marcadas, olhos expressivos, maquiagem completa (lábios vermelhos ou nude com brilho), brincos, roupa bem vestida no corpo do papel. Mesmo humilde ou no trabalho, continua com cara de protagonista.
+- Texto base: `strikingly beautiful telenovela lead actress looks, long glossy voluminous hair, defined eyebrows, expressive eyes, polished television makeup, elegant earrings, original face not resembling any real person`.
+- Fotos de referência servem só para o estilo: não enviar como referência de geração, não copiar o rosto nem citar nome de ator.
